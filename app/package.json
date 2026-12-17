@@ -1,0 +1,27 @@
+{
+  "name": "recall-mcq-practice",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first MCQ practice with persistent review sessions and shuffled answers",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.72.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "^1.56.0",
+    "prettier": "^3.6.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

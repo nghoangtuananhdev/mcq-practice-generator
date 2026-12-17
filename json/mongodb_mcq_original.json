@@ -1,0 +1,2945 @@
+{
+  "quiz_id": "mongodb_mcq_01",
+  "title": "Trắc nghiệm MongoDB — Bộ 86 câu gốc + 1 câu bổ sung",
+  "language": "en",
+  "metadata": {
+    "unique_question_count": 87,
+    "original_question_count": 86,
+    "added_question_ids": [
+      "q_418"
+    ],
+    "last_updated": "2026-11-15"
+  },
+  "questions": [
+    {
+      "question": "The ________ References pattern stores each tree node in a document; in addition to the tree node, the document stores the id of the node’s parent.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Child"
+        },
+        {
+          "id": "B",
+          "text": "Root"
+        },
+        {
+          "id": "C",
+          "text": "Parent"
+        },
+        {
+          "id": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 1
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 3
+        }
+      ],
+      "id": "q_001"
+    },
+    {
+      "question": "Indexes can be created to improve the performance of searches within ___.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both All"
+        },
+        {
+          "id": "B",
+          "text": "MongoDB"
+        },
+        {
+          "id": "C",
+          "text": "None of the mentioned above"
+        },
+        {
+          "id": "D",
+          "text": "NoSQL"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 2
+        }
+      ],
+      "id": "q_002"
+    },
+    {
+      "question": "MongoDB supports the creation of user-defined ascending/descending indexes on a ______ field of a document.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Single"
+        },
+        {
+          "id": "B",
+          "text": "Non Unique"
+        },
+        {
+          "id": "C",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "Compound"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 3
+        }
+      ],
+      "id": "q_003"
+    },
+    {
+      "question": "Which of the following statements are true about MongoDB documents?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "MongoDB documents within a collection must have the same fields."
+        },
+        {
+          "id": "B",
+          "text": "MongoDB documents are stored as BSON documents."
+        },
+        {
+          "id": "C",
+          "text": "MongoDB documents have a flexible schema."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 4
+        }
+      ],
+      "id": "q_004"
+    },
+    {
+      "question": "Describe the workload for a given simplicity application, we should identify",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Most frequent Operation"
+        },
+        {
+          "id": "B",
+          "text": "quantily ops"
+        },
+        {
+          "id": "C",
+          "text": "quatify ops"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 5
+        }
+      ],
+      "id": "q_005"
+    },
+    {
+      "question": "Given the following schema for the products collection: {id: ObjectId, product_name : String, product_id: String}. And the following index on the products collection: {product_id: 1}. Which of the following queries will use the given index to perform the sorting of the returned documents?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "db.products.find({ product_name: 'Soap' }).sort({ product_id: 1 })"
+        },
+        {
+          "id": "B",
+          "text": "db.products.find({ product_id: '57d7a1' }).sort({ product_id: -1 })"
+        },
+        {
+          "id": "C",
+          "text": "db.products.find({}).sort({ product_id: 1 })"
+        },
+        {
+          "id": "D",
+          "text": "db.products.find({}).sort({ product_id: -1 })"
+        },
+        {
+          "id": "E",
+          "text": "db.products.find({ product_name: 'Wax' }).sort({ product_name: 1 })"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 6
+        }
+      ],
+      "id": "q_006"
+    },
+    {
+      "question": "Point out the correct statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "One-to-One Relationships with document references presents a data model that uses embedded documents to describe one-to-one relationships between connected data"
+        },
+        {
+          "id": "B",
+          "text": "One-to-One Relationships with embedded documents presents a data model that uses embedded documents to describe one-to-one relationships between connected data"
+        },
+        {
+          "id": "C",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "One-to-Many Relationships with embedded documents presents a data model that uses embedded documents to describe one-to-one relationships between connected data"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 7
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 4
+        }
+      ],
+      "id": "q_007"
+    },
+    {
+      "question": "The _________ References pattern stores each tree node in array the id(s) of the node’s children.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Root"
+        },
+        {
+          "id": "B",
+          "text": "Paren"
+        },
+        {
+          "id": "C",
+          "text": "Child"
+        },
+        {
+          "id": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 8
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 8
+        }
+      ],
+      "id": "q_008"
+    },
+    {
+      "question": "Why did we introduce the one-to-zillions relationship in our modeling notation?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "To address the fact that a crow's foot has 5 fingers, not 3."
+        },
+        {
+          "id": "B",
+          "text": "To address the fact that the concept of relationship linked to a huge number of entitites is missing in normal crow's foot notation."
+        },
+        {
+          "id": "C",
+          "text": "To highlight the fact that huge cardinalities may impact design choices."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 9
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 25
+        }
+      ],
+      "id": "q_009"
+    },
+    {
+      "question": "Point out the wrong statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "You can also maintain copies in different data centers to increase the locality and availability of data for distributed applications"
+        },
+        {
+          "id": "C",
+          "text": "Clients have the ability to send read and write operations to different servers"
+        },
+        {
+          "id": "D",
+          "text": "In all cases, you can use replication to increase read capacity"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 10
+        }
+      ],
+      "id": "q_010"
+    },
+    {
+      "question": "Which of the following statements are true about data modeling using MongoDB?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "MongoDB is schema-less so you should not worry about designing a schema for your models."
+        },
+        {
+          "id": "B",
+          "text": "MongoDB will help you iterate on the schema designs of your models throughout your application's lifecycle."
+        },
+        {
+          "id": "C",
+          "text": "MongoDB should only be used for unstructured datasets."
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "explanation": "Schema linh hoạt vẫn cần thiết kế mô hình. Chỉ B đúng: MongoDB hỗ trợ cải tiến schema trong vòng đời ứng dụng.",
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 11
+        }
+      ],
+      "id": "q_011",
+      "answer_review": {
+        "date": "2026-11-14",
+        "status": "corrected_against_official_documentation",
+        "reason": "Schema flexibility does not remove the need to design a schema.",
+        "source_url": "https://www.mongodb.com/docs/manual/data-modeling/best-practices/"
+      }
+    },
+    {
+      "question": "The most frequent operations in a given application are",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The read operations"
+        },
+        {
+          "id": "B",
+          "text": "The write operations"
+        },
+        {
+          "id": "C",
+          "text": "The read and write operations"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 12
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 22
+        }
+      ],
+      "id": "q_012"
+    },
+    {
+      "question": "Which of the following is not a usual constraint that would impact your data model for MongoDB?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "RAM"
+        },
+        {
+          "id": "B",
+          "text": "Disk Drives"
+        },
+        {
+          "id": "C",
+          "text": "Security"
+        },
+        {
+          "id": "D",
+          "text": "Operating System"
+        },
+        {
+          "id": "E",
+          "text": "Network"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 13
+        }
+      ],
+      "id": "q_013"
+    },
+    {
+      "question": "Point out the correct statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "With MongoDB, you cannot embed related data in a single structure or document"
+        },
+        {
+          "id": "C",
+          "text": "is generally known as “denormalized” models"
+        },
+        {
+          "id": "D",
+          "text": "The key consideration for the structure of your documents is the decision to embed or to use references"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 14
+        }
+      ],
+      "id": "q_014"
+    },
+    {
+      "question": "Which of the following pattern is best for static trees that do not change?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Root"
+        },
+        {
+          "id": "B",
+          "text": "Child"
+        },
+        {
+          "id": "C",
+          "text": "Parent"
+        },
+        {
+          "id": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 15
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 13
+        }
+      ],
+      "id": "q_015"
+    },
+    {
+      "question": "Which of the following is not part of the first phase of the data modeling methodology?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Identifying the durability of each write operation."
+        },
+        {
+          "id": "B",
+          "text": "Listing the read operations."
+        },
+        {
+          "id": "C",
+          "text": "Quantifying each of the operations in terms of latency and frequency."
+        },
+        {
+          "id": "D",
+          "text": "Listing the write operations."
+        },
+        {
+          "id": "E",
+          "text": "Identifying the relationships between the units of data."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 16
+        },
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 71
+        }
+      ],
+      "id": "q_016"
+    },
+    {
+      "question": "A _______ set is a group of mongod instances that host the same data set.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "sorted"
+        },
+        {
+          "id": "B",
+          "text": "replica"
+        },
+        {
+          "id": "C",
+          "text": "radii"
+        },
+        {
+          "id": "D",
+          "text": "copy"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 17
+        }
+      ],
+      "id": "q_017"
+    },
+    {
+      "question": "Point out the wrong statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "MongoDB can return sorted results by using the ordering in the index"
+        },
+        {
+          "id": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "C",
+          "text": "Fundamentally, indexes in MongoDB is different to indexes in other database systems"
+        },
+        {
+          "id": "D",
+          "text": "MongoDB defines indexes at the collection level and supports indexes on any field or sub-field of the documents in a MongoDB collection"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 18
+        }
+      ],
+      "id": "q_018"
+    },
+    {
+      "question": "_________ operations that use an index often have better performance than those that do not use an index.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Update"
+        },
+        {
+          "id": "B",
+          "text": "Delete"
+        },
+        {
+          "id": "C",
+          "text": "Select"
+        },
+        {
+          "id": "D",
+          "text": "Sort"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 19
+        }
+      ],
+      "id": "q_019"
+    },
+    {
+      "question": "The key consideration for the structure of your documents is the decision to embed or to use references",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "TRUE"
+        },
+        {
+          "id": "B",
+          "text": "FALSE"
+        },
+        {
+          "id": "C",
+          "text": "Can be true or false"
+        },
+        {
+          "id": "D",
+          "text": "Can not say"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 20
+        }
+      ],
+      "id": "q_020"
+    },
+    {
+      "question": "MongoDB indexes use a _______ data structure.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hash"
+        },
+        {
+          "id": "B",
+          "text": "B-tree"
+        },
+        {
+          "id": "C",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "Map"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Index thông thường trong MongoDB dùng cấu trúc B-tree; lựa chọn Map trong khóa đáp án cũ không đúng.",
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 21
+        }
+      ],
+      "id": "q_021",
+      "answer_review": {
+        "date": "2026-11-14",
+        "status": "corrected_against_official_documentation",
+        "reason": "Ordinary MongoDB indexes use a B-tree structure, not Map.",
+        "source_url": "https://www.mongodb.com/docs/manual/core/indexes/index-types/index-compound/"
+      }
+    },
+    {
+      "question": "The embedded data model has the following disadvantages:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "It can lead to data duplication."
+        },
+        {
+          "id": "B",
+          "text": "We can read and update data in a single database operation."
+        },
+        {
+          "id": "C",
+          "text": "The maximum size of a MongoDB document is 16MB, which is why care must be taken before embedding documents in other documents."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 22
+        }
+      ],
+      "id": "q_022"
+    },
+    {
+      "question": "___________ data models allow applications to store related pieces of information in the same database record.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reference"
+        },
+        {
+          "id": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "C",
+          "text": "Embedded"
+        },
+        {
+          "id": "D",
+          "text": "External"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 23
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 29
+        }
+      ],
+      "id": "q_023"
+    },
+    {
+      "question": "The data in MongoDB has a flexible schema?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "True"
+        },
+        {
+          "id": "B",
+          "text": "False"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 24
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 5
+        }
+      ],
+      "id": "q_024"
+    },
+    {
+      "question": "Which of the following pattern may provide a suitable solution for storing graphs?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parent"
+        },
+        {
+          "id": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "C",
+          "text": "Root"
+        },
+        {
+          "id": "D",
+          "text": "Child"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 25
+        }
+      ],
+      "id": "q_025"
+    },
+    {
+      "question": "When should you ever read from secondaries?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "When doing ad-hoc queries and analytic jobs."
+        },
+        {
+          "id": "B",
+          "text": "To increase performance in a write-heavy system."
+        },
+        {
+          "id": "C",
+          "text": "To provide reads with lower latency."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 26
+        }
+      ],
+      "id": "q_026"
+    },
+    {
+      "question": "The ______ index is unique and prevents clients from inserting two documents with the same value for the _id field.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "_def"
+        },
+        {
+          "id": "B",
+          "text": "$default"
+        },
+        {
+          "id": "C",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "_id"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 27
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 15
+        }
+      ],
+      "id": "q_027"
+    },
+    {
+      "question": "MongoDB supports searching by ___.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Field"
+        },
+        {
+          "id": "B",
+          "text": "Range queries"
+        },
+        {
+          "id": "C",
+          "text": "All of the mentioned above"
+        },
+        {
+          "id": "D",
+          "text": "Regular expression searches"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 28
+        }
+      ],
+      "id": "q_028"
+    },
+    {
+      "question": "Point out the correct statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The key challenge in data modeling is balancing the needs of the application, the performance characteristics of the database engine, and the data retrieval patterns"
+        },
+        {
+          "id": "B",
+          "text": "In practice, the documents in a collection share a different structure"
+        },
+        {
+          "id": "C",
+          "text": "Data in MongoDB has a flexible schema"
+        },
+        {
+          "id": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 29
+        }
+      ],
+      "id": "q_029"
+    },
+    {
+      "question": "Which one of the following scenarios is the best candidate to use the Extended Reference Pattern to avoid doing additional reads through joins/lookups?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "An app needs to retrieve a product and its ten most recent reviews."
+        },
+        {
+          "id": "B",
+          "text": "An order model needs to store the product ID, the price sold, and the quantity ordered for each product in an order."
+        },
+        {
+          "id": "C",
+          "text": "A product model needs to store a counter representing the number of times it was purchased."
+        },
+        {
+          "id": "D",
+          "text": "A product model needs to store references to images of the product that are kept in an external location outside the database."
+        },
+        {
+          "id": "E",
+          "text": "An app needs to retrieve a product and information about its supplier."
+        }
+      ],
+      "correct_answer": "E",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 30
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 16
+        }
+      ],
+      "id": "q_030"
+    },
+    {
+      "question": "The create operations in database:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "All of them"
+        },
+        {
+          "id": "B",
+          "text": "is an operation which change data that already exists in a database"
+        },
+        {
+          "id": "C",
+          "text": "is an operation which involve writing data to the database"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 31
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 30
+        }
+      ],
+      "id": "q_031"
+    },
+    {
+      "question": "A document is a set of ___.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the mentioned above"
+        },
+        {
+          "id": "B",
+          "text": "Activity pair set"
+        },
+        {
+          "id": "C",
+          "text": "Key-value pairs"
+        },
+        {
+          "id": "D",
+          "text": "Application pairs"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 32
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 21
+        }
+      ],
+      "id": "q_032"
+    },
+    {
+      "question": "The data model available within MongoDB allows us to represent ___.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hierarchical relationships"
+        },
+        {
+          "id": "B",
+          "text": "None of the mentioned abov"
+        },
+        {
+          "id": "C",
+          "text": "Able to handle complex structures"
+        },
+        {
+          "id": "D",
+          "text": "Both All"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 33
+        }
+      ],
+      "id": "q_033"
+    },
+    {
+      "question": "Point out the correct statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "The index stores the location of a specific field or set of fields, ordered by the value of the field"
+        },
+        {
+          "id": "C",
+          "text": "Indexes support the efficient execution of queries in MongoDB"
+        },
+        {
+          "id": "D",
+          "text": "If an appropriate index exists for a query, MongoDB cannot use the index to limit the number of documents it must inspect"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 34
+        }
+      ],
+      "id": "q_034"
+    },
+    {
+      "question": "Which of the following pattern is more straightforward to use?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Array of Ancestor"
+        },
+        {
+          "id": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "C",
+          "text": "Nested Sets"
+        },
+        {
+          "id": "D",
+          "text": "Materialized Paths"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 35
+        }
+      ],
+      "id": "q_035"
+    },
+    {
+      "question": "Amongst which of the following is / are true about MongoDB?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "High performance database"
+        },
+        {
+          "id": "B",
+          "text": "MongoDB is a cross-platform database"
+        },
+        {
+          "id": "C",
+          "text": "Document oriented database"
+        },
+        {
+          "id": "D",
+          "text": "All of the mentioned above"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 36
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 28
+        }
+      ],
+      "id": "q_036"
+    },
+    {
+      "question": "MongoDB stores documents in ___.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collections"
+        },
+        {
+          "id": "B",
+          "text": "None of the mentioned above"
+        },
+        {
+          "id": "C",
+          "text": "Indexes"
+        },
+        {
+          "id": "D",
+          "text": "Store"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 37
+        }
+      ],
+      "id": "q_037"
+    },
+    {
+      "question": "Which of the following are valid concerns regarding duplication, staleness and referential integrity management in a MongoDB database and appropriate resolution techniques?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data staleness issues can be minimized with frequent batch updates."
+        },
+        {
+          "id": "B",
+          "text": "Data duplication should not exist and can be avoided with multi-document transactions."
+        },
+        {
+          "id": "C",
+          "text": "Data integrity issues can be minimized by using multi-document transactions."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 38
+        }
+      ],
+      "id": "q_038"
+    },
+    {
+      "question": "Point out the wrong statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data in MongoDB has a flexible schema"
+        },
+        {
+          "id": "B",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "C",
+          "text": "Decisions that affect how you model data can affect application performance and database capacity"
+        },
+        {
+          "id": "D",
+          "text": "Collections do enforce document structure"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 39
+        }
+      ],
+      "id": "q_039"
+    },
+    {
+      "question": "Point out the wrong statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "Replication allows you to recover from hardware failure and service interruptions"
+        },
+        {
+          "id": "C",
+          "text": "With multiple copies of data on different database servers, replication protects a database from the loss of a single server"
+        },
+        {
+          "id": "D",
+          "text": "Replication provides redundancy and increases data availability"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 40
+        }
+      ],
+      "id": "q_040"
+    },
+    {
+      "question": "Which one of the following scenarios is the best candidate for use of the Subset Pattern?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The working set does not fit in memory and it is difficult to scale the hardware."
+        },
+        {
+          "id": "B",
+          "text": "The documents are too big."
+        },
+        {
+          "id": "C",
+          "text": "The developers of the system have left and no one understands the application."
+        },
+        {
+          "id": "D",
+          "text": "The system is accessing the disk too frequently"
+        },
+        {
+          "id": "E",
+          "text": "The system is running out of RAM."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 41
+        }
+      ],
+      "id": "q_041"
+    },
+    {
+      "question": "MongoDB can provide high availability with replica sets?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "False"
+        },
+        {
+          "id": "B",
+          "text": "True"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 42
+        }
+      ],
+      "id": "q_042"
+    },
+    {
+      "question": "MongoDB uses ______ indexes to index the content stored in arrays.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "none of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "singlekey"
+        },
+        {
+          "id": "C",
+          "text": "multikey"
+        },
+        {
+          "id": "D",
+          "text": "compkey"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 43
+        }
+      ],
+      "id": "q_043"
+    },
+    {
+      "question": "A record in MongoDB is a ___.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the mentioned above"
+        },
+        {
+          "id": "B",
+          "text": "Table"
+        },
+        {
+          "id": "C",
+          "text": "Application"
+        },
+        {
+          "id": "D",
+          "text": "Document"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 44
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 18
+        }
+      ],
+      "id": "q_044"
+    },
+    {
+      "question": "The maximum size of a MongoDB document is",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 MB"
+        },
+        {
+          "id": "B",
+          "text": "16 MB"
+        },
+        {
+          "id": "C",
+          "text": "2 MB"
+        },
+        {
+          "id": "D",
+          "text": "There is no maximum size. It depends on RAM"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 45
+        }
+      ],
+      "id": "q_045"
+    },
+    {
+      "question": "Which of the following are use cases in which you should model your data for performance rather than simplicity?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "There is not an applicable design pattern to the solution."
+        },
+        {
+          "id": "B",
+          "text": "The application is being developed by 100 engineers."
+        },
+        {
+          "id": "C",
+          "text": "It is expected that the solution will be designed with only 10 shards."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 46
+        }
+      ],
+      "id": "q_046"
+    },
+    {
+      "question": "From a performance standpoint, when working with a distributed database it's important to consider...",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Latency"
+        },
+        {
+          "id": "B",
+          "text": "Routed Queries"
+        },
+        {
+          "id": "C",
+          "text": "Reading from secondaries only"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 47
+        }
+      ],
+      "id": "q_047"
+    },
+    {
+      "question": "______________ documents capture relationships between data by storing related data in a single document structure.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "External"
+        },
+        {
+          "id": "B",
+          "text": "Internal"
+        },
+        {
+          "id": "C",
+          "text": "Capped"
+        },
+        {
+          "id": "D",
+          "text": "Embedded"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 48
+        },
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 62
+        }
+      ],
+      "id": "q_048"
+    },
+    {
+      "question": "What does the term “atomic” mean in the context of relational databases?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A tuple that cannot be reduced."
+        },
+        {
+          "id": "B",
+          "text": "One unit of information that cannot be decomposed."
+        },
+        {
+          "id": "C",
+          "text": "A column or row of data. Depends on the context."
+        },
+        {
+          "id": "D",
+          "text": "Fixed schema of a particular database."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 49
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 12
+        }
+      ],
+      "id": "q_049"
+    },
+    {
+      "question": "Indexes supported by MongoDB:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Multikey Indexes"
+        },
+        {
+          "id": "B",
+          "text": "All of the above"
+        },
+        {
+          "id": "C",
+          "text": "Compound Indexe"
+        },
+        {
+          "id": "D",
+          "text": "Geospatial Indexes"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 50
+        }
+      ],
+      "id": "q_050"
+    },
+    {
+      "question": "MongoDB provides a ________ index type that supports searching for string content in a collection.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "char"
+        },
+        {
+          "id": "B",
+          "text": "string"
+        },
+        {
+          "id": "C",
+          "text": "none of the mentione"
+        },
+        {
+          "id": "D",
+          "text": "text"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 51
+        }
+      ],
+      "id": "q_051"
+    },
+    {
+      "question": "Replica sets provide high availability using automatic ________",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "failover"
+        },
+        {
+          "id": "B",
+          "text": "failure"
+        },
+        {
+          "id": "C",
+          "text": "replication"
+        },
+        {
+          "id": "D",
+          "text": "all of the mentioned"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 52
+        }
+      ],
+      "id": "q_052"
+    },
+    {
+      "question": "MongoDB also supports user-defined indexes on multiple fields called",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "compound"
+        },
+        {
+          "id": "B",
+          "text": "composite"
+        },
+        {
+          "id": "C",
+          "text": "none of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "candidate"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 53
+        }
+      ],
+      "id": "q_053"
+    },
+    {
+      "question": "Which of the following relationship uses references to describe documents between connected data?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "One-to-One Relationships with Embedded Documents"
+        },
+        {
+          "id": "B",
+          "text": "One-to-Many Relationships with Embedded Documents"
+        },
+        {
+          "id": "C",
+          "text": "One-to-Many Relationships with Document References"
+        },
+        {
+          "id": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Câu hỏi yêu cầu quan hệ dùng references, nên chọn One-to-Many Relationships with Document References.",
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 54
+        }
+      ],
+      "id": "q_054",
+      "answer_review": {
+        "date": "2026-11-14",
+        "status": "corrected_against_official_documentation",
+        "reason": "The named relationship using references is One-to-Many with Document References.",
+        "source_url": "https://www.mongodb.com/docs/manual/tutorial/model-referenced-one-to-many-relationships-between-documents/"
+      }
+    },
+    {
+      "question": "To provide high availability and data consistency, in a production sharded cluster, each shard is a ___________",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "partitio"
+        },
+        {
+          "id": "B",
+          "text": "all of the mentioned"
+        },
+        {
+          "id": "C",
+          "text": "replica set"
+        },
+        {
+          "id": "D",
+          "text": "cluster"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 55
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 11
+        }
+      ],
+      "id": "q_055"
+    },
+    {
+      "question": "Which of the following is used to avoid repetition of data in MongoDB schema?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collectors"
+        },
+        {
+          "id": "B",
+          "text": "Cursor"
+        },
+        {
+          "id": "C",
+          "text": "References"
+        },
+        {
+          "id": "D",
+          "text": "DeReferences"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 56
+        },
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 84
+        }
+      ],
+      "id": "q_056"
+    },
+    {
+      "question": "Which of the following statements regarding indexes are true?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Indexes can decrease write, update, and delete performance."
+        },
+        {
+          "id": "B",
+          "text": "The _id field is automatically indexed on all collections."
+        },
+        {
+          "id": "C",
+          "text": "Indexes reduce the number of documents MongoDB needs to examine to satisfy a query."
+        },
+        {
+          "id": "D",
+          "text": "Indexes are used to increase the speed of our queries."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 57
+        }
+      ],
+      "id": "q_057"
+    },
+    {
+      "question": "Point out the wrong statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "There is a practical maximum capability for vertical scaling"
+        },
+        {
+          "id": "B",
+          "text": "cloud-based providers may only allow users to provision smaller instances"
+        },
+        {
+          "id": "C",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "Scaling by adding capacity do not have limitations."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 58
+        }
+      ],
+      "id": "q_058"
+    },
+    {
+      "question": "What is MongoDB Data Modeling?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Also, common fields in a collection can contain different types of data. This helps in easy mapping."
+        },
+        {
+          "id": "B",
+          "text": "It is a schema-less database or we can say, it has a flexible schema."
+        },
+        {
+          "id": "C",
+          "text": "We know that MongoDB is a document-oriented database or NoSQL database."
+        },
+        {
+          "id": "D",
+          "text": "Unlike the structured database, where we need to determine table’s schema in advance, MongoDB is very flexible in this area."
+        },
+        {
+          "id": "E",
+          "text": "We can have documents containing different sets of fields or structures in the same collection."
+        },
+        {
+          "id": "F",
+          "text": "MongoDB deals in collections, documents, and fields."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 59
+        }
+      ],
+      "id": "q_059"
+    },
+    {
+      "question": "Which one of the following scenarios is best suited for the application of the Attribute Pattern?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The documents are large."
+        },
+        {
+          "id": "B",
+          "text": "The system is accessing the disk too frequently."
+        },
+        {
+          "id": "C",
+          "text": "Some fields share a number of characteristics, and we want to search across those fields."
+        },
+        {
+          "id": "D",
+          "text": "The working set does not fit in memory."
+        },
+        {
+          "id": "E",
+          "text": "The documents need strict validation."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 60
+        }
+      ],
+      "id": "q_060"
+    },
+    {
+      "question": "Which of the following are valid ways to represent a one-to-one relationship with the document model in MongoDB?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Embed the fields in the document."
+        },
+        {
+          "id": "B",
+          "text": "Link to a single document in another collection."
+        },
+        {
+          "id": "C",
+          "text": "Embed the fields as a sub-document in the document."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 61
+        },
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 67
+        }
+      ],
+      "id": "q_061"
+    },
+    {
+      "question": "Consider a one-to-many relationship observed between a county and the cities in that county. Which of the following are valid ways to represent this one-to-many relationship with the document model in MongoDB?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Embed the entities for the cities as an array of sub-documents in the corresponding county document."
+        },
+        {
+          "id": "B",
+          "text": "Have a collection for the counties and a collection for the cities with each city document having a field to reference the document of its county."
+        },
+        {
+          "id": "C",
+          "text": "Embed all the fields for a city as a subdocument in the corresponding county document."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 63
+        }
+      ],
+      "id": "q_062"
+    },
+    {
+      "question": "Field is a name-value pair in a ___.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document"
+        },
+        {
+          "id": "B",
+          "text": "Table"
+        },
+        {
+          "id": "C",
+          "text": "None of the mentioned above"
+        },
+        {
+          "id": "D",
+          "text": "Attribute"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 64
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 2
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 23
+        }
+      ],
+      "id": "q_063"
+    },
+    {
+      "question": "__________ define what records to select for read, update, and delete operations.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "Update definitions"
+        },
+        {
+          "id": "C",
+          "text": "Query optimizer"
+        },
+        {
+          "id": "D",
+          "text": "Query selector"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 65
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 26
+        }
+      ],
+      "id": "q_064"
+    },
+    {
+      "question": "A ____________ data model with embedded data combines all related data for a represented entity in a single document.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "relational"
+        },
+        {
+          "id": "B",
+          "text": "normalized"
+        },
+        {
+          "id": "C",
+          "text": "denormalized"
+        },
+        {
+          "id": "D",
+          "text": "non relational"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 66
+        }
+      ],
+      "id": "q_065"
+    },
+    {
+      "question": "Failover allows a ________ member to become primary if primary is unavailable.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Secondary"
+        },
+        {
+          "id": "B",
+          "text": "Primary"
+        },
+        {
+          "id": "C",
+          "text": "ViewState"
+        },
+        {
+          "id": "D",
+          "text": "Hidden"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 68
+        }
+      ],
+      "id": "q_066"
+    },
+    {
+      "question": "MongoDB supports sharding through the configuration of a sharded ______",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "shapes"
+        },
+        {
+          "id": "B",
+          "text": "clusters"
+        },
+        {
+          "id": "C",
+          "text": "sets"
+        },
+        {
+          "id": "D",
+          "text": "all of the mentioned"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 69
+        }
+      ],
+      "id": "q_067"
+    },
+    {
+      "question": "Point out the wrong statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "When designing data models, always consider the application usage of the data (i.e. queries, updates, and processing of the data) as well as the inherent structure of the data itself"
+        },
+        {
+          "id": "B",
+          "text": "The key decision in designing data models for MongoDB applications revolves around the structure of documents and how the application represents relationships between data"
+        },
+        {
+          "id": "C",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "There are two tools that allow applications to represent these relationships: references and embedded documents"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 70
+        }
+      ],
+      "id": "q_068"
+    },
+    {
+      "question": "NoSQL is not a ___.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Communication set"
+        },
+        {
+          "id": "B",
+          "text": "None of the mentioned above"
+        },
+        {
+          "id": "C",
+          "text": "Relational database"
+        },
+        {
+          "id": "D",
+          "text": "Network database"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 72
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 17
+        }
+      ],
+      "id": "q_069"
+    },
+    {
+      "question": "Point out the correct statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The query to retrieve the parent of a node is fast and straightforward"
+        },
+        {
+          "id": "B",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "C",
+          "text": "The query to retrieve the parent of a node is slow and complex"
+        },
+        {
+          "id": "D",
+          "text": "The query to retrieve the parent of a node is slow and straightforward"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 73
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 1
+        }
+      ],
+      "id": "q_070"
+    },
+    {
+      "question": "A replica set can have only ________ primary.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two"
+        },
+        {
+          "id": "B",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "C",
+          "text": "Three"
+        },
+        {
+          "id": "D",
+          "text": "One"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 74
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 20
+        }
+      ],
+      "id": "q_071"
+    },
+    {
+      "question": "Which other type of index is mostly closely related to text indexes?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compound indexes"
+        },
+        {
+          "id": "B",
+          "text": "Multi-key indexes"
+        },
+        {
+          "id": "C",
+          "text": "Single-key indexes"
+        },
+        {
+          "id": "D",
+          "text": "Partial indexes"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 75
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 10
+        }
+      ],
+      "id": "q_072"
+    },
+    {
+      "question": "Which of the following statements are true about one-to-zillions relationships?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "The relationship representations that embed documents are not recommended."
+        },
+        {
+          "id": "B",
+          "text": "It is a special case of the one-to-many relationship."
+        },
+        {
+          "id": "C",
+          "text": "We must take extra care when writing queries that retrieve data on the zillions side."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 76
+        }
+      ],
+      "id": "q_073"
+    },
+    {
+      "question": "MongoDB is one of the leading NoSQL databases?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "False"
+        },
+        {
+          "id": "B",
+          "text": "True"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 77
+        }
+      ],
+      "id": "q_074"
+    },
+    {
+      "question": "Point out the wrong statement.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "An index supports a query when the index contains all the fields scanned by the query"
+        },
+        {
+          "id": "B",
+          "text": "Creating indexes that support queries results in greatly increased query performance"
+        },
+        {
+          "id": "C",
+          "text": "The query scans the index and the collection"
+        },
+        {
+          "id": "D",
+          "text": "None of the mentioned"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 78
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 24
+        }
+      ],
+      "id": "q_075"
+    },
+    {
+      "question": "The ________ Links pattern provides a simple solution to tree storage but requires multiple queries to retrieve subtrees.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "Parent"
+        },
+        {
+          "id": "C",
+          "text": "Child"
+        },
+        {
+          "id": "D",
+          "text": "Root"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 79
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 27
+        }
+      ],
+      "id": "q_076"
+    },
+    {
+      "question": "Which of the following is/are true?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vertical scaling is generally cheaper than horizontal scaling."
+        },
+        {
+          "id": "B",
+          "text": "Ordered bulk operations are faster than unordered."
+        },
+        {
+          "id": "C",
+          "text": "Picking a good shard key is one of the most important parts of sharding."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 80
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 19
+        }
+      ],
+      "id": "q_077"
+    },
+    {
+      "question": "Normalized data models describe relationships using ___________ between documents.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "None of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "relativeness"
+        },
+        {
+          "id": "C",
+          "text": "evaluation"
+        },
+        {
+          "id": "D",
+          "text": "references"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 81
+        },
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 89
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 14
+        }
+      ],
+      "id": "q_078"
+    },
+    {
+      "question": "_______ scaling adds more CPU and storage resources to increase capacity.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Horizontal"
+        },
+        {
+          "id": "B",
+          "text": "Partition"
+        },
+        {
+          "id": "C",
+          "text": "All of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "Vertical"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 82
+        }
+      ],
+      "id": "q_079"
+    },
+    {
+      "question": "________ store the relationships between data by including links or references from one document to another.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Capped"
+        },
+        {
+          "id": "B",
+          "text": "External"
+        },
+        {
+          "id": "C",
+          "text": "References"
+        },
+        {
+          "id": "D",
+          "text": "Embedded"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 83
+        }
+      ],
+      "id": "q_080"
+    },
+    {
+      "question": "The embedded data model has the following advantages:",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "We can read and update data in a single database operation"
+        },
+        {
+          "id": "B",
+          "text": "No data duplication"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 85
+        }
+      ],
+      "id": "q_081"
+    },
+    {
+      "question": "All other instances, secondaries, apply operations from the _________ so that they have the same data set.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "center"
+        },
+        {
+          "id": "B",
+          "text": "primary"
+        },
+        {
+          "id": "C",
+          "text": "none of the mentioned"
+        },
+        {
+          "id": "D",
+          "text": "secondary"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 86
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 7
+        }
+      ],
+      "id": "q_082"
+    },
+    {
+      "question": "Which of the following is true regarding partial indexes?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Partial indexes can be used to reduce the number of keys in an index."
+        },
+        {
+          "id": "B",
+          "text": "Partial indexes represent a superset of the functionality of sparse indexes."
+        },
+        {
+          "id": "C",
+          "text": "Partial indexes don't support a uniqueness constraint."
+        },
+        {
+          "id": "D",
+          "text": "Partial indexes support compound indexes."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 87
+        }
+      ],
+      "id": "q_083"
+    },
+    {
+      "question": "In MongoDB, write operations are atomic at the __________ level.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "all of the mentioned"
+        },
+        {
+          "id": "B",
+          "text": "row"
+        },
+        {
+          "id": "C",
+          "text": "document"
+        },
+        {
+          "id": "D",
+          "text": "collection"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 88
+        },
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 6
+        }
+      ],
+      "id": "q_084"
+    },
+    {
+      "question": "Which of the following phases are included in our data modeling methodology for MongoDB?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Identify the relationships between models."
+        },
+        {
+          "id": "B",
+          "text": "Identifying the workload of the system."
+        },
+        {
+          "id": "C",
+          "text": "Applying schema design patterns."
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "Trắc nghiệm về MongoDB - Câu hỏi trắc nghiệm và Kiến thức cơ bản.md",
+          "question_number": 90
+        }
+      ],
+      "id": "q_085"
+    },
+    {
+      "id": "q_086",
+      "question": "divides the data set and distributes the data over multiple servers, or shards.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sharding"
+        },
+        {
+          "id": "B",
+          "text": "Vertical"
+        },
+        {
+          "id": "C",
+          "text": "Partition"
+        },
+        {
+          "id": "D",
+          "text": "All of the mentioned"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "sources": [
+        {
+          "file": "original-mongodb-mcq-from-lms.md",
+          "question_number": 9
+        }
+      ]
+    },
+    {
+      "id": "q_418",
+      "question": "Which of the following queries can use an index on the zip field?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "db.addresses.find()"
+        },
+        {
+          "id": "B",
+          "text": "db.addresses.find({ zip: 55555 })"
+        },
+        {
+          "id": "C",
+          "text": "db.addresses.find({ city: \"Newark\", state: \"NJ\" })"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Truy vấn db.addresses.find({ zip: 55555 }) lọc theo điều kiện bằng trên trường zip, nên có thể dùng index đơn { zip: 1 } để tìm các document phù hợp. find() không có điều kiện lọc; truy vấn theo city và state không lọc theo zip, nên hai lựa chọn đó không tận dụng index zip để tìm kiếm theo điều kiện đã cho. “Có thể dùng” không có nghĩa bộ tối ưu luôn chọn index: kế hoạch thực tế phụ thuộc dữ liệu và độ chọn lọc.",
+      "points": 1,
+      "origin": "user_supplied_screenshot",
+      "topic": "Single-field indexes",
+      "question_group": "original_mongodb_questions",
+      "sources": [
+        {
+          "title": "User-provided practice question screenshot",
+          "file": "mongodb-zip-index-20261115.png",
+          "accessed_on": "2026-11-15"
+        },
+        {
+          "title": "MongoDB — Create an Index on a Single Field",
+          "url": "https://www.mongodb.com/docs/manual/core/indexes/index-types/index-single/create-single-field-index/",
+          "accessed_on": "2026-11-15"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

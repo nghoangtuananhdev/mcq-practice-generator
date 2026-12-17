@@ -1,0 +1,4 @@
+app/node_modules/
+app/test-results/
+app/coverage/
+.DS_Store

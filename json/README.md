@@ -1,0 +1,14 @@
+# Tài liệu JSON
+
+- `mongodb_mcq_unique.json`: bộ tổng 418 câu; giữ nguyên 417 câu trước đó và bổ sung câu zip-index theo yêu cầu ngày 15/11/2026.
+- `default-quiz.json`: bộ tổng mặc định tương ứng, được đóng gói trong app để mở ngoại tuyến mà không cần `fetch` qua `file://`.
+- `*.bak`: bản sao lưu có sẵn trước cập nhật, giữ nguyên.
+
+Đặt bộ JSON mới tại đây để quản lý tài liệu, rồi dùng **Nhập bộ câu hỏi** trong app. App không tự nhập các file trong thư mục; tiến độ vẫn nằm trong trình duyệt.
+
+Sửa `default-quiz.json` chỉ thay đổi mặc định cho người dùng mới sau khi build. App không tự thay thế các bộ đã lưu trong trình duyệt.
+
+- `mongodb_mcq_original.json`: 86 câu gốc giữ nguyên + câu zip-index mới, tổng 87 câu. Giữ quiz ID gốc để xác định cùng nguồn; dùng cho lưu trữ/phân phối bộ gốc, không cần nhập lại để cập nhật phiên đang học.
+- `question-updates.json`: câu mới và danh sách nhận diện nhóm 86 câu, dùng cho cập nhật nối tiếp không reset tiến độ.
+- `mongodb-zip-index-20261115.png`: ảnh câu hỏi người dùng cung cấp.
+- `*.before-zip-index-20261115.bak`: bản JSON trước khi bổ sung câu mới.

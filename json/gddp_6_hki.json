@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "quiz_id": "gddp_6_hki",
+  "title": "Giáo dục địa phương 6 — Ôn tập cuối học kì I",
+  "language": "vi",
+  "metadata": {
+    "source": "Ôn tập kiểm tra CK1 nội dung GDĐP lớp 6, chủ đề 1, 2, 3. Trường THCS Huỳnh Văn Nghệ.",
+    "answer_policy": "Theo dấu khoanh trong bốn ảnh, chưa kiểm chứng độc lập. Câu 8 và 37 chọn B vì D đã bị gạch.",
+    "transcription_policy": "Khôi phục phần bị khuất ở câu 17 theo ngữ cảnh. Câu 38 lặp câu 21 và chỉ có ba lựa chọn trong ảnh."
+  },
+  "questions": [
+    {
+      "id": "gddp6_01",
+      "source_question": 1,
+      "question": "Thành phố Hồ Chí Minh hiện nay thuộc vùng địa lí nào của Việt Nam?",
+      "options": {
+        "A": "Đồng bằng sông Hồng.",
+        "B": "Đông Nam Bộ.",
+        "C": "Bắc Trung Bộ.",
+        "D": "Tây Nguyên."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_02",
+      "source_question": 2,
+      "question": "Thành phố Hồ Chí Minh bắt đầu hoạt động theo đơn vị hành chính mới từ ngày nào?",
+      "options": {
+        "A": "01/01/2025.",
+        "B": "30/04/2025.",
+        "C": "01/07/2025.",
+        "D": "01/01/2026."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_03",
+      "source_question": 3,
+      "question": "Diện tích hành chính của Thành phố Hồ Chí Minh sau khi sáp nhập khoảng bao nhiêu?",
+      "options": {
+        "A": "8 972,6 km².",
+        "B": "6 772,6 km².",
+        "C": "13 608 800 km².",
+        "D": "9 200 km²."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_04",
+      "source_question": 4,
+      "question": "Thành phố Hồ Chí Minh hiện nay được hình thành trên cơ sở sáp nhập những đơn vị hành chính cũ nào?",
+      "options": {
+        "A": "Thành phố Hồ Chí Minh, tỉnh Đồng Nai và tỉnh Bình Dương.",
+        "B": "Thành phố Hồ Chí Minh, tỉnh Bình Dương và tỉnh Bà Rịa – Vũng Tàu.",
+        "C": "Thành phố Hồ Chí Minh, tỉnh Đồng Nai và tỉnh Bà Rịa – Vũng Tàu.",
+        "D": "Thành phố Hồ Chí Minh, tỉnh Tây Ninh và tỉnh Bình Dương."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_05",
+      "source_question": 5,
+      "question": "Đặc điểm lãnh thổ của Thành phố Hồ Chí Minh hiện nay tạo điều kiện mở rộng không gian phát triển theo hướng nào?",
+      "options": {
+        "A": "Đô thị – công nghiệp – dịch vụ – biển đảo.",
+        "B": "Nông nghiệp – lâm nghiệp – miền núi.",
+        "C": "Cao nguyên – miền núi – nông nghiệp.",
+        "D": "Lâm nghiệp – khai khoáng – chăn nuôi."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_06",
+      "source_question": 6,
+      "question": "Thành phố Hồ Chí Minh hiện nay tiếp giáp với vùng biển nào sau đây?",
+      "options": {
+        "A": "Biển Đông.",
+        "B": "Vịnh Bắc Bộ.",
+        "C": "Biển Tây (Vịnh Thái Lan).",
+        "D": "Biển Andaman."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_07",
+      "source_question": 7,
+      "question": "Thành phố Hồ Chí Minh có lãnh thổ giáp Biển Đông tạo điều kiện thuận lợi cho phát triển ngành nào sau đây?",
+      "options": {
+        "A": "Kinh tế biển và du lịch biển.",
+        "B": "Khai thác than đá.",
+        "C": "Trồng cây ôn đới (rau, quả cao nguyên).",
+        "D": "Chăn nuôi tuần lộc."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_08",
+      "source_question": 8,
+      "question": "Vì sao địa hình tương đối bằng phẳng tạo thuận lợi cho phát triển kinh tế – xã hội ở Thành phố Hồ Chí Minh?",
+      "options": {
+        "A": "Vì địa hình bằng phẳng làm cho Thành phố không chịu ảnh hưởng của thiên tai.",
+        "B": "Vì địa hình tương đối bằng phẳng thuận lợi cho xây dựng đô thị, khu công nghiệp và phát triển giao thông.",
+        "C": "Vì địa hình bằng phẳng giúp Thành phố có nhiều khoáng sản kim loại.",
+        "D": "Vì địa hình bằng phẳng làm cho lượng mưa phân bố đều quanh năm."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_09",
+      "source_question": 9,
+      "question": "Dạng địa hình chủ yếu của Thành phố Hồ Chí Minh có đặc điểm như thế nào?",
+      "options": {
+        "A": "Nhiều dãy núi cao, địa hình hiểm trở.",
+        "B": "Có nhiều cao nguyên rộng lớn, địa hình cao.",
+        "C": "Địa hình tương đối bằng phẳng, thấp dần từ Tây Bắc xuống Đông Nam.",
+        "D": "Địa hình chủ yếu là đồi núi cao, thấp dần về phía Tây."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_10",
+      "source_question": 10,
+      "question": "Việc mở rộng lãnh thổ Thành phố Hồ Chí Minh hiện nay có ý nghĩa gì đối với sự phát triển của thành phố?",
+      "options": {
+        "A": "Tạo thêm không gian cho phát triển đô thị, công nghiệp, dịch vụ và kinh tế biển.",
+        "B": "Làm giảm không gian phát triển của thành phố.",
+        "C": "Thu hẹp các hoạt động kinh tế về khu vực đô thị.",
+        "D": "Hạn chế sự phát triển của các khu vực biển đảo."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_11",
+      "source_question": 11,
+      "question": "Thành phố Hồ Chí Minh nằm trong vùng khí hậu",
+      "options": {
+        "A": "nhiệt đới gió mùa.",
+        "B": "cận xích đạo gió mùa.",
+        "C": "ôn đới gió mùa.",
+        "D": "cận nhiệt địa trung hải."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_12",
+      "source_question": 12,
+      "question": "Khí hậu Thành phố Hồ Chí Minh có hai mùa rõ rệt là",
+      "options": {
+        "A": "mùa nóng và mùa lạnh.",
+        "B": "mùa xuân và mùa thu.",
+        "C": "mùa mưa và mùa khô.",
+        "D": "mùa đông và mùa hạ."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_13",
+      "source_question": 13,
+      "question": "Thành phố Hồ Chí Minh mới có các loại khoáng sản nào?",
+      "options": {
+        "A": "Dầu mỏ.",
+        "B": "Cát xây dựng.",
+        "C": "Khí thiên nhiên.",
+        "D": "Dầu mỏ, khí thiên nhiên, đá xây dựng và cát xây dựng."
+      },
+      "correct_answer": "D"
+    },
+    {
+      "id": "gddp6_14",
+      "source_question": 14,
+      "question": "Mùa mưa ở Thành phố Hồ Chí Minh thường kéo dài trong khoảng thời gian nào?",
+      "options": {
+        "A": "Từ tháng 1 đến tháng 4.",
+        "B": "Từ tháng 5 đến tháng 11.",
+        "C": "Từ tháng 12 đến tháng 3 năm sau.",
+        "D": "Từ tháng 2 đến tháng 6."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_15",
+      "source_question": 15,
+      "question": "Nội dung nào không phải là vai trò của hệ thống sông ngòi đối với đời sống và sản xuất ở Thành phố Hồ Chí Minh?",
+      "options": {
+        "A": "Cung cấp nước ngọt phục vụ sinh hoạt và sản xuất.",
+        "B": "Tạo điều kiện phát triển giao thông đường thủy và giao thương.",
+        "C": "Cung cấp nguồn thủy sản phục vụ đời sống và sản xuất.",
+        "D": "Cung cấp nguồn than đá lớn phục vụ phát triển công nghiệp."
+      },
+      "correct_answer": "D"
+    },
+    {
+      "id": "gddp6_16",
+      "source_question": 16,
+      "question": "Vì sao tài nguyên khoáng sản không phải là thế mạnh nổi bật của TP. Hồ Chí Minh?",
+      "options": {
+        "A": "Vì Thành phố không có bất kỳ loại khoáng sản nào.",
+        "B": "Vì khoáng sản của Thành phố chỉ có dầu mỏ.",
+        "C": "Vì tài nguyên khoáng sản tương đối nghèo, chủ yếu là vật liệu xây dựng và một ít than bùn.",
+        "D": "Vì tất cả khoáng sản đều tập trung ở khu vực trung tâm."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_17",
+      "source_question": 17,
+      "question": "Vị trí địa lí của Thành phố Hồ Chí Minh tạo điều kiện thuận lợi chủ yếu nào sau đây cho sự phát triển kinh tế – xã hội?",
+      "options": {
+        "A": "Mở rộng giao lưu và liên kết kinh tế trong nước, quốc tế.",
+        "B": "Hạn chế giao lưu với các khu vực khác.",
+        "C": "Làm giảm khả năng hội nhập kinh tế quốc tế.",
+        "D": "Chỉ tập trung phát triển các hoạt động nông nghiệp."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_18",
+      "source_question": 18,
+      "question": "Nhận định nào sau đây phản ánh đúng đặc điểm tài nguyên khoáng sản của TP. HCM?",
+      "options": {
+        "A": "Có nguồn khoáng sản kim loại rất phong phú.",
+        "B": "Có trữ lượng than đá lớn nhất cả nước.",
+        "C": "Tài nguyên khoáng sản không phong phú, chủ yếu là một số loại vật liệu xây dựng.",
+        "D": "Nguồn khoáng sản đáp ứng hoàn toàn nhu cầu phát triển của Thành phố."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_19",
+      "source_question": 19,
+      "question": "Hệ sinh thái rừng ở Thành phố Hồ Chí Minh có vai trò quan trọng nào sau đây đối với môi trường tự nhiên?",
+      "options": {
+        "A": "Cung cấp phần lớn khoáng sản cho Thành phố.",
+        "B": "Bảo vệ bờ biển, góp phần lọc nước và điều hòa khí hậu.",
+        "C": "Làm gia tăng tình trạng ngập nước.",
+        "D": "Tạo điều kiện phát triển các nhà máy thủy điện quy mô lớn."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_20",
+      "source_question": 20,
+      "question": "Hai nhóm đất chính ở Thành phố Hồ Chí Minh là những nhóm đất nào sau đây?",
+      "options": {
+        "A": "Đất xám trên phù sa cổ và đất phù sa.",
+        "B": "Đất đỏ bazan và đất feralit.",
+        "C": "Đất mùn núi cao và đất phù sa.",
+        "D": "Đất đỏ bazan và đất xám bạc màu."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_21",
+      "source_question": 21,
+      "question": "Vùng đất TP. Hồ Chí Minh ngày nay không chỉ phát triển nghề đúc đồng và làm gốm mà còn nằm ở vị trí địa lý thuận lợi cho giao thông đường thủy. Sự kết hợp của hai yếu tố này tạo điều kiện thuận lợi nhất cho hoạt động kinh tế nào sau đây phát triển mạnh mẽ?",
+      "options": {
+        "A": "Hoạt động săn bắt và hái lượm trong rừng ngập mặn.",
+        "B": "Hoạt động chăn nuôi gia súc trên quy mô lớn.",
+        "C": "Hoạt động trao đổi, buôn bán hàng thủ công và nông sản với các vùng khác trong khu vực và quốc tế.",
+        "D": "Hoạt động khai thác đá và sản xuất công cụ đá."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_22",
+      "source_question": 22,
+      "question": "Thành phố Hồ Chí Minh có hệ thống sông ngòi dày đặc đóng vai trò quan trọng trong giao thông, đời sống, cảnh quan với 3 sông chính tên gì?",
+      "options": {
+        "A": "Sông Sài Gòn, sông Đồng Nai, sông Cần Giờ.",
+        "B": "Sông Sài Gòn, sông Đồng Nai, sông Nhà Bè.",
+        "C": "Sông Đồng Nai, sông Nhà Bè, sông Bình Dương.",
+        "D": "Sông Sài Gòn, sông Vũng Tàu, sông Nhà Bè."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_23",
+      "source_question": 23,
+      "question": "Giai đoạn sớm nhất về sự xuất hiện của cư dân bản địa tại vùng đất Thành phố Hồ Chí Minh được xác định cách ngày nay khoảng bao nhiêu năm?",
+      "options": {
+        "A": "Khoảng 5.000 đến 4.500 năm.",
+        "B": "Khoảng 3.500 đến gần 3.000 năm.",
+        "C": "Khoảng 2.000 đến 1.500 năm.",
+        "D": "Khoảng 1.000 năm đến thế kỷ X."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_24",
+      "source_question": 24,
+      "question": "Thứ tự đúng của các giai đoạn lịch sử vùng đất Thành phố Hồ Chí Minh từ thời nguyên thủy đến thế kỉ X.",
+      "options": {
+        "A": "Thời sơ sử – thời tiền sử – thời cổ đại.",
+        "B": "Thời tiền sử – thời sơ sử – thời cổ đại.",
+        "C": "Thời cổ đại – thời sơ sử – thời tiền sử.",
+        "D": "Thời tiền sử – thời cổ đại – thời sơ sử."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_25",
+      "source_question": 25,
+      "question": "Thời kì nào diễn ra sớm nhất trong lịch sử vùng đất Thành phố Hồ Chí Minh?",
+      "options": {
+        "A": "Thời cổ đại.",
+        "B": "Thời sơ sử.",
+        "C": "Thời tiền sử.",
+        "D": "Thời trung đại."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_26",
+      "source_question": 26,
+      "question": "Vương quốc cổ đại nào, gắn liền với văn hóa Óc Eo, đã phát triển tại vùng đất Nam Bộ (bao gồm cả TP.HCM ngày nay) từ khoảng thế kỷ 1 đến thế kỷ 7?",
+      "options": {
+        "A": "Đế quốc Khmer (Angkor).",
+        "B": "Vương quốc Chiêm Thành.",
+        "C": "Vương quốc Phù Nam.",
+        "D": "Vương quốc Chân Lạp."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_27",
+      "source_question": 27,
+      "question": "Đến thế kỉ IX, người Khmer xây dựng đế quốc nào?",
+      "options": {
+        "A": "Phù Nam.",
+        "B": "Chân Lạp.",
+        "C": "Óc Eo.",
+        "D": "Khmer (Angkor)."
+      },
+      "correct_answer": "D"
+    },
+    {
+      "id": "gddp6_28",
+      "source_question": 28,
+      "question": "Nghề thủ công nghiệp nào đã phát triển khoảng 3.000 năm trước, đánh dấu bước chuyển từ thời đại đồ đá sang thời đại kim khí của cư dân cổ?",
+      "options": {
+        "A": "Nghề sản xuất đồ gốm bằng bàn xoay.",
+        "B": "Nghề chế tác đồ trang sức bằng thủy tinh.",
+        "C": "Nghề mộc làm nhà sàn.",
+        "D": "Nghề luyện kim, đúc đồng."
+      },
+      "correct_answer": "D"
+    },
+    {
+      "id": "gddp6_29",
+      "source_question": 29,
+      "question": "Cư dân cổ bản địa đã sử dụng công cụ bằng chất liệu nào trong thời đại đồng thau?",
+      "options": {
+        "A": "Nhựa.",
+        "B": "Thủy tinh.",
+        "C": "Đồng.",
+        "D": "Giấy."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_30",
+      "source_question": 30,
+      "question": "Hai tôn giáo nào được cư dân cổ sớm tiếp thu từ bên ngoài?",
+      "options": {
+        "A": "Nho giáo và Đạo giáo.",
+        "B": "Phật giáo và Hindu giáo.",
+        "C": "Thiên Chúa giáo và Hồi giáo.",
+        "D": "Phật giáo và Nho giáo."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_31",
+      "source_question": 31,
+      "question": "Việc các lớp cư dân cổ ở TP.HCM sớm tiếp thu Phật giáo và Hindu giáo từ bên ngoài cho thấy điều gì về đời sống văn hóa của họ?",
+      "options": {
+        "A": "Họ từ bỏ hoàn toàn tín ngưỡng đa thần bản địa.",
+        "B": "Vùng đất này có sự giao lưu văn hóa và mở cửa với bên ngoài.",
+        "C": "Chỉ có Phật giáo và Hindu giáo là tín ngưỡng duy nhất.",
+        "D": "Đời sống vật chất rất nghèo nàn."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_32",
+      "source_question": 32,
+      "question": "Cư dân cổ sử dụng rìu đồng để chặt cây, làm nương rẫy. Việc sử dụng công cụ bằng đồng mang lại lợi ích gì?",
+      "options": {
+        "A": "Giúp lao động và sản xuất thuận lợi hơn.",
+        "B": "Làm cho đất đai rộng hơn.",
+        "C": "Giúp cây trồng không cần nước.",
+        "D": "Làm giảm số lượng công cụ lao động."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_33",
+      "source_question": 33,
+      "question": "Các nhà khảo cổ đã phát hiện những loại hình công cụ lao động nào cho thấy hoạt động nông nghiệp phát triển mạnh mẽ?",
+      "options": {
+        "A": "Các loại cuốc, thuổng, liềm bằng đá và đồng.",
+        "B": "Các loại đồ gốm được sử dụng để đựng nông sản.",
+        "C": "Các loại công cụ săn bắn như giáo, mác bằng sắt.",
+        "D": "Các loại lưỡi cày bằng sắt được tìm thấy tại nhiều di chỉ."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_34",
+      "source_question": 34,
+      "question": "Yếu tố nào dưới đây cho thấy cư dân cổ ở Thành phố Hồ Chí Minh có một đời sống xã hội khá phức tạp và phát triển?",
+      "options": {
+        "A": "Xã hội có sự phân hóa rõ rệt.",
+        "B": "Các làng nghề thủ công phát triển.",
+        "C": "Chế tạo các loại đồ dùng bằng đồng.",
+        "D": "Xây dựng hệ thống thủy lợi quy mô lớn."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_35",
+      "source_question": 35,
+      "question": "Dựa vào đặc điểm địa hình TP.HCM có nhiều loại đất trồng như đất phù sa, đất đỏ bazan, đất xám, đất mặn, đất phèn…, hoạt động nông nghiệp của cư dân cổ đã diễn ra như thế nào để tận dụng các loại đất này?",
+      "options": {
+        "A": "Họ chỉ tập trung trồng lúa nước bằng công cụ bằng đồng ở vùng đồng bằng.",
+        "B": "Họ chỉ làm nương rẫy, phát rừng bằng rìu đá, cuốc đá ở vùng đất cao.",
+        "C": "Họ kết hợp làm nương rẫy ở vùng đồi núi, đất đỏ bazan và trồng lúa nước ở vùng đồng bằng.",
+        "D": "Họ chỉ dùng công cụ đá để trồng trọt trên tất cả các loại địa hình."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_36",
+      "source_question": 36,
+      "question": "Hoạt động thương nghiệp của cư dân cổ Thành phố Hồ Chí Minh thời bấy giờ phát triển là nhờ vào yếu tố nào là chủ yếu?",
+      "options": {
+        "A": "Hoạt động trao đổi, buôn bán với các đế quốc lớn như La Mã và Hy Lạp.",
+        "B": "Sự phát triển của nông nghiệp và thủ công nghiệp.",
+        "C": "Chỉ tập trung vào việc săn bắn và khai thác lâm sản.",
+        "D": "Chính sách mở cửa, ưu đãi của các vương quốc cổ đại."
+      },
+      "correct_answer": "A"
+    },
+    {
+      "id": "gddp6_37",
+      "source_question": 37,
+      "question": "Việc Vương quốc Chân Lạp chia vùng đất của mình thành Thủy Chân Lạp và Lục Chân Lạp có ý nghĩa gì đối với vùng Nam Bộ ngày nay?",
+      "options": {
+        "A": "Đánh dấu sự suy tàn hoàn toàn của văn hóa Óc Eo.",
+        "B": "Phản ánh đặc điểm địa lý tự nhiên khác biệt của vùng đất Nam Bộ.",
+        "C": "Là nguyên nhân chính dẫn đến nội chiến và sụp đổ của Chân Lạp.",
+        "D": "Chứng minh sự độc lập của các tiểu quốc nhỏ tại Nam Bộ."
+      },
+      "correct_answer": "B"
+    },
+    {
+      "id": "gddp6_38",
+      "source_question": 38,
+      "question": "Vùng đất TP. Hồ Chí Minh ngày nay không chỉ phát triển nghề đúc đồng và làm gốm mà còn nằm ở vị trí địa lý thuận lợi cho giao thông đường thủy. Sự kết hợp của hai yếu tố này tạo điều kiện thuận lợi nhất cho hoạt động kinh tế nào sau đây phát triển mạnh mẽ?",
+      "options": {
+        "A": "Hoạt động săn bắt và hái lượm trong rừng ngập mặn.",
+        "B": "Hoạt động chăn nuôi gia súc trên quy mô lớn.",
+        "C": "Hoạt động trao đổi, buôn bán hàng thủ công và nông sản với các vùng khác trong khu vực và quốc tế."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_39",
+      "source_question": 39,
+      "question": "Sự chuyển tiếp lịch sử của vùng đất TP.HCM từ di tích hậu kì đá cũ (Vườn Dũ) đến sự xuất hiện của Vương quốc Phù Nam phản ánh quá trình phát triển nào là quan trọng nhất?",
+      "options": {
+        "A": "Quá trình nhập cư ồ ạt của các cộng đồng dân cư từ bên ngoài.",
+        "B": "Quá trình chuyển đổi liên tục của các nền văn minh từ nông nghiệp sang du mục.",
+        "C": "Quá trình phát triển văn hóa bản địa liên tục, nâng cao năng suất sản xuất và phân hóa xã hội.",
+        "D": "Quá trình thống nhất toàn bộ lãnh thổ thành một đế chế lớn ngay từ thời tiền sử."
+      },
+      "correct_answer": "C"
+    },
+    {
+      "id": "gddp6_40",
+      "source_question": 40,
+      "question": "Biểu hiện rõ nét nhất chứng minh xã hội cư dân cổ ở Thành phố Hồ Chí Minh thời sơ sử đã có sự phân hóa giàu - nghèo là:",
+      "options": {
+        "A": "Sự xuất hiện của các công cụ bằng đá mài sắc cạnh.",
+        "B": "Sự gia tăng số lượng các thành viên trong cùng một thị tộc.",
+        "C": "Mọi người đều chia đều thức ăn và tài sản thu lượm được.",
+        "D": "Sự khác biệt về số lượng, giá trị đồ tùy táng chôn theo người chết."
+      },
+      "correct_answer": "D"
+    }
+  ]
+}

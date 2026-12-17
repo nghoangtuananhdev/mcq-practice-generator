@@ -1,0 +1,823 @@
+{
+  "schema_version": 1,
+  "quiz_id": "lich_su_6_on_tap_cuoi_hki",
+  "title": "Lịch sử 6 — Ôn tập cuối học kì I",
+  "language": "vi",
+  "metadata": {
+    "unique_question_count": 34,
+    "single_choice_count": 13,
+    "true_false_count": 21,
+    "added_on": "2026-12-10",
+    "source": "Hai ảnh đề ôn tập cuối học kì I — phân môn Lịch sử do người dùng cung cấp.",
+    "answer_policy": "Chép theo đáp án khoanh tròn và dấu Đúng/Sai viết tay trong ảnh; chưa kiểm chứng độc lập.",
+    "transcription_policy": "Giữ nội dung câu hỏi và lựa chọn; chuẩn hóa khoảng trắng, viết hoa và sửa lỗi lặp từ ở nhận định La Mã 3c. Mỗi nhận định Đúng/Sai là một câu riêng. Không nhập phần tự luận.",
+    "explanation_policy": "null vì tài liệu không có lời giải."
+  },
+  "questions": [
+    {
+      "id": "ls6_mcq_01",
+      "question": "Lịch sử là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "những gì đang diễn ra."
+        },
+        {
+          "id": "B",
+          "text": "những gì đã diễn ra trong quá khứ."
+        },
+        {
+          "id": "C",
+          "text": "những gì chưa diễn ra."
+        },
+        {
+          "id": "D",
+          "text": "những gì đã và đang diễn ra."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 1
+    },
+    {
+      "id": "ls6_mcq_02",
+      "question": "Dương lịch là cách tính thời gian theo chu kì",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trái Đất quay xung quanh Mặt Trời."
+        },
+        {
+          "id": "B",
+          "text": "Mặt Trăng quay xung quanh Mặt Trời."
+        },
+        {
+          "id": "C",
+          "text": "Mặt Trăng quay xung quanh Trái Đất."
+        },
+        {
+          "id": "D",
+          "text": "Mặt Trời quay xung quanh Trái Đất."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 2
+    },
+    {
+      "id": "ls6_mcq_03",
+      "question": "Âm lịch là cách tính thời gian theo chu kì",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trái Đất quay xung quanh Mặt Trời."
+        },
+        {
+          "id": "B",
+          "text": "Mặt Trăng quay xung quanh Mặt Trời."
+        },
+        {
+          "id": "C",
+          "text": "Mặt Trăng quay xung quanh Trái Đất."
+        },
+        {
+          "id": "D",
+          "text": "Mặt Trời quay xung quanh Trái Đất."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 3
+    },
+    {
+      "id": "ls6_mcq_04",
+      "question": "Một thế kỉ bằng bao nhiêu năm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 năm."
+        },
+        {
+          "id": "B",
+          "text": "100 năm."
+        },
+        {
+          "id": "C",
+          "text": "1000 năm."
+        },
+        {
+          "id": "D",
+          "text": "10.000 năm."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 4
+    },
+    {
+      "id": "ls6_mcq_05",
+      "question": "Một thiên niên kỉ bằng bao nhiêu năm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 năm."
+        },
+        {
+          "id": "B",
+          "text": "100 năm."
+        },
+        {
+          "id": "C",
+          "text": "1000 năm."
+        },
+        {
+          "id": "D",
+          "text": "10.000 năm."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 5
+    },
+    {
+      "id": "ls6_mcq_06",
+      "question": "Tại hang Thẩm Khuyên, Thẩm Hai (tỉnh Lạng Sơn), các nhà khảo cổ học đã tìm thấy dấu tích của",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người tối cổ."
+        },
+        {
+          "id": "B",
+          "text": "Người tinh khôn."
+        },
+        {
+          "id": "C",
+          "text": "Vượn người."
+        },
+        {
+          "id": "D",
+          "text": "Người hiện đại."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 6
+    },
+    {
+      "id": "ls6_mcq_07",
+      "question": "Kim loại đầu tiên được con người phát hiện và sử dụng là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "sắt."
+        },
+        {
+          "id": "B",
+          "text": "nhôm."
+        },
+        {
+          "id": "C",
+          "text": "thép."
+        },
+        {
+          "id": "D",
+          "text": "đồng đỏ."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 7
+    },
+    {
+      "id": "ls6_mcq_08",
+      "question": "Lưỡng Hà cổ đại hình thành gắn liền với những dòng sông nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sông Nin và sông Ấn."
+        },
+        {
+          "id": "B",
+          "text": "Sông Ấn và sông Hằng."
+        },
+        {
+          "id": "C",
+          "text": "Sông Hoàng Hà và sông Trường Giang."
+        },
+        {
+          "id": "D",
+          "text": "Sông Ti-gơ-rơ và sông Ơ-phơ-rát."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 8
+    },
+    {
+      "id": "ls6_mcq_09",
+      "question": "Công trình kiến trúc nổi tiếng của người Ai Cập cổ đại là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kim tự tháp."
+        },
+        {
+          "id": "B",
+          "text": "Vạn Lí Trường thành."
+        },
+        {
+          "id": "C",
+          "text": "Đền Pác-tê-nông."
+        },
+        {
+          "id": "D",
+          "text": "Vườn treo Ba-bi-lon."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 9
+    },
+    {
+      "id": "ls6_mcq_10",
+      "question": "Tôn giáo cổ xưa nhất của Ấn Độ là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phật giáo."
+        },
+        {
+          "id": "B",
+          "text": "Bà La Môn giáo."
+        },
+        {
+          "id": "C",
+          "text": "Hồi giáo."
+        },
+        {
+          "id": "D",
+          "text": "Thiên Chúa giáo."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 10
+    },
+    {
+      "id": "ls6_mcq_11",
+      "question": "Xã hội Ấn Độ cổ đại được chia làm mấy đẳng cấp chính?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 đẳng cấp."
+        },
+        {
+          "id": "B",
+          "text": "4 đẳng cấp."
+        },
+        {
+          "id": "C",
+          "text": "5 đẳng cấp."
+        },
+        {
+          "id": "D",
+          "text": "6 đẳng cấp."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 11
+    },
+    {
+      "id": "ls6_mcq_12",
+      "question": "Ai là người sáng lập học thuyết Nho gia ở Trung Quốc cổ đại?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khổng Tử."
+        },
+        {
+          "id": "B",
+          "text": "Lão Tử."
+        },
+        {
+          "id": "C",
+          "text": "A-ri-xtốt."
+        },
+        {
+          "id": "D",
+          "text": "Hô-me-rơ."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 12
+    },
+    {
+      "id": "ls6_mcq_13",
+      "question": "Tác phẩm văn học cổ nhất của Trung Quốc là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kinh Thi."
+        },
+        {
+          "id": "B",
+          "text": "Cửu Ca."
+        },
+        {
+          "id": "C",
+          "text": "Thiên Vấn."
+        },
+        {
+          "id": "D",
+          "text": "Ly tao."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 13
+    },
+    {
+      "id": "ls6_tf_an_do_a",
+      "question": "Ấn Độ cổ đại — Chọn Đúng hoặc Sai: Ma-ha-bha-ra-ta và Ra-ma-y-a-na là hai tác phẩm văn học nổi bật nhất của Ấn Độ cổ đại.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "1a",
+      "topic": "Ấn Độ cổ đại"
+    },
+    {
+      "id": "ls6_tf_an_do_b",
+      "question": "Ấn Độ cổ đại — Chọn Đúng hoặc Sai: Lưu vực sông Ấn và sông Hằng nằm ở miền Bắc Ấn Độ, thuộc khu vực chịu ảnh hưởng của khí hậu gió mùa.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "1b",
+      "topic": "Ấn Độ cổ đại"
+    },
+    {
+      "id": "ls6_tf_an_do_c",
+      "question": "Ấn Độ cổ đại — Chọn Đúng hoặc Sai: Sông Ấn và sông Hằng ít phù sa nên không thuận lợi cho phát triển nông nghiệp của Ấn Độ cổ đại.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "1c",
+      "topic": "Ấn Độ cổ đại"
+    },
+    {
+      "id": "ls6_tf_an_do_d",
+      "question": "Ấn Độ cổ đại — Chọn Đúng hoặc Sai: Nền văn minh Ấn Độ cổ đại gắn liền với lưu vực các dòng sông lớn.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "1d",
+      "topic": "Ấn Độ cổ đại"
+    },
+    {
+      "id": "ls6_tf_luong_ha_a",
+      "question": "Lưỡng Hà cổ đại — Chọn Đúng hoặc Sai: Vườn treo Ba-bi-lon là công trình kiến trúc nổi tiếng của Lưỡng Hà cổ đại.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "2a",
+      "topic": "Lưỡng Hà cổ đại"
+    },
+    {
+      "id": "ls6_tf_luong_ha_b",
+      "question": "Lưỡng Hà cổ đại — Chọn Đúng hoặc Sai: Nhờ nguồn nước và phù sa dồi dào từ sông Ti-gơ-rơ và Ơ-phơ-rát, nông nghiệp Lưỡng Hà cổ đại sớm phát triển.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "2b",
+      "topic": "Lưỡng Hà cổ đại"
+    },
+    {
+      "id": "ls6_tf_luong_ha_c",
+      "question": "Lưỡng Hà cổ đại — Chọn Đúng hoặc Sai: Do địa hình hiểm trở, đi lại khó khăn nên hoạt động buôn bán của cư dân Lưỡng Hà gặp nhiều trở ngại.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "2c",
+      "topic": "Lưỡng Hà cổ đại"
+    },
+    {
+      "id": "ls6_tf_luong_ha_d",
+      "question": "Lưỡng Hà cổ đại — Chọn Đúng hoặc Sai: Sông Ti-gơ-rơ và Ơ-phơ-rát ảnh hưởng to lớn đến quá trình hình thành và phát triển của Lưỡng Hà cổ đại.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "2d",
+      "topic": "Lưỡng Hà cổ đại"
+    },
+    {
+      "id": "ls6_tf_la_ma_a",
+      "question": "La Mã cổ đại — Chọn Đúng hoặc Sai: La Mã cổ đại giàu khoáng sản như đồng, chì, thiếc... nên ngành thủ công nghiệp rất phát triển.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "3a",
+      "topic": "La Mã cổ đại"
+    },
+    {
+      "id": "ls6_tf_la_ma_b",
+      "question": "La Mã cổ đại — Chọn Đúng hoặc Sai: Về mặt địa lí, La Mã có ít đồng bằng và đất đai kém phì nhiêu hơn so với Hy Lạp.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "3b",
+      "topic": "La Mã cổ đại"
+    },
+    {
+      "id": "ls6_tf_la_ma_c",
+      "question": "La Mã cổ đại — Chọn Đúng hoặc Sai: Điều kiện tự nhiên ảnh hưởng to lớn đối với sự hình thành và phát triển của nền văn minh La Mã.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "3c",
+      "topic": "La Mã cổ đại"
+    },
+    {
+      "id": "ls6_tf_la_ma_d",
+      "question": "La Mã cổ đại — Chọn Đúng hoặc Sai: Hệ thống hải cảng thuận lợi giúp La Mã dễ dàng mở rộng giao thương trên biển.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "3d",
+      "topic": "La Mã cổ đại"
+    },
+    {
+      "id": "ls6_tf_la_ma_e",
+      "question": "La Mã cổ đại — Chọn Đúng hoặc Sai: Nền văn minh La Mã cổ đại hình thành gắn liền với lưu vực các dòng sông lớn.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "3e",
+      "topic": "La Mã cổ đại"
+    },
+    {
+      "id": "ls6_tf_hy_lap_a",
+      "question": "Hy Lạp cổ đại — Chọn Đúng hoặc Sai: Hy Lạp có đường bờ biển dài thuận tiện cho giao thương, buôn bán.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "4a",
+      "topic": "Hy Lạp cổ đại"
+    },
+    {
+      "id": "ls6_tf_hy_lap_b",
+      "question": "Hy Lạp cổ đại — Chọn Đúng hoặc Sai: Từ các cảng biển, người Hy Lạp chỉ trao đổi buôn bán giữa các thành bang và xung quanh Địa Trung Hải.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "4b",
+      "topic": "Hy Lạp cổ đại"
+    },
+    {
+      "id": "ls6_tf_hy_lap_c",
+      "question": "Hy Lạp cổ đại — Chọn Đúng hoặc Sai: Đất đai ở Hy Lạp khô cằn nên chỉ thuận lợi trồng các cây lâu năm như nho và ôliu.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "4c",
+      "topic": "Hy Lạp cổ đại"
+    },
+    {
+      "id": "ls6_tf_hy_lap_d",
+      "question": "Hy Lạp cổ đại — Chọn Đúng hoặc Sai: Hy Lạp không giàu tài nguyên khoáng sản nên kinh tế thủ công nghiệp chưa phát triển.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "4d",
+      "topic": "Hy Lạp cổ đại"
+    },
+    {
+      "id": "ls6_tf_trung_quoc_a",
+      "question": "Trung Quốc cổ đại — Chọn Đúng hoặc Sai: Nho gia do Khổng Tử sáng lập là một trong những thành tựu tiêu biểu về tư tưởng của Trung Quốc cổ đại.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "5a",
+      "topic": "Trung Quốc cổ đại"
+    },
+    {
+      "id": "ls6_tf_trung_quoc_b",
+      "question": "Trung Quốc cổ đại — Chọn Đúng hoặc Sai: Sông Hoàng Hà và Trường Giang ít phù sa nên không thuận lợi cho phát triển nông nghiệp của Trung Quốc cổ đại.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "5b",
+      "topic": "Trung Quốc cổ đại"
+    },
+    {
+      "id": "ls6_tf_trung_quoc_c",
+      "question": "Trung Quốc cổ đại — Chọn Đúng hoặc Sai: Điều kiện tự nhiên ở lưu vực sông Hoàng Hà và Trường Giang đã tạo tiền đề quan trọng, trở thành cái nôi của nền văn minh Trung Quốc cổ đại.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "5c",
+      "topic": "Trung Quốc cổ đại"
+    },
+    {
+      "id": "ls6_tf_trung_quoc_d",
+      "question": "Trung Quốc cổ đại — Chọn Đúng hoặc Sai: Tư tưởng đề cao đạo đức và giáo dục của Khổng Tử đã ảnh hưởng sâu sắc đến truyền thống hiếu học, “tôn sư trọng đạo” của Việt Nam.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "true",
+          "text": "Đúng"
+        },
+        {
+          "id": "false",
+          "text": "Sai"
+        }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng/Sai",
+      "source_question": "5d",
+      "topic": "Trung Quốc cổ đại"
+    }
+  ]
+}

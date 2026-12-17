@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "quiz_id": "gdcd_6_on_tap_cuoi_hki",
+  "title": "GDCD 6 — Ôn tập cuối học kì I",
+  "language": "vi",
+  "metadata": {
+    "unique_question_count": 40,
+    "single_choice_count": 24,
+    "true_false_count": 16,
+    "added_on": "2026-12-17",
+    "source": "Ba ảnh đề 'Một số bài tập ôn cuối kì I - Môn: GDCD - Lớp 6' do người dùng cung cấp.",
+    "answer_policy": "Chép theo đáp án khoanh tròn và dấu Đúng/Sai (Đ/S) viết tay trong ảnh; với câu Đúng/Sai 4 và 7 có dấu gạch bỏ đáp án sai cũ và chọn Đ.",
+    "transcription_policy": "Giữ nguyên nội dung câu hỏi và lựa chọn; chuẩn hóa khoảng trắng. Mỗi nhận định Đúng/Sai ở phần 2 là một câu riêng.",
+    "explanation_policy": "null vì tài liệu không có lời giải."
+  },
+  "questions": [
+    {
+      "id": "gdcd6_mcq_01",
+      "question": "Việc phát huy truyền thống tốt đẹp của gia đình, dòng họ góp phần:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Giữ gìn và phát huy những giá trị tốt đẹp của dân tộc." },
+        { "id": "B", "text": "Duy trì những phong tục lạc hậu." },
+        { "id": "C", "text": "Làm cho bản thân được giàu có nhanh chóng." },
+        { "id": "D", "text": "Tạo sự phân biệt giữa các gia đình." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 1
+    },
+    {
+      "id": "gdcd6_mcq_02",
+      "question": "Hành vi nào dưới đây không thể hiện việc giữ gìn và phát huy truyền thống tốt đẹp của gia đình, dòng họ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Tự hào về nghề truyền thống của gia đình." },
+        { "id": "B", "text": "Chăm chỉ học tập để tiếp nối truyền thống hiếu học." },
+        { "id": "C", "text": "Xấu hổ và chê bai nghề truyền thống của ông bà." },
+        { "id": "D", "text": "Tìm hiểu những giá trị tốt đẹp của dòng họ." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 2
+    },
+    {
+      "id": "gdcd6_mcq_03",
+      "question": "Câu tục ngữ nào dưới đây thể hiện tình yêu thương con người?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Một con ngựa đau, cả tàu bỏ cỏ." },
+        { "id": "B", "text": "Có công mài sắt, có ngày nên kim." },
+        { "id": "C", "text": "Ăn quả nhớ kẻ trồng cây." },
+        { "id": "D", "text": "Cây ngay không sợ chết đứng." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 3
+    },
+    {
+      "id": "gdcd6_mcq_04",
+      "question": "Hành vi nào dưới đây trái với lòng yêu thương con người?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Giúp đỡ người gặp khó khăn." },
+        { "id": "B", "text": "Chia sẻ với người có hoàn cảnh bất hạnh." },
+        { "id": "C", "text": "Thờ ơ trước những người cần được giúp đỡ." },
+        { "id": "D", "text": "Động viên bạn khi gặp chuyện buồn." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 4
+    },
+    {
+      "id": "gdcd6_mcq_05",
+      "question": "Kiên trì là:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Làm việc thường xuyên, tự giác và chịu khó." },
+        { "id": "B", "text": "Quyết tâm làm đến cùng dù gặp khó khăn, trở ngại." },
+        { "id": "C", "text": "Biết sử dụng hợp lí thời gian và tiền bạc." },
+        { "id": "D", "text": "Biết tôn trọng và giữ gìn phẩm giá của bản thân." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 5
+    },
+    {
+      "id": "gdcd6_mcq_06",
+      "question": "Hành vi nào dưới đây thể hiện tính siêng năng, kiên trì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Chỉ làm bài tập khi sắp đến ngày kiểm tra." },
+        { "id": "B", "text": "Bỏ dở công việc khi gặp khó khăn." },
+        { "id": "C", "text": "Chủ động học tập và cố gắng hoàn thành nhiệm vụ được giao." },
+        { "id": "D", "text": "Chỉ làm những công việc mình yêu thích." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 6
+    },
+    {
+      "id": "gdcd6_mcq_07",
+      "question": "Nhận định nào dưới đây đúng về tôn trọng sự thật?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Có thể nói sai sự thật để bảo vệ lợi ích cá nhân." },
+        { "id": "B", "text": "Tôn trọng sự thật giúp con người xây dựng niềm tin và các mối quan hệ tốt đẹp." },
+        { "id": "C", "text": "Chỉ cần tôn trọng sự thật khi có người kiểm tra." },
+        { "id": "D", "text": "Che giấu sự thật là cách tốt nhất để tránh rắc rối." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 7
+    },
+    {
+      "id": "gdcd6_mcq_08",
+      "question": "Khi phát hiện bạn thân nói dối thầy cô, em nên làm gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Im lặng vì không muốn mất lòng bạn." },
+        { "id": "B", "text": "Kể chuyện của bạn cho cả lớp biết." },
+        { "id": "C", "text": "Khuyên bạn nhận lỗi và nói đúng sự thật." },
+        { "id": "D", "text": "Bao che cho bạn để giữ tình bạn." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 8
+    },
+    {
+      "id": "gdcd6_mcq_09",
+      "question": "Người có tính tự lập là người:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Luôn chờ đợi sự giúp đỡ của người khác." },
+        { "id": "B", "text": "Chủ động giải quyết công việc bằng khả năng của mình." },
+        { "id": "C", "text": "Đùn đẩy trách nhiệm cho bạn bè." },
+        { "id": "D", "text": "Chỉ làm việc khi có người nhắc nhở." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 9
+    },
+    {
+      "id": "gdcd6_mcq_10",
+      "question": "Hành vi nào dưới đây không thể hiện tính tự lập?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Tự giác chuẩn bị sách vở trước khi đến lớp." },
+        { "id": "B", "text": "Chủ động làm việc nhà phù hợp với khả năng." },
+        { "id": "C", "text": "Luôn chờ bố mẹ chuẩn bị mọi thứ cho mình." },
+        { "id": "D", "text": "Tự hoàn thành nhiệm vụ học tập được giao." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 10
+    },
+    {
+      "id": "gdcd6_mcq_11",
+      "question": "Tự nhận thức về bản thân là biết:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Nhìn nhận và đánh giá đúng về điểm mạnh, điểm yếu của mình." },
+        { "id": "B", "text": "So sánh bản thân với tất cả mọi người." },
+        { "id": "C", "text": "Chỉ quan tâm đến những lời khen của người khác." },
+        { "id": "D", "text": "Che giấu những hạn chế của bản thân." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 11
+    },
+    {
+      "id": "gdcd6_mcq_12",
+      "question": "Tự nhận thức đúng về bản thân giúp chúng ta:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Luôn cho rằng mình giỏi hơn người khác." },
+        { "id": "B", "text": "Phụ thuộc vào nhận xét của mọi người." },
+        { "id": "C", "text": "Phát huy điểm mạnh và khắc phục điểm yếu của bản thân." },
+        { "id": "D", "text": "Tránh tham gia những hoạt động tập thể." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 12
+    },
+    {
+      "id": "gdcd6_mcq_13",
+      "question": "Việc giữ gìn truyền thống tốt đẹp của gia đình, dòng họ có ý nghĩa gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Giúp các thành viên có cuộc sống giàu sang." },
+        { "id": "B", "text": "Góp phần phát huy những giá trị tốt đẹp của gia đình và dân tộc." },
+        { "id": "C", "text": "Giúp gia đình được mọi người chú ý." },
+        { "id": "D", "text": "Giúp các thành viên có địa vị cao trong xã hội." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 13
+    },
+    {
+      "id": "gdcd6_mcq_14",
+      "question": "Hành động nào sau đây thể hiện lòng yêu thương con người?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Giúp đỡ người khác để được khen thưởng." },
+        { "id": "B", "text": "Chỉ quan tâm đến những người thân thiết." },
+        { "id": "C", "text": "Thăm hỏi, động viên người có hoàn cảnh khó khăn." },
+        { "id": "D", "text": "Thờ ơ trước những người gặp hoạn nạn." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 14
+    },
+    {
+      "id": "gdcd6_mcq_15",
+      "question": "Người có tính siêng năng, kiên trì thường đạt được điều gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Thành công nhờ sự cố gắng và nỗ lực của bản thân." },
+        { "id": "B", "text": "Được mọi người làm thay công việc." },
+        { "id": "C", "text": "Có nhiều tiền bạc mà không cần lao động." },
+        { "id": "D", "text": "Luôn tránh được những khó khăn trong cuộc sống." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 15
+    },
+    {
+      "id": "gdcd6_mcq_16",
+      "question": "Câu tục ngữ nào sau đây nói về lòng yêu thương con người?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Nước chảy đá mòn." },
+        { "id": "B", "text": "Ăn quả nhớ kẻ trồng cây." },
+        { "id": "C", "text": "Thất bại là mẹ thành công." },
+        { "id": "D", "text": "Lá lành đùm lá rách." }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 16
+    },
+    {
+      "id": "gdcd6_mcq_17",
+      "question": "Hành động nào thể hiện sự tự hào về truyền thống gia đình, dòng họ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Giới thiệu với bạn bè về nghề truyền thống của gia đình." },
+        { "id": "B", "text": "Chê bai nghề nghiệp của ông bà." },
+        { "id": "C", "text": "Không quan tâm đến lịch sử gia đình." },
+        { "id": "D", "text": "Xem thường những thành quả của thế hệ trước." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 17
+    },
+    {
+      "id": "gdcd6_mcq_18",
+      "question": "Người luôn nhờ bố mẹ chuẩn bị sách vở, quần áo và đồ dùng cá nhân là người:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Có tính kiên trì." },
+        { "id": "B", "text": "Có tính tiết kiệm." },
+        { "id": "C", "text": "Thiếu tính tự lập." },
+        { "id": "D", "text": "Có tinh thần trách nhiệm." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 18
+    },
+    {
+      "id": "gdcd6_mcq_19",
+      "question": "Câu tục ngữ “Kiến tha lâu cũng đầy tổ” nói về phẩm chất nào?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Tôn trọng sự thật." },
+        { "id": "B", "text": "Siêng năng, kiên trì." },
+        { "id": "C", "text": "Yêu thương con người." },
+        { "id": "D", "text": "Tự nhận thức bản thân." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 19
+    },
+    {
+      "id": "gdcd6_mcq_20",
+      "question": "Hành vi nào dưới đây thể hiện sự tôn trọng sự thật?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Che giấu lỗi sai của bạn thân." },
+        { "id": "B", "text": "Nói dối để tránh bị phê bình." },
+        { "id": "C", "text": "Thay đổi sự thật để có lợi cho bản thân." },
+        { "id": "D", "text": "Dũng cảm nhận lỗi khi làm sai." }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 20
+    },
+    {
+      "id": "gdcd6_mcq_21",
+      "question": "Hành vi nào thể hiện chưa biết tự nhận thức bản thân?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Biết điểm mạnh để phát huy." },
+        { "id": "B", "text": "Nhận ra hạn chế để khắc phục." },
+        { "id": "C", "text": "Luôn cho rằng bản thân không có khuyết điểm." },
+        { "id": "D", "text": "Biết lắng nghe góp ý của người khác." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 21
+    },
+    {
+      "id": "gdcd6_mcq_22",
+      "question": "Để rèn luyện tính trung thực, chúng ta cần:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Dũng cảm bảo vệ sự thật và nhận lỗi khi mắc sai lầm." },
+        { "id": "B", "text": "Bao che cho hành vi sai trái của bạn bè." },
+        { "id": "C", "text": "Nói dối để tránh bị trách phạt." },
+        { "id": "D", "text": "Chỉ nói thật khi có người giám sát." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 22
+    },
+    {
+      "id": "gdcd6_mcq_23",
+      "question": "Biểu hiện nào dưới đây thể hiện tính tự lập?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Chờ bố mẹ chuẩn bị mọi thứ trước khi đến trường." },
+        { "id": "B", "text": "Chủ động sắp xếp thời gian và hoàn thành công việc cá nhân." },
+        { "id": "C", "text": "Nhờ bạn làm hộ bài tập được giao." },
+        { "id": "D", "text": "Luôn dựa dẫm vào người thân." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 23
+    },
+    {
+      "id": "gdcd6_mcq_24",
+      "question": "Tự nhận thức bản thân giúp mỗi người:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Luôn cảm thấy mình giỏi hơn người khác." },
+        { "id": "B", "text": "Không cần quan tâm đến ý kiến góp ý." },
+        { "id": "C", "text": "Tránh tham gia các hoạt động tập thể." },
+        { "id": "D", "text": "Hiểu rõ bản thân để phát huy điểm mạnh và khắc phục điểm yếu." }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 24
+    },
+    {
+      "id": "gdcd6_tf_01",
+      "question": "Chọn Đúng hoặc Sai: Yêu thương con người là phải đáp ứng mọi yêu cầu của người khác.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 1
+    },
+    {
+      "id": "gdcd6_tf_02",
+      "question": "Chọn Đúng hoặc Sai: Cho bạn chép bài trong giờ kiểm tra là biểu hiện của yêu thương con người.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 2
+    },
+    {
+      "id": "gdcd6_tf_03",
+      "question": "Chọn Đúng hoặc Sai: Tự giác dọn dẹp nhà cửa hằng ngày là biểu hiện của siêng năng, kiên trì.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 3
+    },
+    {
+      "id": "gdcd6_tf_04",
+      "question": "Chọn Đúng hoặc Sai: Giữ gìn truyền thống gia đình là thể hiện sự trân trọng công lao của thế hệ đi trước.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 4
+    },
+    {
+      "id": "gdcd6_tf_05",
+      "question": "Chọn Đúng hoặc Sai: Ngại thử thách, chỉ chọn công việc dễ dàng để làm mới nhanh thành công.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 5
+    },
+    {
+      "id": "gdcd6_tf_06",
+      "question": "Chọn Đúng hoặc Sai: Tiết lộ chuyện riêng tư của người khác là tôn trọng sự thật.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 6
+    },
+    {
+      "id": "gdcd6_tf_07",
+      "question": "Chọn Đúng hoặc Sai: Nói dối ba mẹ về điểm kiểm tra là biểu hiện trái với tôn trọng sự thật.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 7
+    },
+    {
+      "id": "gdcd6_tf_08",
+      "question": "Chọn Đúng hoặc Sai: Luôn nhớ về nguồn cội và tự hào về quê hương mình.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 8
+    },
+    {
+      "id": "gdcd6_tf_09",
+      "question": "Chọn Đúng hoặc Sai: Chỉ ra lỗi sai của người khác trước đám đông là biểu hiện của tôn trọng sự thật.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 9
+    },
+    {
+      "id": "gdcd6_tf_10",
+      "question": "Chọn Đúng hoặc Sai: Khi giúp đỡ người khác, cần tỏ thái độ ban ơn để họ biết ơn mình.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 10
+    },
+    {
+      "id": "gdcd6_tf_11",
+      "question": "Chọn Đúng hoặc Sai: Tôn trọng sự thật là luôn đứng về phía lẽ phải.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 11
+    },
+    {
+      "id": "gdcd6_tf_12",
+      "question": "Chọn Đúng hoặc Sai: Thường xuyên tham gia các hoạt động thể thao để nâng cao sức khoẻ là thể hiện sự chăm chỉ.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 12
+    },
+    {
+      "id": "gdcd6_tf_13",
+      "question": "Chọn Đúng hoặc Sai: Trong học tập, luôn phụ thuộc vào sự hướng dẫn của thầy cô và bạn bè.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 13
+    },
+    {
+      "id": "gdcd6_tf_14",
+      "question": "Chọn Đúng hoặc Sai: Yêu thương bạn bè là luôn bênh vực bạn, kể cả khi bạn làm sai.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 14
+    },
+    {
+      "id": "gdcd6_tf_15",
+      "question": "Chọn Đúng hoặc Sai: Học hỏi kinh nghiệm từ ông bà, cha mẹ để tiếp nối nghề truyền thống của gia đình.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 15
+    },
+    {
+      "id": "gdcd6_tf_16",
+      "question": "Chọn Đúng hoặc Sai: Tiếp nối và phát huy những giá trị tốt đẹp của gia đình, dòng họ là biểu hiện của lòng tự hào về truyền thống.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần 2. Trắc nghiệm Đúng/Sai",
+      "source_question": 16
+    }
+  ]
+}

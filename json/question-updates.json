@@ -1,0 +1,388 @@
+{
+  "update_id": "2026-11-15-zip-index",
+  "reference_questions": [
+    {
+      "id": "q_001",
+      "question": "The ________ References pattern stores each tree node in a document; in addition to the tree node, the document stores the id of the node’s parent."
+    },
+    {
+      "id": "q_002",
+      "question": "Indexes can be created to improve the performance of searches within ___."
+    },
+    {
+      "id": "q_003",
+      "question": "MongoDB supports the creation of user-defined ascending/descending indexes on a ______ field of a document."
+    },
+    {
+      "id": "q_004",
+      "question": "Which of the following statements are true about MongoDB documents?"
+    },
+    {
+      "id": "q_005",
+      "question": "Describe the workload for a given simplicity application, we should identify"
+    },
+    {
+      "id": "q_006",
+      "question": "Given the following schema for the products collection: {id: ObjectId, product_name : String, product_id: String}. And the following index on the products collection: {product_id: 1}. Which of the following queries will use the given index to perform the sorting of the returned documents?"
+    },
+    {
+      "id": "q_007",
+      "question": "Point out the correct statement."
+    },
+    {
+      "id": "q_008",
+      "question": "The _________ References pattern stores each tree node in array the id(s) of the node’s children."
+    },
+    {
+      "id": "q_009",
+      "question": "Why did we introduce the one-to-zillions relationship in our modeling notation?"
+    },
+    {
+      "id": "q_010",
+      "question": "Point out the wrong statement."
+    },
+    {
+      "id": "q_011",
+      "question": "Which of the following statements are true about data modeling using MongoDB?"
+    },
+    {
+      "id": "q_012",
+      "question": "The most frequent operations in a given application are"
+    },
+    {
+      "id": "q_013",
+      "question": "Which of the following is not a usual constraint that would impact your data model for MongoDB?"
+    },
+    {
+      "id": "q_014",
+      "question": "Point out the correct statement."
+    },
+    {
+      "id": "q_015",
+      "question": "Which of the following pattern is best for static trees that do not change?"
+    },
+    {
+      "id": "q_016",
+      "question": "Which of the following is not part of the first phase of the data modeling methodology?"
+    },
+    {
+      "id": "q_017",
+      "question": "A _______ set is a group of mongod instances that host the same data set."
+    },
+    {
+      "id": "q_018",
+      "question": "Point out the wrong statement."
+    },
+    {
+      "id": "q_019",
+      "question": "_________ operations that use an index often have better performance than those that do not use an index."
+    },
+    {
+      "id": "q_020",
+      "question": "The key consideration for the structure of your documents is the decision to embed or to use references"
+    },
+    {
+      "id": "q_021",
+      "question": "MongoDB indexes use a _______ data structure."
+    },
+    {
+      "id": "q_022",
+      "question": "The embedded data model has the following disadvantages:"
+    },
+    {
+      "id": "q_023",
+      "question": "___________ data models allow applications to store related pieces of information in the same database record."
+    },
+    {
+      "id": "q_024",
+      "question": "The data in MongoDB has a flexible schema?"
+    },
+    {
+      "id": "q_025",
+      "question": "Which of the following pattern may provide a suitable solution for storing graphs?"
+    },
+    {
+      "id": "q_026",
+      "question": "When should you ever read from secondaries?"
+    },
+    {
+      "id": "q_027",
+      "question": "The ______ index is unique and prevents clients from inserting two documents with the same value for the _id field."
+    },
+    {
+      "id": "q_028",
+      "question": "MongoDB supports searching by ___."
+    },
+    {
+      "id": "q_029",
+      "question": "Point out the correct statement."
+    },
+    {
+      "id": "q_030",
+      "question": "Which one of the following scenarios is the best candidate to use the Extended Reference Pattern to avoid doing additional reads through joins/lookups?"
+    },
+    {
+      "id": "q_031",
+      "question": "The create operations in database:"
+    },
+    {
+      "id": "q_032",
+      "question": "A document is a set of ___."
+    },
+    {
+      "id": "q_033",
+      "question": "The data model available within MongoDB allows us to represent ___."
+    },
+    {
+      "id": "q_034",
+      "question": "Point out the correct statement."
+    },
+    {
+      "id": "q_035",
+      "question": "Which of the following pattern is more straightforward to use?"
+    },
+    {
+      "id": "q_036",
+      "question": "Amongst which of the following is / are true about MongoDB?"
+    },
+    {
+      "id": "q_037",
+      "question": "MongoDB stores documents in ___."
+    },
+    {
+      "id": "q_038",
+      "question": "Which of the following are valid concerns regarding duplication, staleness and referential integrity management in a MongoDB database and appropriate resolution techniques?"
+    },
+    {
+      "id": "q_039",
+      "question": "Point out the wrong statement."
+    },
+    {
+      "id": "q_040",
+      "question": "Point out the wrong statement."
+    },
+    {
+      "id": "q_041",
+      "question": "Which one of the following scenarios is the best candidate for use of the Subset Pattern?"
+    },
+    {
+      "id": "q_042",
+      "question": "MongoDB can provide high availability with replica sets?"
+    },
+    {
+      "id": "q_043",
+      "question": "MongoDB uses ______ indexes to index the content stored in arrays."
+    },
+    {
+      "id": "q_044",
+      "question": "A record in MongoDB is a ___."
+    },
+    {
+      "id": "q_045",
+      "question": "The maximum size of a MongoDB document is"
+    },
+    {
+      "id": "q_046",
+      "question": "Which of the following are use cases in which you should model your data for performance rather than simplicity?"
+    },
+    {
+      "id": "q_047",
+      "question": "From a performance standpoint, when working with a distributed database it's important to consider..."
+    },
+    {
+      "id": "q_048",
+      "question": "______________ documents capture relationships between data by storing related data in a single document structure."
+    },
+    {
+      "id": "q_049",
+      "question": "What does the term “atomic” mean in the context of relational databases?"
+    },
+    {
+      "id": "q_050",
+      "question": "Indexes supported by MongoDB:"
+    },
+    {
+      "id": "q_051",
+      "question": "MongoDB provides a ________ index type that supports searching for string content in a collection."
+    },
+    {
+      "id": "q_052",
+      "question": "Replica sets provide high availability using automatic ________"
+    },
+    {
+      "id": "q_053",
+      "question": "MongoDB also supports user-defined indexes on multiple fields called"
+    },
+    {
+      "id": "q_054",
+      "question": "Which of the following relationship uses references to describe documents between connected data?"
+    },
+    {
+      "id": "q_055",
+      "question": "To provide high availability and data consistency, in a production sharded cluster, each shard is a ___________"
+    },
+    {
+      "id": "q_056",
+      "question": "Which of the following is used to avoid repetition of data in MongoDB schema?"
+    },
+    {
+      "id": "q_057",
+      "question": "Which of the following statements regarding indexes are true?"
+    },
+    {
+      "id": "q_058",
+      "question": "Point out the wrong statement."
+    },
+    {
+      "id": "q_059",
+      "question": "What is MongoDB Data Modeling?"
+    },
+    {
+      "id": "q_060",
+      "question": "Which one of the following scenarios is best suited for the application of the Attribute Pattern?"
+    },
+    {
+      "id": "q_061",
+      "question": "Which of the following are valid ways to represent a one-to-one relationship with the document model in MongoDB?"
+    },
+    {
+      "id": "q_062",
+      "question": "Consider a one-to-many relationship observed between a county and the cities in that county. Which of the following are valid ways to represent this one-to-many relationship with the document model in MongoDB?"
+    },
+    {
+      "id": "q_063",
+      "question": "Field is a name-value pair in a ___."
+    },
+    {
+      "id": "q_064",
+      "question": "__________ define what records to select for read, update, and delete operations."
+    },
+    {
+      "id": "q_065",
+      "question": "A ____________ data model with embedded data combines all related data for a represented entity in a single document."
+    },
+    {
+      "id": "q_066",
+      "question": "Failover allows a ________ member to become primary if primary is unavailable."
+    },
+    {
+      "id": "q_067",
+      "question": "MongoDB supports sharding through the configuration of a sharded ______"
+    },
+    {
+      "id": "q_068",
+      "question": "Point out the wrong statement."
+    },
+    {
+      "id": "q_069",
+      "question": "NoSQL is not a ___."
+    },
+    {
+      "id": "q_070",
+      "question": "Point out the correct statement."
+    },
+    {
+      "id": "q_071",
+      "question": "A replica set can have only ________ primary."
+    },
+    {
+      "id": "q_072",
+      "question": "Which other type of index is mostly closely related to text indexes?"
+    },
+    {
+      "id": "q_073",
+      "question": "Which of the following statements are true about one-to-zillions relationships?"
+    },
+    {
+      "id": "q_074",
+      "question": "MongoDB is one of the leading NoSQL databases?"
+    },
+    {
+      "id": "q_075",
+      "question": "Point out the wrong statement."
+    },
+    {
+      "id": "q_076",
+      "question": "The ________ Links pattern provides a simple solution to tree storage but requires multiple queries to retrieve subtrees."
+    },
+    {
+      "id": "q_077",
+      "question": "Which of the following is/are true?"
+    },
+    {
+      "id": "q_078",
+      "question": "Normalized data models describe relationships using ___________ between documents."
+    },
+    {
+      "id": "q_079",
+      "question": "_______ scaling adds more CPU and storage resources to increase capacity."
+    },
+    {
+      "id": "q_080",
+      "question": "________ store the relationships between data by including links or references from one document to another."
+    },
+    {
+      "id": "q_081",
+      "question": "The embedded data model has the following advantages:"
+    },
+    {
+      "id": "q_082",
+      "question": "All other instances, secondaries, apply operations from the _________ so that they have the same data set."
+    },
+    {
+      "id": "q_083",
+      "question": "Which of the following is true regarding partial indexes?"
+    },
+    {
+      "id": "q_084",
+      "question": "In MongoDB, write operations are atomic at the __________ level."
+    },
+    {
+      "id": "q_085",
+      "question": "Which of the following phases are included in our data modeling methodology for MongoDB?"
+    },
+    {
+      "id": "q_086",
+      "question": "divides the data set and distributes the data over multiple servers, or shards."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_418",
+      "question": "Which of the following queries can use an index on the zip field?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "db.addresses.find()"
+        },
+        {
+          "id": "B",
+          "text": "db.addresses.find({ zip: 55555 })"
+        },
+        {
+          "id": "C",
+          "text": "db.addresses.find({ city: \"Newark\", state: \"NJ\" })"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Truy vấn db.addresses.find({ zip: 55555 }) lọc theo điều kiện bằng trên trường zip, nên có thể dùng index đơn { zip: 1 } để tìm các document phù hợp. find() không có điều kiện lọc; truy vấn theo city và state không lọc theo zip, nên hai lựa chọn đó không tận dụng index zip để tìm kiếm theo điều kiện đã cho. “Có thể dùng” không có nghĩa bộ tối ưu luôn chọn index: kế hoạch thực tế phụ thuộc dữ liệu và độ chọn lọc.",
+      "points": 1,
+      "origin": "user_supplied_screenshot",
+      "topic": "Single-field indexes",
+      "question_group": "original_mongodb_questions",
+      "sources": [
+        {
+          "title": "User-provided practice question screenshot",
+          "file": "mongodb-zip-index-20261115.png",
+          "accessed_on": "2026-11-15"
+        },
+        {
+          "title": "MongoDB — Create an Index on a Single Field",
+          "url": "https://www.mongodb.com/docs/manual/core/indexes/index-types/index-single/create-single-field-index/",
+          "accessed_on": "2026-11-15"
+        }
+      ]
+    }
+  ]
+}
