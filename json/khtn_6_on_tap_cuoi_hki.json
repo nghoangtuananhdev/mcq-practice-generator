@@ -1,0 +1,1770 @@
+{
+  "schema_version": 1,
+  "quiz_id": "khtn_6_on_tap_cuoi_hki",
+  "title": "KHTN 6 — Ôn tập cuối học kì I",
+  "language": "vi",
+  "metadata": {
+    "unique_question_count": 60,
+    "single_choice_count": 60,
+    "added_on": "2026-12-18",
+    "school_year": "2026–2027",
+    "source": "Bốn ảnh Hướng dẫn ôn tập kiểm tra cuối kì I KHTN 6, chương I đến chương VI, do người dùng cung cấp.",
+    "answer_policy": "Đáp án được xác định độc lập theo kiến thức khoa học; bỏ qua toàn bộ dấu khoanh tròn và ghi chú viết tay.",
+    "transcription_policy": "Giữ đủ 60 câu và thứ tự A/B/C/D trong ảnh, kể cả câu gần trùng; chuẩn hóa khoảng trắng, dấu câu và lỗi đánh máy rõ ràng. Chỉ nhập phần trắc nghiệm nhìn thấy trong ảnh.",
+    "explanation_policy": "Lời giải tự biên soạn; nêu phạm vi mô hình và giả định ở các câu diễn đạt khái quát, đặc biệt câu 52, 57, 60.",
+    "reference_sources": [
+      {
+        "title": "Vở thực hành KHTN 6 — Bài 15.4 (phân loại sữa bột pha sẵn)",
+        "url": "https://vietjack.com/vth-khoa-hoc-tu-nhien-6-ct/bai-15-4-trang-44-vth-khtn-6.jsp",
+        "applies_to": [52]
+      },
+      {
+        "title": "KHTN 6 — Bài 19 (lục lạp và tế bào rễ)",
+        "url": "https://neoedu.vn/learn/6/natural_science/bai-19-cau-tao-va-chuc-nang-cac-thanh-phan-cua-te-bao",
+        "applies_to": [60]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "khtn6_mcq_01",
+      "question": "Thí nghiệm đo lực kéo hộp bút trên mặt bàn thuộc lĩnh vực khoa học nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hóa học."
+        },
+        {
+          "id": "B",
+          "text": "Khoa học Trái Đất."
+        },
+        {
+          "id": "C",
+          "text": "Vật lí."
+        },
+        {
+          "id": "D",
+          "text": "Thiên văn học."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lực và tác dụng của lực là nội dung của vật lí.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 1,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_02",
+      "question": "Tìm hiểu về cấu tạo của Trái Đất liên quan tới lĩnh vực nào của Khoa học Tự nhiên?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hóa học."
+        },
+        {
+          "id": "B",
+          "text": "Khoa học Trái Đất."
+        },
+        {
+          "id": "C",
+          "text": "Sinh học."
+        },
+        {
+          "id": "D",
+          "text": "Thiên văn học."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Khoa học Trái Đất nghiên cứu Trái Đất, trong đó có cấu tạo của nó.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 2,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_03",
+      "question": "Đơn vị đo chiều dài trong hệ thống đo lường chính thức ở nước ta hiện nay là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "đêximét (dm)."
+        },
+        {
+          "id": "B",
+          "text": "mét (m)."
+        },
+        {
+          "id": "C",
+          "text": "centimét (cm)."
+        },
+        {
+          "id": "D",
+          "text": "milimét (mm)."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Mét là đơn vị cơ bản của chiều dài trong hệ SI; các đơn vị còn lại là ước của mét.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 3,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_04",
+      "question": "Dụng cụ thường dùng để đo khối lượng là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "thước."
+        },
+        {
+          "id": "B",
+          "text": "cân."
+        },
+        {
+          "id": "C",
+          "text": "đồng hồ."
+        },
+        {
+          "id": "D",
+          "text": "nhiệt kế."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cân dùng để đo khối lượng; thước đo chiều dài, đồng hồ đo thời gian, nhiệt kế đo nhiệt độ.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 4,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_05",
+      "question": "Nhiệt độ là số đo",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "thời gian chuyển động của vật."
+        },
+        {
+          "id": "B",
+          "text": "độ dài của vật."
+        },
+        {
+          "id": "C",
+          "text": "độ nóng, lạnh của vật."
+        },
+        {
+          "id": "D",
+          "text": "khối lượng của vật."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Nhiệt độ cho biết mức độ nóng, lạnh của vật.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 5,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_06",
+      "question": "Ở điều kiện thường, oxygen là chất",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "khí, màu xanh, tan nhiều trong nước."
+        },
+        {
+          "id": "B",
+          "text": "lỏng, không màu, ít tan trong nước."
+        },
+        {
+          "id": "C",
+          "text": "rắn, màu trắng, không tan trong nước."
+        },
+        {
+          "id": "D",
+          "text": "khí, không màu, ít tan trong nước."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Ở điều kiện thường, oxygen ở thể khí, không màu, không mùi và ít tan trong nước.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 6,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_07",
+      "question": "Vào giờ cao điểm, khu vực cổng trường có nhiều xe nổ máy, không khí có nhiều khói và bụi. Nguồn gây ô nhiễm chủ yếu trong tình huống này là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "hơi nước từ cây xanh."
+        },
+        {
+          "id": "B",
+          "text": "khí oxygen trong không khí."
+        },
+        {
+          "id": "C",
+          "text": "khí thải và bụi từ các phương tiện giao thông."
+        },
+        {
+          "id": "D",
+          "text": "ánh sáng mặt trời."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Động cơ xe thải ra chất gây ô nhiễm; hoạt động giao thông cũng phát tán bụi.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 7,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_08",
+      "question": "Sự nóng chảy là quá trình chất chuyển từ",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "thể lỏng sang thể rắn."
+        },
+        {
+          "id": "B",
+          "text": "thể rắn sang thể lỏng."
+        },
+        {
+          "id": "C",
+          "text": "thể khí sang thể lỏng."
+        },
+        {
+          "id": "D",
+          "text": "thể lỏng sang thể khí."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nóng chảy là sự chuyển từ thể rắn sang thể lỏng.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 8,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_09",
+      "question": "Sự sôi là sự bay hơi diễn ra",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "chỉ ở mặt thoáng chất lỏng."
+        },
+        {
+          "id": "B",
+          "text": "chỉ ở đáy bình."
+        },
+        {
+          "id": "C",
+          "text": "cả trong lòng và trên mặt thoáng chất lỏng."
+        },
+        {
+          "id": "D",
+          "text": "chỉ khi chất lỏng được khuấy."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Khi sôi, sự hóa hơi diễn ra cả trong lòng chất lỏng (tạo bọt khí) và trên mặt thoáng.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 9,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_10",
+      "question": "Hỗn hợp nào sau đây là huyền phù?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nước muối."
+        },
+        {
+          "id": "B",
+          "text": "Nước phù sa."
+        },
+        {
+          "id": "C",
+          "text": "Dầu giấm."
+        },
+        {
+          "id": "D",
+          "text": "Nước đường."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nước phù sa chứa các hạt rắn lơ lửng trong nước, có thể lắng xuống, nên là huyền phù.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 10,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_11",
+      "question": "Khi nhúng một chiếc thìa nhôm vào cốc nước nóng, cán thìa dần nóng lên. Hiện tượng này cho thấy nhôm có tính chất nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dẫn nhiệt."
+        },
+        {
+          "id": "B",
+          "text": "Dẫn điện."
+        },
+        {
+          "id": "C",
+          "text": "Không thấm nước."
+        },
+        {
+          "id": "D",
+          "text": "Có tính đàn hồi."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Nhiệt truyền từ phần thìa tiếp xúc với nước nóng đến cán thìa nhờ tính dẫn nhiệt của nhôm.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 11,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_12",
+      "question": "Chất nào sau đây là hỗn hợp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxygen tinh khiết."
+        },
+        {
+          "id": "B",
+          "text": "Nước cất."
+        },
+        {
+          "id": "C",
+          "text": "Đồng nguyên chất."
+        },
+        {
+          "id": "D",
+          "text": "Không khí."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Không khí gồm nhiều chất khí như nitrogen, oxygen, carbon dioxide và hơi nước.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 12,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_13",
+      "question": "Sự ngưng tụ là quá trình chất chuyển từ",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "thể hơi sang thể lỏng."
+        },
+        {
+          "id": "B",
+          "text": "thể lỏng sang thể hơi."
+        },
+        {
+          "id": "C",
+          "text": "thể lỏng sang thể rắn."
+        },
+        {
+          "id": "D",
+          "text": "thể rắn sang thể lỏng."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Ngưng tụ là sự chuyển từ thể khí (hơi) sang thể lỏng.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 13,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_14",
+      "question": "Chất nào sau đây là chất tinh khiết?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nước biển."
+        },
+        {
+          "id": "B",
+          "text": "Nước đường."
+        },
+        {
+          "id": "C",
+          "text": "Nước khoáng."
+        },
+        {
+          "id": "D",
+          "text": "Đồng nguyên chất."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Đồng nguyên chất chỉ gồm một chất; các loại nước còn lại chứa nhiều chất.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 14,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_15",
+      "question": "Khí chiếm tỉ lệ thể tích lớn nhất trong không khí là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "oxygen."
+        },
+        {
+          "id": "B",
+          "text": "nitrogen."
+        },
+        {
+          "id": "C",
+          "text": "carbon dioxide."
+        },
+        {
+          "id": "D",
+          "text": "hơi nước."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nitrogen chiếm khoảng 78% thể tích không khí khô, lớn nhất trong các thành phần.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 15,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_16",
+      "question": "Trong các cặp sau, cặp nào gồm một vật thể tự nhiên và một vật thể nhân tạo theo đúng thứ tự?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tảng đá và chai thủy tinh."
+        },
+        {
+          "id": "B",
+          "text": "Cây phượng và tảng đá."
+        },
+        {
+          "id": "C",
+          "text": "Bàn gỗ và cây phượng."
+        },
+        {
+          "id": "D",
+          "text": "Chai thủy tinh và bàn gỗ."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Tảng đá có sẵn trong tự nhiên; chai thủy tinh do con người chế tạo.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 16,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_17",
+      "question": "Chất nào sau đây là chất tinh khiết?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nước biển."
+        },
+        {
+          "id": "B",
+          "text": "Nước đường."
+        },
+        {
+          "id": "C",
+          "text": "Nước cất."
+        },
+        {
+          "id": "D",
+          "text": "Nước khoáng."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Trong phạm vi bài học, nước cất được xem là nước tinh khiết; các lựa chọn khác chứa chất hòa tan.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 17,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_18",
+      "question": "Yếu tố nào sau đây có ảnh hưởng đến lượng chất rắn hòa tan trong nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Màu sắc của dụng cụ chứa nước."
+        },
+        {
+          "id": "B",
+          "text": "Nhiệt độ của nước."
+        },
+        {
+          "id": "C",
+          "text": "Hình dạng của cốc thủy tinh."
+        },
+        {
+          "id": "D",
+          "text": "Ánh sáng chiếu vào dung dịch."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nhiệt độ ảnh hưởng đến độ tan của chất rắn. Mức độ và chiều thay đổi phụ thuộc chất; nhiều chất rắn tan nhiều hơn khi tăng nhiệt độ.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 18,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_19",
+      "question": "Đơn vị cấu tạo và chức năng cơ bản của mọi cơ thể sống là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "tế bào."
+        },
+        {
+          "id": "B",
+          "text": "mô."
+        },
+        {
+          "id": "C",
+          "text": "cơ quan."
+        },
+        {
+          "id": "D",
+          "text": "hệ cơ quan."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Tế bào là đơn vị cơ sở cấu tạo nên cơ thể sống và thực hiện các chức năng sống.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 19,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_20",
+      "question": "Để sử dụng gas tiết kiệm, hiệu quả người ta sử dụng biện pháp nào dưới đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tùy nhiệt độ cần thiết để điều chỉnh lượng gas."
+        },
+        {
+          "id": "B",
+          "text": "Tốt nhất nên để gas ở mức độ nhỏ nhất."
+        },
+        {
+          "id": "C",
+          "text": "Ngăn không cho khí gas tiếp xúc với carbon dioxide."
+        },
+        {
+          "id": "D",
+          "text": "Tốt nhất nên để gas ở mức độ lớn nhất."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Điều chỉnh lượng gas phù hợp nhu cầu nhiệt giúp nấu hiệu quả và tránh lãng phí; không phải lúc nào lửa nhỏ nhất hay lớn nhất cũng phù hợp.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 20,
+      "source_page": 1
+    },
+    {
+      "id": "khtn6_mcq_21",
+      "question": "Sự lớn lên và sinh sản của tế bào ở cơ thể đa bào có ý nghĩa gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm giảm số lượng tế bào của cơ thể."
+        },
+        {
+          "id": "B",
+          "text": "Làm mọi tế bào có hình dạng giống nhau."
+        },
+        {
+          "id": "C",
+          "text": "Giúp cơ thể lớn lên, thay thế tế bào bị tổn thương."
+        },
+        {
+          "id": "D",
+          "text": "Ngăn cản quá trình sinh trưởng của cơ thể."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Tế bào lớn lên và phân chia giúp cơ thể sinh trưởng, đồng thời bổ sung và thay thế tế bào.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 21,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_22",
+      "question": "Khi nhân tế bào bị tổn thương, chức năng nào sau đây của tế bào bị ảnh hưởng trực tiếp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo vệ tế bào."
+        },
+        {
+          "id": "B",
+          "text": "Kiểm soát các chất đi vào và đi ra khỏi tế bào."
+        },
+        {
+          "id": "C",
+          "text": "Điều khiển mọi hoạt động sống của tế bào."
+        },
+        {
+          "id": "D",
+          "text": "Thực hiện quá trình quang hợp."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Nhân chứa vật chất di truyền và điều khiển hoạt động sống của tế bào; màng tế bào kiểm soát trao đổi chất.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 22,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_23",
+      "question": "Cho các sinh vật: (1) con đà điểu; (2) cây hoa hồng; (3) vi khuẩn E. coli; (4) trùng giày. Những sinh vật có cơ thể đơn bào là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) và (2)."
+        },
+        {
+          "id": "B",
+          "text": "(2) và (3)."
+        },
+        {
+          "id": "C",
+          "text": "(3) và (4)."
+        },
+        {
+          "id": "D",
+          "text": "(1) và (4)."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Vi khuẩn E. coli và trùng giày đều có cơ thể gồm một tế bào; đà điểu và cây hoa hồng là cơ thể đa bào.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 23,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_24",
+      "question": "Trong cốc nước đường (gồm nước và đường đã tan hết), thành phần nào được gọi là dung môi, thành phần nào được gọi là dung dịch?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đường là dung môi, nước là dung dịch."
+        },
+        {
+          "id": "B",
+          "text": "Nước là dung môi, đường là dung dịch."
+        },
+        {
+          "id": "C",
+          "text": "Nước là dung môi, nước đường là dung dịch."
+        },
+        {
+          "id": "D",
+          "text": "Nước đường là dung môi, nước là dung dịch."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Nước hòa tan đường nên là dung môi; toàn bộ hỗn hợp nước đường đồng nhất là dung dịch, còn đường là chất tan.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 24,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_25",
+      "question": "Tế bào thực hiện chức năng nào sau đây để duy trì sự sống của cơ thể sinh vật?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trao đổi chất và chuyển hóa năng lượng, sinh trưởng và phát triển, vận động, cảm ứng, sinh sản."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ thực hiện duy nhất một chức năng là quang hợp tạo chất hữu cơ."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ đóng vai trò làm lớp vỏ cứng bảo vệ bên ngoài cơ thể."
+        },
+        {
+          "id": "D",
+          "text": "Không thực hiện quá trình trao đổi chất với môi trường."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Tế bào thực hiện các quá trình sống cơ bản. Tùy loại tế bào và mức độ chuyên hóa, biểu hiện của từng quá trình có thể khác nhau.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 25,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_26",
+      "question": "Trong các thực phẩm dưới đây, loại nào chứa nhiều protein (chất đạm) nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thịt."
+        },
+        {
+          "id": "B",
+          "text": "Gạo."
+        },
+        {
+          "id": "C",
+          "text": "Rau xanh."
+        },
+        {
+          "id": "D",
+          "text": "Gạo và rau xanh."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Trong các nhóm thực phẩm được nêu, thịt là nguồn cung cấp protein nổi bật; gạo chủ yếu cung cấp tinh bột, rau xanh cung cấp vitamin, khoáng và chất xơ.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 26,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_27",
+      "question": "Sau khi khuấy đều, hỗn hợp nào sau đây là hỗn hợp đồng nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bột mì và nước."
+        },
+        {
+          "id": "B",
+          "text": "Dầu ăn và nước."
+        },
+        {
+          "id": "C",
+          "text": "Cát và nước."
+        },
+        {
+          "id": "D",
+          "text": "Muối ăn tan hoàn toàn trong nước."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Muối tan hoàn toàn tạo dung dịch có thành phần đồng đều; các hỗn hợp còn lại không đồng nhất.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 27,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_28",
+      "question": "Hoạt động sống nào sau đây diễn ra ở mọi tế bào sống?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quang hợp."
+        },
+        {
+          "id": "B",
+          "text": "Trao đổi chất."
+        },
+        {
+          "id": "C",
+          "text": "Vận chuyển máu."
+        },
+        {
+          "id": "D",
+          "text": "Tiêu hóa thức ăn trong dạ dày."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Mọi tế bào sống đều trao đổi chất để duy trì sự sống; quang hợp chỉ diễn ra ở một số tế bào, hai hoạt động còn lại thuộc cơ quan hoặc hệ cơ quan.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 28,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_29",
+      "question": "Vì sao phải bảo quản xăng dầu xa nguồn lửa?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vì xăng dầu dễ cháy."
+        },
+        {
+          "id": "B",
+          "text": "Vì xăng dầu dễ đông đặc."
+        },
+        {
+          "id": "C",
+          "text": "Vì xăng dầu tan tốt trong nước."
+        },
+        {
+          "id": "D",
+          "text": "Vì xăng dầu không có mùi."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Xăng dầu là nhiên liệu dễ cháy; hơi nhiên liệu có thể bắt lửa khi gặp nguồn gây cháy.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 29,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_30",
+      "question": "Tế bào có thể trao đổi chất với môi trường ngoài nhờ chức năng của thành phần nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhân tế bào."
+        },
+        {
+          "id": "B",
+          "text": "Màng tế bào."
+        },
+        {
+          "id": "C",
+          "text": "Chất tế bào."
+        },
+        {
+          "id": "D",
+          "text": "Lục lạp."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Màng tế bào bao bọc tế bào và kiểm soát các chất đi vào, đi ra.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 30,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_31",
+      "question": "Gạo, ngô, khoai, sắn được xếp vào nhóm lương thực chủ yếu vì chứa hàm lượng lớn chất nào sau đây và có ứng dụng/vai trò gì đối với cơ thể con người?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chứa nhiều chất đạm (protein), có vai trò cấu tạo và phát triển cơ bắp."
+        },
+        {
+          "id": "B",
+          "text": "Chứa nhiều tinh bột (carbohydrate), là nguồn cung cấp năng lượng chính cho các hoạt động sống."
+        },
+        {
+          "id": "C",
+          "text": "Chứa nhiều chất béo (lipid), giúp dự trữ năng lượng và giữ ấm cơ thể."
+        },
+        {
+          "id": "D",
+          "text": "Chứa nhiều vitamin và chất khoáng, giúp tăng cường sức đề kháng và phòng chống bệnh tật."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Các lương thực này giàu tinh bột, thuộc nhóm carbohydrate, cung cấp năng lượng cho cơ thể.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 31,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_32",
+      "question": "Tế bào hồng cầu ở người có hình dạng gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hình thoi."
+        },
+        {
+          "id": "B",
+          "text": "Hình đĩa lõm hai mặt."
+        },
+        {
+          "id": "C",
+          "text": "Hình cầu."
+        },
+        {
+          "id": "D",
+          "text": "Hình đa giác."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Hồng cầu trưởng thành bình thường ở người có dạng đĩa lõm hai mặt, thuận lợi cho trao đổi khí.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 32,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_33",
+      "question": "Khi quan sát hai cốc thủy tinh: Cốc 1 chứa nước đường đã tan hết, Cốc 2 chứa nước bột mì khuấy đều nhưng còn đục và có cặn lắng dưới đáy. Nhận xét nào sau đây đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cả hai cốc đều chứa hỗn hợp đồng nhất."
+        },
+        {
+          "id": "B",
+          "text": "Cốc 1 chứa hỗn hợp đồng nhất, Cốc 2 chứa hỗn hợp không đồng nhất."
+        },
+        {
+          "id": "C",
+          "text": "Cốc 1 chứa hỗn hợp không đồng nhất, Cốc 2 chứa hỗn hợp đồng nhất."
+        },
+        {
+          "id": "D",
+          "text": "Cả hai cốc đều chứa chất tinh khiết."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nước đường tan hết là dung dịch đồng nhất; nước bột mì còn hạt rắn và cặn lắng nên không đồng nhất.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 33,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_34",
+      "question": "Lứa tuổi 11–15 tuổi có sự phát triển nhanh chóng về chiều cao. Chất quan trọng nhất cho sự phát triển của xương là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "chất béo."
+        },
+        {
+          "id": "B",
+          "text": "protein."
+        },
+        {
+          "id": "C",
+          "text": "calcium."
+        },
+        {
+          "id": "D",
+          "text": "carbohydrate."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Trong các lựa chọn, calcium là khoáng chất chủ yếu tạo độ cứng của xương. Xương phát triển còn cần protein, vitamin D và dinh dưỡng cân đối.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 34,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_35",
+      "question": "Tế bào nào sau đây có dạng hình sao?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tế bào hồng cầu."
+        },
+        {
+          "id": "B",
+          "text": "Tế bào vi khuẩn."
+        },
+        {
+          "id": "C",
+          "text": "Tế bào thần kinh."
+        },
+        {
+          "id": "D",
+          "text": "Tế bào biểu bì lá."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Hình minh họa điển hình của tế bào thần kinh có thân tế bào với nhiều nhánh tỏa ra như hình sao; thực tế tế bào thần kinh có nhiều hình dạng.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 35,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_36",
+      "question": "Chất rắn nào sau đây không hòa tan trong nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Muối ăn."
+        },
+        {
+          "id": "B",
+          "text": "Đường kính."
+        },
+        {
+          "id": "C",
+          "text": "Cát."
+        },
+        {
+          "id": "D",
+          "text": "Thuốc tím (ở lượng nhỏ)."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cát không tan đáng kể trong nước ở điều kiện thường; muối, đường và một lượng nhỏ thuốc tím có thể hòa tan.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 36,
+      "source_page": 2
+    },
+    {
+      "id": "khtn6_mcq_37",
+      "question": "Để sử dụng nhiên liệu (xăng, gas) an toàn và tiết kiệm, chúng ta nên làm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Để lửa cháy to hết mức."
+        },
+        {
+          "id": "B",
+          "text": "Đun nấu trong phòng kín để giữ nhiệt."
+        },
+        {
+          "id": "C",
+          "text": "Kiểm tra rò rỉ gas và tắt bếp khi không dùng."
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng nhiên liệu càng nhiều càng tốt."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Kiểm tra rò rỉ và tắt bếp khi không sử dụng giúp hạn chế thất thoát nhiên liệu và nguy cơ cháy nổ.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 37,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_38",
+      "question": "Thành phần nào dưới đây không thuộc thành phần cấu tạo chính của tế bào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Màng tế bào."
+        },
+        {
+          "id": "B",
+          "text": "Tế bào chất."
+        },
+        {
+          "id": "C",
+          "text": "Thành tế bào."
+        },
+        {
+          "id": "D",
+          "text": "Nhân/vùng nhân."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Ba thành phần chính theo mô hình chung là màng tế bào, tế bào chất và nhân hoặc vùng nhân. Thành tế bào chỉ có ở một số nhóm, không có ở tế bào động vật.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 38,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_39",
+      "question": "Trong các vật liệu sau, vật liệu nào dẫn điện tốt?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thủy tinh."
+        },
+        {
+          "id": "B",
+          "text": "Cao su."
+        },
+        {
+          "id": "C",
+          "text": "Gốm."
+        },
+        {
+          "id": "D",
+          "text": "Kim loại."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Kim loại thường dẫn điện tốt nhờ các electron có khả năng chuyển động trong vật liệu.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 39,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_40",
+      "question": "Cơ thể nào sau đây là cơ thể đơn bào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Con chó."
+        },
+        {
+          "id": "B",
+          "text": "Trùng biến hình."
+        },
+        {
+          "id": "C",
+          "text": "Con ốc sên."
+        },
+        {
+          "id": "D",
+          "text": "Con cua."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Trùng biến hình có cơ thể gồm một tế bào; chó, ốc sên và cua là động vật đa bào.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 40,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_41",
+      "question": "Trong các vật liệu sau, vật liệu nào dễ bị ăn mòn, bị gỉ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sắt."
+        },
+        {
+          "id": "B",
+          "text": "Cao su."
+        },
+        {
+          "id": "C",
+          "text": "Nhựa."
+        },
+        {
+          "id": "D",
+          "text": "Thủy tinh."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sắt có thể phản ứng với oxygen và nước trong môi trường tạo gỉ.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 41,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_42",
+      "question": "Vì sao kim loại được dùng để làm dây điện trong gia đình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vì kim loại có màu sáng và nhẹ."
+        },
+        {
+          "id": "B",
+          "text": "Vì kim loại dẫn điện tốt và có tính dẻo."
+        },
+        {
+          "id": "C",
+          "text": "Vì kim loại không bị gỉ."
+        },
+        {
+          "id": "D",
+          "text": "Vì kim loại cách nhiệt tốt."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Các kim loại như đồng, nhôm dẫn điện tốt và có thể kéo thành dây nhờ tính dẻo; lớp vỏ dây dùng vật liệu cách điện.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 42,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_43",
+      "question": "Sự lớn lên và sinh sản của tế bào có ý nghĩa gì đối với cơ thể sinh vật?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giúp cơ thể lớn lên, thay thế các tế bào già, chết hoặc bị tổn thương và duy trì sự sống, phát triển của sinh vật."
+        },
+        {
+          "id": "B",
+          "text": "Làm cho cơ thể ngừng phát triển và mất khả năng tái tạo mô."
+        },
+        {
+          "id": "C",
+          "text": "Chỉ làm tăng số lượng chất vô cơ trong cơ thể."
+        },
+        {
+          "id": "D",
+          "text": "Không có ý nghĩa gì đối với quá trình sinh trưởng của sinh vật."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sự lớn lên và phân chia tế bào là cơ sở cho sinh trưởng, thay thế và sửa chữa tế bào; ở sinh vật đơn bào, phân chia còn tạo cơ thể mới.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 43,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_44",
+      "question": "Nhân/vùng nhân của tế bào có chức năng gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tham gia trao đổi chất với môi trường."
+        },
+        {
+          "id": "B",
+          "text": "Là trung tâm điều khiển mọi hoạt động của tế bào."
+        },
+        {
+          "id": "C",
+          "text": "Là nơi diễn ra các hoạt động sống của tế bào."
+        },
+        {
+          "id": "D",
+          "text": "Là nơi tạo ra năng lượng cung cấp cho mọi hoạt động của tế bào."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nhân hoặc vùng nhân chứa vật chất di truyền, giữ vai trò điều khiển hoạt động của tế bào.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 44,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_45",
+      "question": "Trong các sinh vật sau, nhóm nào gồm toàn các đại diện của cơ thể đơn bào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cây lúa, con ếch, con thỏ."
+        },
+        {
+          "id": "B",
+          "text": "Vi khuẩn, trùng biến hình, tảo đơn bào."
+        },
+        {
+          "id": "C",
+          "text": "Cây xương rồng, con bướm, con cua."
+        },
+        {
+          "id": "D",
+          "text": "Cây thông, con gà, con bò."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Vi khuẩn, trùng biến hình và tảo đơn bào đều có cơ thể chỉ gồm một tế bào.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 45,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_46",
+      "question": "Khí oxygen có tính chất nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khí oxygen nặng hơn không khí."
+        },
+        {
+          "id": "B",
+          "text": "Khí oxygen mùi khét."
+        },
+        {
+          "id": "C",
+          "text": "Khí oxygen tan nhiều trong nước."
+        },
+        {
+          "id": "D",
+          "text": "Khí oxygen màu đen."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Ở cùng nhiệt độ và áp suất, oxygen có khối lượng riêng lớn hơn không khí: khối lượng mol O₂ khoảng 32 g/mol so với không khí khoảng 29 g/mol. Oxygen không màu, không mùi và ít tan trong nước.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 46,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_47",
+      "question": "Để phòng tránh bệnh thiếu máu do thiếu chất dinh dưỡng, cơ thể cần được bổ sung đầy đủ chất khoáng nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Calcium."
+        },
+        {
+          "id": "B",
+          "text": "Iron (sắt)."
+        },
+        {
+          "id": "C",
+          "text": "Iodine."
+        },
+        {
+          "id": "D",
+          "text": "Zinc (kẽm)."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sắt cần cho tổng hợp hemoglobin của hồng cầu; thiếu sắt có thể gây thiếu máu. Thiếu máu còn có những nguyên nhân khác nên bổ sung sắt không giải quyết mọi trường hợp.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 47,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_48",
+      "question": "Chất tinh khiết được tạo ra từ",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "một chất duy nhất."
+        },
+        {
+          "id": "B",
+          "text": "một nguyên tố duy nhất."
+        },
+        {
+          "id": "C",
+          "text": "một nguyên tử."
+        },
+        {
+          "id": "D",
+          "text": "hai chất khác nhau."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Chất tinh khiết chỉ gồm một chất, có thể là đơn chất hoặc hợp chất; không bắt buộc chỉ gồm một nguyên tố.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 48,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_49",
+      "question": "Chất nào dưới đây tan được trong nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cát."
+        },
+        {
+          "id": "B",
+          "text": "Sỏi."
+        },
+        {
+          "id": "C",
+          "text": "Đường."
+        },
+        {
+          "id": "D",
+          "text": "Dầu ăn."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Đường hòa tan trong nước tạo dung dịch; cát, sỏi và dầu ăn không tan theo cách này.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 49,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_50",
+      "question": "Trong không khí, nitrogen chiếm khoảng bao nhiêu phần trăm thể tích?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "99%."
+        },
+        {
+          "id": "B",
+          "text": "79%."
+        },
+        {
+          "id": "C",
+          "text": "78%."
+        },
+        {
+          "id": "D",
+          "text": "21%."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Nitrogen chiếm khoảng 78% thể tích không khí khô; oxygen chiếm khoảng 21%.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 50,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_51",
+      "question": "Vật liệu nào được sử dụng làm lốp xe đạp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cao su."
+        },
+        {
+          "id": "B",
+          "text": "Gỗ."
+        },
+        {
+          "id": "C",
+          "text": "Đồng."
+        },
+        {
+          "id": "D",
+          "text": "Thủy tinh."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cao su có tính đàn hồi và độ bám phù hợp nên được dùng làm lốp xe.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 51,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_52",
+      "question": "Hỗn hợp nào sau đây tạo được hỗn hợp không đồng nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sữa bột và nước."
+        },
+        {
+          "id": "B",
+          "text": "Rượu và nước."
+        },
+        {
+          "id": "C",
+          "text": "Đường và nước."
+        },
+        {
+          "id": "D",
+          "text": "Muối và nước."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sữa bột pha nước tạo hệ keo/nhũ tương, không phải dung dịch đồng nhất ở mức vi mô dù nhìn có vẻ đều. Các lựa chọn còn lại được hiểu là trộn ở lượng thích hợp để đường, muối tan hết và rượu trộn đều với nước; nếu cho dư đường hoặc muối, chúng cũng có thể tạo hỗn hợp không đồng nhất.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 52,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_53",
+      "question": "Dung dịch là",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "hỗn hợp gồm dung môi và chất tan."
+        },
+        {
+          "id": "B",
+          "text": "hỗn hợp đồng nhất gồm nước và chất tan."
+        },
+        {
+          "id": "C",
+          "text": "hỗn hợp đồng nhất gồm dung môi và chất tan."
+        },
+        {
+          "id": "D",
+          "text": "hợp chất gồm dung môi và chất tan."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Dung dịch phải là hỗn hợp đồng nhất của dung môi và chất tan. Dung môi không nhất thiết là nước; mô tả chỉ là hỗn hợp còn thiếu điều kiện đồng nhất.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 53,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_54",
+      "question": "Rau xanh và trái cây tươi chứa nhiều nhóm chất dinh dưỡng nào sau và có vai trò gì đối với cơ thể?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vitamin, chất khoáng, chất xơ; giúp tăng sức đề kháng và hỗ trợ tiêu hóa."
+        },
+        {
+          "id": "B",
+          "text": "Tinh bột; giúp cung cấp năng lượng chính cho vận động."
+        },
+        {
+          "id": "C",
+          "text": "Chất đạm; giúp phát triển cơ bắp và tế bào."
+        },
+        {
+          "id": "D",
+          "text": "Chất béo; giúp dự trữ năng lượng và giữ ấm cơ thể."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Rau xanh và trái cây là nguồn vitamin, khoáng chất và chất xơ; các thành phần này hỗ trợ chức năng cơ thể và tiêu hóa.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 54,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_55",
+      "question": "Khi hòa tan đường trong cốc nước thì đường đóng vai trò gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chất tan."
+        },
+        {
+          "id": "B",
+          "text": "Dung môi."
+        },
+        {
+          "id": "C",
+          "text": "Dung dịch."
+        },
+        {
+          "id": "D",
+          "text": "Chất bảo quản."
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Đường là chất được hòa tan nên là chất tan; nước là dung môi, nước đường là dung dịch.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 55,
+      "source_page": 3
+    },
+    {
+      "id": "khtn6_mcq_56",
+      "question": "Phương pháp nào dưới đây là đơn giản nhất để tách cát lẫn trong nước?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiết."
+        },
+        {
+          "id": "B",
+          "text": "Lọc."
+        },
+        {
+          "id": "C",
+          "text": "Cô cạn."
+        },
+        {
+          "id": "D",
+          "text": "Chưng cất."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cát không tan và có hạt rắn đủ lớn để giữ lại trên vật liệu lọc, còn nước đi qua.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 56,
+      "source_page": 4
+    },
+    {
+      "id": "khtn6_mcq_57",
+      "question": "Vật liệu bằng kim loại không có tính chất nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có tính dẫn điện."
+        },
+        {
+          "id": "B",
+          "text": "Có tính dẫn nhiệt."
+        },
+        {
+          "id": "C",
+          "text": "Dễ bị ăn mòn, bị gỉ."
+        },
+        {
+          "id": "D",
+          "text": "Cách điện tốt."
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Kim loại thường dẫn điện nên không phải vật liệu cách điện tốt. Mức độ ăn mòn tùy kim loại và môi trường; không phải mọi kim loại đều dễ bị gỉ như sắt.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 57,
+      "source_page": 4
+    },
+    {
+      "id": "khtn6_mcq_58",
+      "question": "Để tách muối ăn từ nước muối, đun nóng dung dịch này cho nước bay hơi hết, còn lại muối. Phương pháp đó gọi là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chiết."
+        },
+        {
+          "id": "B",
+          "text": "Lọc."
+        },
+        {
+          "id": "C",
+          "text": "Cô cạn."
+        },
+        {
+          "id": "D",
+          "text": "Chưng cất."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cô cạn làm dung môi bay hơi để thu chất rắn hòa tan; chưng cất còn thu và ngưng tụ phần hơi.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 58,
+      "source_page": 4
+    },
+    {
+      "id": "khtn6_mcq_59",
+      "question": "Bào quan nào giúp thực vật thực hiện chức năng quang hợp?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lá cây."
+        },
+        {
+          "id": "B",
+          "text": "Nhân."
+        },
+        {
+          "id": "C",
+          "text": "Lục lạp."
+        },
+        {
+          "id": "D",
+          "text": "Màng tế bào."
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Lục lạp chứa sắc tố quang hợp và là nơi diễn ra quang hợp. Lá cây là cơ quan, không phải bào quan.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 59,
+      "source_page": 4
+    },
+    {
+      "id": "khtn6_mcq_60",
+      "question": "Tế bào thực vật khác tế bào động vật ở điểm cơ bản nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có màng tế bào."
+        },
+        {
+          "id": "B",
+          "text": "Có chứa lục lạp."
+        },
+        {
+          "id": "C",
+          "text": "Có nhân hoàn chỉnh."
+        },
+        {
+          "id": "D",
+          "text": "Có chất tế bào."
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Trong các lựa chọn, lục lạp phân biệt tế bào thực vật quang hợp với tế bào động vật. Cả hai đều có màng tế bào, chất tế bào và nhân ở mô hình điển hình. Lưu ý: không phải mọi tế bào thực vật đều có lục lạp, chẳng hạn tế bào rễ thường không có; câu hỏi đang dùng mô hình tế bào thực vật quang hợp điển hình.",
+      "points": 1,
+      "source_section": "Phần 1. Trắc nghiệm",
+      "source_question": 60,
+      "source_page": 4
+    }
+  ]
+}

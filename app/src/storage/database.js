@@ -2,6 +2,7 @@ import { appendQuestionUpdates } from "../domain/question-updates.js";
 import rawDefaultQuiz from "../../../json/default-quiz.json" with { type: "json" };
 import rawHistoryQuiz from "../../../json/lich_su_6_on_tap_cuoi_hki.json" with { type: "json" };
 import rawLocalEducationQuiz from "../../../json/gddp_6_hki.json" with { type: "json" };
+import rawNaturalScienceQuiz from "../../../json/khtn_6_on_tap_cuoi_hki.json" with { type: "json" };
 import rawCivicEducationQuiz from "../../../json/gdcd_6_on_tap_cuoi_hki.json" with { type: "json" };
 import {
   normalizeQuiz,
@@ -15,6 +16,7 @@ const additionalQuizzes = [
   rawHistoryQuiz,
   rawLocalEducationQuiz,
   rawCivicEducationQuiz,
+  rawNaturalScienceQuiz,
 ].map((raw) => normalizeQuiz(raw));
 export const STORAGE_KEY = "mcq-practice.v1";
 export const BACKUP_KEY = STORAGE_KEY + ".backup-before-option-shuffle";

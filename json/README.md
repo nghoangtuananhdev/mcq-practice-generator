@@ -12,3 +12,5 @@ Sửa `default-quiz.json` chỉ thay đổi mặc định cho người dùng m�
 - `question-updates.json`: câu mới và danh sách nhận diện nhóm 86 câu, dùng cho cập nhật nối tiếp không reset tiến độ.
 - `mongodb-zip-index-20261115.png`: ảnh câu hỏi người dùng cung cấp.
 - `*.before-zip-index-20261115.bak`: bản JSON trước khi bổ sung câu mới.
+
+- `khtn_6_on_tap_cuoi_hki.json`: 60 câu trắc nghiệm KHTN 6 cuối học kì I, năm học 2026–2027, nhập từ bốn ảnh ngày 18/12/2026. Đáp án xác định độc lập, bỏ qua dấu khoanh; mỗi câu có lời giải và số câu/trang gốc. Câu 52, 57, 60 có lưu ý phạm vi diễn đạt. Bộ được đóng gói sẵn và tự thêm vào thư viện khi mở bản app mới.

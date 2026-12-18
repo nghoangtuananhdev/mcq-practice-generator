@@ -48,3 +48,9 @@ Khóa `mcq-practice.v1.backup-before-zip-index-20261115` giữ bản sao nguyên
 Bộ **Lịch sử 6 — Ôn tập cuối học kì I** (`lich_su_6_on_tap_cuoi_hki`) được đóng gói từ `json/lich_su_6_on_tap_cuoi_hki.json`, gồm 13 câu chọn một đáp án và 21 nhận định Đúng/Sai trong hai ảnh người dùng cung cấp. Mỗi nhận định là một câu riêng với hai lựa chọn “Đúng” và “Sai”; phần tự luận không được nhập. Đáp án được chép theo dấu khoanh và ghi chú viết tay, chưa kiểm chứng độc lập; nguồn không có lời giải nên `explanation` là `null`.
 
 Bộ này xuất hiện sẵn trong thư viện mới và được thêm một lần vào thư viện đã lưu khi mở app. Giữ nguyên bộ đang mở, nội dung và tiến độ các bộ hiện có. Nếu đã có bộ cùng `quiz_id`, app giữ nguyên nội dung và phiên học của bộ đó. Tiến độ Lịch sử được lưu riêng theo cơ chế hiện có.
+
+## Bộ KHTN ngày 18/12/2026
+
+Bộ **KHTN 6 — Ôn tập cuối học kì I** (`khtn_6_on_tap_cuoi_hki`) gồm đủ 60 câu trắc nghiệm từ bốn ảnh đề năm học 2026–2027. Đáp án được xác định độc lập với các dấu khoanh trong ảnh; mỗi câu có lời giải tiếng Việt. Giữ thứ tự câu và lựa chọn gốc trong JSON, kể cả các câu gần trùng. Câu 52 nêu giả định muối/đường tan hết, câu 57 lưu ý mức độ ăn mòn tùy kim loại, câu 60 giải thích rằng không phải mọi tế bào thực vật đều có lục lạp. Nguồn tham khảo bổ sung nằm trong metadata của JSON.
+
+Bộ tự xuất hiện trong thư viện mới và được thêm một lần vào thư viện đã lưu. Giữ nguyên bộ đang mở và tiến độ cũ; nếu đã có cùng quiz ID, không thay thế bộ đó. Tải lại trang app sau khi cập nhật mã/bản build để nhận môn mới.

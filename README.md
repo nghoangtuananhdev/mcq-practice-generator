@@ -43,3 +43,7 @@ Hướng dẫn phát triển: [app/README.md](app/README.md). Cách sao lưu/kh�
 Đã thêm câu “Which of the following queries can use an index on the zip field?” với đáp án `db.addresses.find({ zip: 55555 })`. Nhóm gốc hiện có 87 câu; bộ tổng có 418 câu. Cả 417 câu trước đó được giữ nguyên.
 
 Tải lại tab Recall hiện tại để nhận câu mới. Khi app nhận diện đủ 86 câu gốc trong bộ đã lưu, nó tự nối câu mới vào cuối hàng đợi, giữ tiến độ và lựa chọn hiện tại; không cần nhập lại JSON hay bắt đầu lại. Bản sao tiến độ trước cập nhật được lưu ở `mcq-practice.v1.backup-before-zip-index-20261115`. Các bộ không chứa đủ 86 câu gốc không bị cập nhật. Nếu bạn đã tùy chỉnh nội dung câu hỏi, hãy giữ bản sao tiến độ trước khi điều chỉnh bộ đó.
+
+## Bổ sung KHTN 6 — 18/12/2026
+
+Đã đóng gói **KHTN 6 — Ôn tập cuối học kì I** gồm 60 câu từ bốn ảnh đề cương, kèm đáp án xác định độc lập và lời giải tiếng Việt. Tải lại app để môn mới xuất hiện trong thư viện; tiến độ các môn hiện có được giữ nguyên. Dữ liệu: [json/khtn_6_on_tap_cuoi_hki.json](json/khtn_6_on_tap_cuoi_hki.json).
