@@ -54,3 +54,9 @@ Bộ này xuất hiện sẵn trong thư viện mới và được thêm một l
 Bộ **KHTN 6 — Ôn tập cuối học kì I** (`khtn_6_on_tap_cuoi_hki`) gồm đủ 60 câu trắc nghiệm từ bốn ảnh đề năm học 2026–2027. Đáp án được xác định độc lập với các dấu khoanh trong ảnh; mỗi câu có lời giải tiếng Việt. Giữ thứ tự câu và lựa chọn gốc trong JSON, kể cả các câu gần trùng. Câu 52 nêu giả định muối/đường tan hết, câu 57 lưu ý mức độ ăn mòn tùy kim loại, câu 60 giải thích rằng không phải mọi tế bào thực vật đều có lục lạp. Nguồn tham khảo bổ sung nằm trong metadata của JSON.
 
 Bộ tự xuất hiện trong thư viện mới và được thêm một lần vào thư viện đã lưu. Giữ nguyên bộ đang mở và tiến độ cũ; nếu đã có cùng quiz ID, không thay thế bộ đó. Tải lại trang app sau khi cập nhật mã/bản build để nhận môn mới.
+
+## Bộ Tin học 6 ngày 20/12/2026
+
+Bộ **Tin học 6 — Ôn tập cuối học kì I** (`tin_hoc_6_on_tap_cuoi_hki`) gồm 40 câu chọn một đáp án và 16 nhận định Đúng/Sai (từ 2 câu Đúng/Sai, mỗi câu 8 ý a–h) chép từ `ON_TAP_CUOI_KI_I_MON_TIN_HOC_6_CO_DAP_AN.pdf`. Đáp án theo bảng đáp án cuối tệp PDF; giữ nguyên chú thích đáp án ngắn ở ý 1c, 1e, 2g; phần tự luận không được nhập.
+
+Bộ tự xuất hiện trong thư viện mới và được thêm một lần vào thư viện đã lưu, giữ nguyên bộ đang mở và tiến độ hiện có.

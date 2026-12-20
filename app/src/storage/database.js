@@ -4,6 +4,7 @@ import rawHistoryQuiz from "../../../json/lich_su_6_on_tap_cuoi_hki.json" with {
 import rawLocalEducationQuiz from "../../../json/gddp_6_hki.json" with { type: "json" };
 import rawNaturalScienceQuiz from "../../../json/khtn_6_on_tap_cuoi_hki.json" with { type: "json" };
 import rawCivicEducationQuiz from "../../../json/gdcd_6_on_tap_cuoi_hki.json" with { type: "json" };
+import rawInformaticsQuiz from "../../../json/tin_hoc_6_on_tap_cuoi_hki.json" with { type: "json" };
 import {
   normalizeQuiz,
   createSession,
@@ -17,6 +18,7 @@ const additionalQuizzes = [
   rawLocalEducationQuiz,
   rawCivicEducationQuiz,
   rawNaturalScienceQuiz,
+  rawInformaticsQuiz,
 ].map((raw) => normalizeQuiz(raw));
 export const STORAGE_KEY = "mcq-practice.v1";
 export const BACKUP_KEY = STORAGE_KEY + ".backup-before-option-shuffle";

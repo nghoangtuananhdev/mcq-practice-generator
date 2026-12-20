@@ -1,0 +1,882 @@
+{
+  "schema_version": 1,
+  "quiz_id": "tin_hoc_6_on_tap_cuoi_hki",
+  "title": "Tin học 6 — Ôn tập cuối học kì I",
+  "language": "vi",
+  "metadata": {
+    "unique_question_count": 56,
+    "single_choice_count": 40,
+    "true_false_count": 16,
+    "added_on": "2026-12-20",
+    "source": "Tệp PDF 'ON_TAP_CUOI_KI_I_MON_TIN_HOC_6_CO_DAP_AN.pdf' do người dùng cung cấp.",
+    "answer_policy": "Chép theo bảng đáp án cuối tệp PDF (trang 5–6). Phần III (Tự luận) không được nhập.",
+    "transcription_policy": "Giữ nguyên nội dung câu hỏi và thứ tự lựa chọn; chuẩn hóa khoảng trắng. Mỗi nhận định Đúng/Sai ở phần II là một câu riêng.",
+    "explanation_policy": "Giữ nguyên chú thích đáp án ngắn ở các câu Đúng/Sai 1c, 1e và 2g trong tệp PDF; các câu còn lại để null vì nguồn không có lời giải."
+  },
+  "questions": [
+    {
+      "id": "tinhoc6_mcq_01",
+      "question": "Con số, văn bản, hình ảnh, âm thanh được lưu giữ trên giấy, thẻ nhớ hoặc trong máy tính được gọi là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Thông tin." },
+        { "id": "B", "text": "Dữ liệu." },
+        { "id": "C", "text": "Tri thức." },
+        { "id": "D", "text": "Quyết định." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 1
+    },
+    {
+      "id": "tinhoc6_mcq_02",
+      "question": "Đặc điểm chính nào sau đây thuộc về Internet?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Tính toàn cầu, tính tương tác, tính dễ tiếp cận, tính không chủ sở hữu." },
+        { "id": "B", "text": "Chỉ thuộc quyền sở hữu của một công ty duy nhất." },
+        { "id": "C", "text": "Chỉ truyền tải được dữ liệu dạng văn bản." },
+        { "id": "D", "text": "Chỉ hoạt động trong phạm vi một quốc gia." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 2
+    },
+    {
+      "id": "tinhoc6_mcq_03",
+      "question": "Để máy tính kết nối được với Internet, người dùng cần đăng kí dịch vụ thông qua tổ chức nào?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Nhà cung cấp dịch vụ Internet (ISP)." },
+        { "id": "B", "text": "Cửa hàng bán thiết bị văn phòng." },
+        { "id": "C", "text": "Nhà xuất bản sách giáo khoa." },
+        { "id": "D", "text": "Thư viện trường học." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 3
+    },
+    {
+      "id": "tinhoc6_mcq_04",
+      "question": "Đơn vị nhỏ nhất dùng để đo dung lượng lưu trữ thông tin trong máy tính là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Byte (B)." },
+        { "id": "B", "text": "Bit." },
+        { "id": "C", "text": "Kilobyte (KB)." },
+        { "id": "D", "text": "Megabyte (MB)." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 4
+    },
+    {
+      "id": "tinhoc6_mcq_05",
+      "question": "Để tìm kiếm thông tin về “kĩ năng phòng tránh đuối nước” nhưng muốn loại trừ các kết quả liên quan đến “quảng cáo”, em nhập từ khóa nào là hợp lí?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "kĩ năng phòng tránh đuối nước +quảng cáo" },
+        { "id": "B", "text": "kĩ năng phòng tránh đuối nước -quảng cáo" },
+        { "id": "C", "text": "đuối nước / quảng cáo" },
+        { "id": "D", "text": "\"quảng cáo\" kĩ năng phòng tránh đuối nước" }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 5
+    },
+    {
+      "id": "tinhoc6_mcq_06",
+      "question": "Hoạt động nào sau đây là hoạt động truyền thông tin?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Em lắng nghe cô giáo giảng bài." },
+        { "id": "B", "text": "Em ghi chép bài vào vở." },
+        { "id": "C", "text": "Cô giáo giảng bài cho cả lớp nghe." },
+        { "id": "D", "text": "Em suy nghĩ để giải bài tập." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 6
+    },
+    {
+      "id": "tinhoc6_mcq_07",
+      "question": "Phát biểu nào sau đây phân biệt đúng giữa trang web và website?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Website là một trang siêu văn bản duy nhất." },
+        { "id": "B", "text": "Trang web là tập hợp nhiều website liên quan." },
+        { "id": "C", "text": "Website là tập hợp các trang web liên quan và được truy cập qua một địa chỉ." },
+        { "id": "D", "text": "Trang web và website hoàn toàn giống nhau." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 7
+    },
+    {
+      "id": "tinhoc6_mcq_08",
+      "question": "Trong các phương tiện sau đây, đâu là vật mang tin?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Tiếng trống trường." },
+        { "id": "B", "text": "Ánh nắng mặt trời." },
+        { "id": "C", "text": "Thẻ nhớ, đĩa CD, giấy viết." },
+        { "id": "D", "text": "Cơn gió nhẹ." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 8
+    },
+    {
+      "id": "tinhoc6_mcq_09",
+      "question": "Những gì đem lại hiểu biết cho con người về thế giới xung quanh và về chính bản thân mình được gọi là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Dữ liệu." },
+        { "id": "B", "text": "Thông tin." },
+        { "id": "C", "text": "Vật mang tin." },
+        { "id": "D", "text": "Tín hiệu." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 9
+    },
+    {
+      "id": "tinhoc6_mcq_10",
+      "question": "Thành phần nào sau đây KHÔNG phải là thành phần chính của một mạng máy tính?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Các thiết bị đầu cuối." },
+        { "id": "B", "text": "Các thiết bị kết nối." },
+        { "id": "C", "text": "Phần mềm mạng." },
+        { "id": "D", "text": "Bàn phím và chuột." }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 10
+    },
+    {
+      "id": "tinhoc6_mcq_11",
+      "question": "Bạn An dùng Internet để tham gia lớp học tiếng Anh trực tuyến với giáo viên nước ngoài. Việc làm này thể hiện lợi ích nào của Internet?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Cung cấp tiện ích mua sắm." },
+        { "id": "B", "text": "Học tập và làm việc trực tuyến." },
+        { "id": "C", "text": "Phương tiện giải trí, nghe nhạc." },
+        { "id": "D", "text": "Lưu trữ dữ liệu cá nhân." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 11
+    },
+    {
+      "id": "tinhoc6_mcq_12",
+      "question": "Thành phần nào của máy tính thực hiện chức năng thu nhận thông tin?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Thiết bị ra." },
+        { "id": "B", "text": "Bộ nhớ." },
+        { "id": "C", "text": "Thiết bị vào." },
+        { "id": "D", "text": "Bộ xử lí." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 12
+    },
+    {
+      "id": "tinhoc6_mcq_13",
+      "question": "Thiết bị nào sau đây là thiết bị ra của máy tính?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Chuột máy tính." },
+        { "id": "B", "text": "Bàn phím." },
+        { "id": "C", "text": "Màn hình và máy in." },
+        { "id": "D", "text": "Micro." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 13
+    },
+    {
+      "id": "tinhoc6_mcq_14",
+      "question": "Phần mềm nào sau đây KHÔNG phải là trình duyệt web?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Google Chrome." },
+        { "id": "B", "text": "Mozilla Firefox." },
+        { "id": "C", "text": "Microsoft Word." },
+        { "id": "D", "text": "Safari." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 14
+    },
+    {
+      "id": "tinhoc6_mcq_15",
+      "question": "Bạn An thấy đèn giao thông chuyển sang màu xanh nên biết có thể qua đường an toàn. Trong tình huống này, điều An biết được là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Dữ liệu." },
+        { "id": "B", "text": "Vật mang tin." },
+        { "id": "C", "text": "Thông tin." },
+        { "id": "D", "text": "Vật trung gian." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 15
+    },
+    {
+      "id": "tinhoc6_mcq_16",
+      "question": "Hai hay nhiều máy tính và các thiết bị được kết nối để truyền thông tin cho nhau tạo thành gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Mạng máy tính." },
+        { "id": "B", "text": "Phần mềm soạn thảo." },
+        { "id": "C", "text": "Trình duyệt web." },
+        { "id": "D", "text": "Máy tìm kiếm." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 16
+    },
+    {
+      "id": "tinhoc6_mcq_17",
+      "question": "Giá trị 1 GB xấp xỉ bằng bao nhiêu byte?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Một nghìn byte." },
+        { "id": "B", "text": "Một triệu byte." },
+        { "id": "C", "text": "Một tỉ byte." },
+        { "id": "D", "text": "Một nghìn tỉ byte." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 17
+    },
+    {
+      "id": "tinhoc6_mcq_18",
+      "question": "Việc học sinh ở vùng sâu, vùng xa vẫn có thể tham gia các khóa học trực tuyến trên Internet thể hiện rõ nhất đặc điểm nào của Internet?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Tính không chủ sở hữu." },
+        { "id": "B", "text": "Tính toàn cầu và tính dễ tiếp cận." },
+        { "id": "C", "text": "Tính bảo mật tuyệt đối." },
+        { "id": "D", "text": "Tính giới hạn phạm vi." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 18
+    },
+    {
+      "id": "tinhoc6_mcq_19",
+      "question": "Buổi sáng, Nam xem bản tin dự báo thời tiết trên ti vi thấy báo trời sắp mưa to nên Nam mang theo áo mưa đi học. Việc Nam mang áo mưa thể hiện điều gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Dữ liệu tạo ra vật mang tin." },
+        { "id": "B", "text": "Thông tin giúp con người đưa ra quyết định phù hợp." },
+        { "id": "C", "text": "Vật mang tin quyết định hành động." },
+        { "id": "D", "text": "Ti vi là vật mang tin duy nhất." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 19
+    },
+    {
+      "id": "tinhoc6_mcq_20",
+      "question": "Em cần thực hiện truy cập máy tìm kiếm để tìm thông tin làm bài tập. Em sẽ nhập địa chỉ website nào sau đây?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "https://vietnamnet.vn" },
+        { "id": "B", "text": "https://www.24h.com.vn" },
+        { "id": "C", "text": "https://shopee.vn" },
+        { "id": "D", "text": "https://yahoo.com" }
+      ],
+      "correct_answer": "D",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 20
+    },
+    {
+      "id": "tinhoc6_mcq_21",
+      "question": "Internet là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Mạng kết nối hai máy tính trong một phòng." },
+        { "id": "B", "text": "Mạng liên kết các mạng máy tính trên khắp thế giới." },
+        { "id": "C", "text": "Một phần mềm soạn thảo văn bản." },
+        { "id": "D", "text": "Mạng nội bộ của một trường học." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 21
+    },
+    {
+      "id": "tinhoc6_mcq_22",
+      "question": "Quá trình xử lí thông tin gồm bốn hoạt động cơ bản nào?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Thu nhận, lưu trữ, xử lí, truyền thông tin." },
+        { "id": "B", "text": "Đọc, viết, ghi nhớ, tính toán." },
+        { "id": "C", "text": "Nhập, xuất, in ấn, sao chép." },
+        { "id": "D", "text": "Nghe, nhìn, nói, suy nghĩ." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 22
+    },
+    {
+      "id": "tinhoc6_mcq_23",
+      "question": "Khi em dùng điện thoại chụp lại thời khóa biểu trên bảng lớp để xem lại khi cần, hoạt động này tương ứng với bước nào của quá trình xử lí thông tin?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Thu nhận và lưu trữ thông tin." },
+        { "id": "B", "text": "Xử lí thông tin." },
+        { "id": "C", "text": "Truyền thông tin." },
+        { "id": "D", "text": "Tính toán dữ liệu." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 23
+    },
+    {
+      "id": "tinhoc6_mcq_24",
+      "question": "Lợi ích nào sau đây là của mạng máy tính?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Chia sẻ dữ liệu và dùng chung các thiết bị phần cứng." },
+        { "id": "B", "text": "Giúp máy tính tự động tăng dung lượng ổ cứng." },
+        { "id": "C", "text": "Giúp máy tính hoạt động không cần nguồn điện." },
+        { "id": "D", "text": "Thay thế hoàn toàn vai trò của con người." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 24
+    },
+    {
+      "id": "tinhoc6_mcq_25",
+      "question": "Hệ thống các website trên Internet liên kết với nhau tạo thành gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Mạng thông tin toàn cầu (WWW)." },
+        { "id": "B", "text": "Hộp thư điện tử." },
+        { "id": "C", "text": "Mạng nội bộ (LAN)." },
+        { "id": "D", "text": "Hệ điều hành." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 25
+    },
+    {
+      "id": "tinhoc6_mcq_26",
+      "question": "Hoạt động “Em thực hiện một phép tính nhẩm trong đầu” thuộc bước nào của quá trình xử lí thông tin?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Thu nhận thông tin." },
+        { "id": "B", "text": "Lưu trữ thông tin." },
+        { "id": "C", "text": "Xử lí thông tin." },
+        { "id": "D", "text": "Truyền thông tin." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 26
+    },
+    {
+      "id": "tinhoc6_mcq_27",
+      "question": "Công dụng chính của máy tìm kiếm là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Hỗ trợ người sử dụng tìm kiếm thông tin trên Internet nhanh chóng, hiệu quả theo yêu cầu." },
+        { "id": "B", "text": "Diệt virus và bảo vệ thông tin cá nhân khi người dùng truy cập vào các trang web lạ." },
+        { "id": "C", "text": "Thiết kế sơ đồ tư duy và vẽ hình minh họa trực tiếp trên màn hình máy tính." },
+        { "id": "D", "text": "Lưu trữ toàn bộ dữ liệu của các website trên thế giới vào ổ đĩa cứng cá nhân." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 27
+    },
+    {
+      "id": "tinhoc6_mcq_28",
+      "question": "Dữ liệu trong máy tính thường tồn tại dưới các dạng cơ bản nào?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Chữ viết, hình ảnh, âm thanh, số." },
+        { "id": "B", "text": "Nhiệt độ, ánh sáng, gió, nước." },
+        { "id": "C", "text": "Bàn phím, chuột, màn hình, loa." },
+        { "id": "D", "text": "Sách giáo khoa, vở ghi, bảng đen." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 28
+    },
+    {
+      "id": "tinhoc6_mcq_29",
+      "question": "Điểm khác biệt cơ bản giữa mạng có dây và mạng không dây là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Mạng có dây dùng cáp mạng để truyền dữ liệu; mạng không dây truyền dữ liệu qua sóng điện từ." },
+        { "id": "B", "text": "Mạng có dây không thể kết nối Internet; mạng không dây mới kết nối được Internet." },
+        { "id": "C", "text": "Mạng không dây chỉ kết nối được tối đa hai máy tính." },
+        { "id": "D", "text": "Mạng có dây không cần thiết bị đầu cuối." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 29
+    },
+    {
+      "id": "tinhoc6_mcq_30",
+      "question": "Từ hoặc cụm từ liên quan đến nội dung cần tìm kiếm do người dùng nhập vào máy tìm kiếm được gọi là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Địa chỉ web." },
+        { "id": "B", "text": "Siêu liên kết." },
+        { "id": "C", "text": "Từ khóa." },
+        { "id": "D", "text": "Trang chủ." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 30
+    },
+    {
+      "id": "tinhoc6_mcq_31",
+      "question": "Một website có thể bao gồm nhiều trang web liên kết với nhau và được truy cập thông qua yếu tố nào?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Một địa chỉ website duy nhất." },
+        { "id": "B", "text": "Nhiều trình duyệt khác nhau." },
+        { "id": "C", "text": "Một máy tìm kiếm cố định." },
+        { "id": "D", "text": "Một ổ đĩa cứng gắn ngoài." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 31
+    },
+    {
+      "id": "tinhoc6_mcq_32",
+      "question": "Trong máy tính, mọi thông tin đều được biểu diễn dưới dạng nào?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Các chữ cái tiếng Việt." },
+        { "id": "B", "text": "Dãy bit gồm hai kí hiệu 0 và 1." },
+        { "id": "C", "text": "Các số thập phân từ 0 đến 9." },
+        { "id": "D", "text": "Các kí hiệu âm nhạc." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 32
+    },
+    {
+      "id": "tinhoc6_mcq_33",
+      "question": "Thiết bị nào sau đây đóng vai trò là thiết bị kết nối trong mạng máy tính?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Máy tính để bàn." },
+        { "id": "B", "text": "Điện thoại thông minh." },
+        { "id": "C", "text": "Bộ chuyển mạch (Switch) và dây cáp mạng." },
+        { "id": "D", "text": "Máy quét ảnh." }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 33
+    },
+    {
+      "id": "tinhoc6_mcq_34",
+      "question": "Sắp xếp các đơn vị đo dung lượng thông tin sau theo thứ tự tăng dần:",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Byte, MB, KB, GB." },
+        { "id": "B", "text": "Bit, Byte, KB, MB, GB." },
+        { "id": "C", "text": "KB, Byte, MB, GB." },
+        { "id": "D", "text": "GB, MB, KB, Byte." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 34
+    },
+    {
+      "id": "tinhoc6_mcq_35",
+      "question": "Phát biểu nào sau đây đúng khi nói về chủ sở hữu của Internet?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Internet thuộc quyền sở hữu của một quốc gia giàu nhất." },
+        { "id": "B", "text": "Internet không thuộc quyền sở hữu của riêng cá nhân hay tổ chức nào." },
+        { "id": "C", "text": "Internet thuộc quyền sở hữu của công ty sản xuất máy tính." },
+        { "id": "D", "text": "Internet thuộc quyền sở hữu của một nhà mạng duy nhất." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 35
+    },
+    {
+      "id": "tinhoc6_mcq_36",
+      "question": "Vì sao kết nối mạng không dây thường thuận tiện hơn kết nối có dây khi dùng điện thoại thông minh?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Vì không bao giờ bị mất kết nối." },
+        { "id": "B", "text": "Vì có thể linh hoạt thay đổi vị trí mà vẫn duy trì kết nối." },
+        { "id": "C", "text": "Vì tốc độ luôn nhanh hơn cáp quang." },
+        { "id": "D", "text": "Vì không cần sử dụng thiết bị kết nối." }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 36
+    },
+    {
+      "id": "tinhoc6_mcq_37",
+      "question": "Công cụ hỗ trợ người dùng tìm kiếm thông tin trên Internet dựa trên từ khóa được gọi là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Máy tìm kiếm (Search Engine)." },
+        { "id": "B", "text": "Phần mềm soạn thảo." },
+        { "id": "C", "text": "Hệ điều hành." },
+        { "id": "D", "text": "Trình quản lí tệp." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 37
+    },
+    {
+      "id": "tinhoc6_mcq_38",
+      "question": "Để tìm kiếm thông tin về virus gây sốt xuất huyết, em sử dụng từ khóa nào sau đây để thu hẹp phạm vi tìm kiếm?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Sốt xuất huyết" },
+        { "id": "B", "text": "Virus sốt xuất huyết" },
+        { "id": "C", "text": "\"Virus gây sốt xuất huyết\"" },
+        { "id": "D", "text": "\"Virus\"+\"sốt xuất huyết\"" }
+      ],
+      "correct_answer": "C",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 38
+    },
+    {
+      "id": "tinhoc6_mcq_39",
+      "question": "Website nào có chức năng chính là tìm kiếm thông tin trên Internet?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "https://vietnamnet.vn" },
+        { "id": "B", "text": "https://google.com" },
+        { "id": "C", "text": "https://www.24h.com.vn" },
+        { "id": "D", "text": "https://shopee.vn" }
+      ],
+      "correct_answer": "B",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 39
+    },
+    {
+      "id": "tinhoc6_mcq_40",
+      "question": "Website giúp người sử dụng tìm kiếm thông tin trên Internet được gọi là gì?",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Máy tìm kiếm." },
+        { "id": "B", "text": "Trình duyệt web." },
+        { "id": "C", "text": "Phần mềm diệt virus." },
+        { "id": "D", "text": "Phần mềm trình chiếu." }
+      ],
+      "correct_answer": "A",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần I. Trắc nghiệm",
+      "source_question": 40
+    },
+    {
+      "id": "tinhoc6_tf_1a",
+      "question": "Chọn Đúng hoặc Sai (Mạng máy tính): Mạng máy tính giúp người dùng chia sẻ thông tin và dùng chung thiết bị như máy in.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "1a"
+    },
+    {
+      "id": "tinhoc6_tf_1b",
+      "question": "Chọn Đúng hoặc Sai (Mạng máy tính): Các thành phần chính của mạng máy tính gồm thiết bị đầu cuối, thiết bị kết nối và phần mềm mạng.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "1b"
+    },
+    {
+      "id": "tinhoc6_tf_1c",
+      "question": "Chọn Đúng hoặc Sai (Mạng máy tính): Bộ định tuyến (Router) và bộ chuyển mạch (Switch) là các thiết bị đầu cuối trong mạng.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": "Router và Switch là thiết bị kết nối.",
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "1c"
+    },
+    {
+      "id": "tinhoc6_tf_1d",
+      "question": "Chọn Đúng hoặc Sai (Mạng máy tính): Phòng tin học của trường có 30 máy tính để bàn đặt cố định cần đường truyền ổn định, tốc độ cao nên dùng mạng có dây là phù hợp nhất.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "1d"
+    },
+    {
+      "id": "tinhoc6_tf_1e",
+      "question": "Chọn Đúng hoặc Sai (Mạng máy tính): Mạng máy tính chỉ có thể kết nối các máy tính để bàn với nhau, không kết nối được với điện thoại thông minh.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": "Có thể kết nối nhiều loại thiết bị như điện thoại thông minh, máy tính bảng...",
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "1e"
+    },
+    {
+      "id": "tinhoc6_tf_1f",
+      "question": "Chọn Đúng hoặc Sai (Mạng máy tính): Bộ định tuyến không dây (Wi-Fi Router) là thiết bị kết nối giúp các thiết bị di động truy cập mạng không dây.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "1f"
+    },
+    {
+      "id": "tinhoc6_tf_1g",
+      "question": "Chọn Đúng hoặc Sai (Mạng máy tính): Mạng không dây giúp người dùng dễ dàng di chuyển thiết bị trong nhà mà không bị vướng dây cáp.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "1g"
+    },
+    {
+      "id": "tinhoc6_tf_1h",
+      "question": "Chọn Đúng hoặc Sai (Mạng máy tính): Nếu gia đình bạn Hùng có một máy tính để bàn đặt cố định ở tầng 1 (gần Router) cần đường truyền ổn định để học trực tuyến, nên ưu tiên nối dây cáp mạng trực tiếp từ Router vào máy tính.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "1h"
+    },
+    {
+      "id": "tinhoc6_tf_2a",
+      "question": "Chọn Đúng hoặc Sai (WWW và trình duyệt web): Google Chrome, Cốc Cốc, Microsoft Edge là các trình duyệt web thông dụng.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "2a"
+    },
+    {
+      "id": "tinhoc6_tf_2b",
+      "question": "Chọn Đúng hoặc Sai (WWW và trình duyệt web): Trang chủ không phải là trang web đầu tiên hiện ra khi người dùng truy cập vào một website.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "2b"
+    },
+    {
+      "id": "tinhoc6_tf_2c",
+      "question": "Chọn Đúng hoặc Sai (WWW và trình duyệt web): Khi di chuyển chuột vào một siêu liên kết (hyperlink) trên trang web, con trỏ chuột thường chuyển thành hình bàn tay.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "2c"
+    },
+    {
+      "id": "tinhoc6_tf_2d",
+      "question": "Chọn Đúng hoặc Sai (WWW và trình duyệt web): Để lưu lại địa chỉ một trang web học tập hay dùng trên trình duyệt để mở nhanh vào lần sau, em nhấn vào biểu tượng ngôi sao (Bookmark) trên thanh địa chỉ.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "2d"
+    },
+    {
+      "id": "tinhoc6_tf_2e",
+      "question": "Chọn Đúng hoặc Sai (WWW và trình duyệt web): World Wide Web (WWW) là một dịch vụ của Internet gồm hệ thống các website liên kết với nhau.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "2e"
+    },
+    {
+      "id": "tinhoc6_tf_2f",
+      "question": "Chọn Đúng hoặc Sai (WWW và trình duyệt web): Địa chỉ website là dòng chữ xác định vị trí của website trên Internet để trình duyệt tìm và mở ra.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "2f"
+    },
+    {
+      "id": "tinhoc6_tf_2g",
+      "question": "Chọn Đúng hoặc Sai (WWW và trình duyệt web): Trang web và website là hai khái niệm hoàn toàn giống nhau, mỗi website chỉ có duy nhất một trang web.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "false",
+      "explanation": "Website là tập hợp các trang web liên quan với nhau.",
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "2g"
+    },
+    {
+      "id": "tinhoc6_tf_2h",
+      "question": "Chọn Đúng hoặc Sai (WWW và trình duyệt web): Để mở cổng thông tin điện tử của nhà trường, bạn Mai khởi động trình duyệt, gõ chính xác địa chỉ website vào thanh địa chỉ rồi nhấn phím Enter.",
+      "type": "single_choice",
+      "options": [
+        { "id": "true", "text": "Đúng" },
+        { "id": "false", "text": "Sai" }
+      ],
+      "correct_answer": "true",
+      "explanation": null,
+      "points": 1,
+      "source_section": "Phần II. Trắc nghiệm Đúng – Sai",
+      "source_question": "2h"
+    }
+  ]
+}

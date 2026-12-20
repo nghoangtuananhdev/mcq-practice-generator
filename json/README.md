@@ -14,3 +14,4 @@ Sửa `default-quiz.json` chỉ thay đổi mặc định cho người dùng m�
 - `*.before-zip-index-20261115.bak`: bản JSON trước khi bổ sung câu mới.
 
 - `khtn_6_on_tap_cuoi_hki.json`: 60 câu trắc nghiệm KHTN 6 cuối học kì I, năm học 2026–2027, nhập từ bốn ảnh ngày 18/12/2026. Đáp án xác định độc lập, bỏ qua dấu khoanh; mỗi câu có lời giải và số câu/trang gốc. Câu 52, 57, 60 có lưu ý phạm vi diễn đạt. Bộ được đóng gói sẵn và tự thêm vào thư viện khi mở bản app mới.
+- `tin_hoc_6_on_tap_cuoi_hki.json`: 56 câu Tin học 6 cuối học kì I (40 câu trắc nghiệm nhiều lựa chọn và 16 nhận định Đúng/Sai) nhập từ tệp PDF `ON_TAP_CUOI_KI_I_MON_TIN_HOC_6_CO_DAP_AN.pdf` ngày 20/12/2026. Phần tự luận không nhập. Bộ được đóng gói sẵn và tự thêm vào thư viện khi mở bản app mới.

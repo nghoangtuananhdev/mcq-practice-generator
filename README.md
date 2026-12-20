@@ -47,3 +47,7 @@ Tải lại tab Recall hiện tại để nhận câu mới. Khi app nhận di�
 ## Bổ sung KHTN 6 — 18/12/2026
 
 Đã đóng gói **KHTN 6 — Ôn tập cuối học kì I** gồm 60 câu từ bốn ảnh đề cương, kèm đáp án xác định độc lập và lời giải tiếng Việt. Tải lại app để môn mới xuất hiện trong thư viện; tiến độ các môn hiện có được giữ nguyên. Dữ liệu: [json/khtn_6_on_tap_cuoi_hki.json](json/khtn_6_on_tap_cuoi_hki.json).
+
+## Bổ sung Tin học 6 — 20/12/2026
+
+Đã đóng gói **Tin học 6 — Ôn tập cuối học kì I** gồm 56 câu (40 câu trắc nghiệm + 16 nhận định Đúng/Sai) từ tệp PDF có đáp án. Tải lại app để môn mới xuất hiện trong thư viện; tiến độ các môn hiện có được giữ nguyên. Dữ liệu: [json/tin_hoc_6_on_tap_cuoi_hki.json](json/tin_hoc_6_on_tap_cuoi_hki.json).
