@@ -51,3 +51,7 @@ Tải lại tab Recall hiện tại để nhận câu mới. Khi app nhận di�
 ## Bổ sung Tin học 6 — 20/12/2026
 
 Đã đóng gói **Tin học 6 — Ôn tập cuối học kì I** gồm 56 câu (40 câu trắc nghiệm + 16 nhận định Đúng/Sai) từ tệp PDF có đáp án. Tải lại app để môn mới xuất hiện trong thư viện; tiến độ các môn hiện có được giữ nguyên. Dữ liệu: [json/tin_hoc_6_on_tap_cuoi_hki.json](json/tin_hoc_6_on_tap_cuoi_hki.json).
+
+## Bổ sung Tiếng Anh 6 và dạng điền vào chỗ trống — 22/12/2026
+
+Đã hỗ trợ loại câu hỏi `fill_in_blank` (điền từ/cụm từ trực tiếp vào ô trống, không bắt buộc trắc nghiệm) và đóng gói **Tiếng Anh 6 — Ôn tập cuối học kì I** (Global Success 6) gồm 57 câu (36 câu trắc nghiệm Phát âm, Trọng âm, Giao tiếp, Biển báo + 21 câu điền từ Word Formation và Dictionary Entry), với đáp án được kiểm chứng độc lập. Tải lại app để môn mới xuất hiện trong thư viện; tiến độ các môn hiện có được giữ nguyên. Dữ liệu: [json/tieng_anh_6_on_tap_cuoi_hki.json](json/tieng_anh_6_on_tap_cuoi_hki.json).

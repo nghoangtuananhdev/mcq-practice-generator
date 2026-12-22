@@ -12,6 +12,7 @@ import {
   Layers,
   Leaf,
   Moon,
+  PenLine,
   Plus,
   RefreshCw,
   RotateCcw,
@@ -37,6 +38,14 @@ import {
   downloadProgressBackup,
 } from "../storage/database.js";
 const initialState = loadDatabase();
+function renderFormattedText(text) {
+  if (typeof text !== "string" || !text.includes("<u>")) return text;
+  return text.split(/(<u>.*?<\/u>)/g).map((part, i) =>
+    part.startsWith("<u>") && part.endsWith("</u>")
+      ? React.createElement("u", { key: i }, part.slice(3, -4))
+      : part,
+  );
+}
 function App() {
   let [theme, setTheme] = React.useState(() =>
       document.documentElement.dataset.theme === "dark" ? "dark" : "light",
@@ -409,12 +418,16 @@ function App() {
                 <span className={"question-type"}>
                   {question.type === "multiple_choice" ? (
                     <Layers size={14} />
+                  ) : question.type === "fill_in_blank" ? (
+                    <PenLine size={14} />
                   ) : (
                     <BookOpen size={14} />
                   )}{" "}
                   {question.type === "multiple_choice"
                     ? "Chọn nhiều đáp án"
-                    : "Chọn một đáp án"}
+                    : question.type === "fill_in_blank"
+                      ? "Điền vào chỗ trống"
+                      : "Chọn một đáp án"}
                 </span>
               </div>
               <h2
@@ -422,61 +435,98 @@ function App() {
                 tabIndex={-1}
                 className={"question-text"}
               >
-                {question.question}
+                {renderFormattedText(question.question)}
               </h2>
+              {question.image && (
+                <figure className={"question-figure"}>
+                  <img
+                    className={"question-image"}
+                    src={question.image}
+                    alt={question.image_alt || "Hình minh họa câu hỏi"}
+                  />
+                </figure>
+              )}
               <p className={"answer-hint"}>
                 {question.type === "multiple_choice"
                   ? "Chọn tất cả phương án bạn cho là đúng."
-                  : "Chọn phương án đúng nhất."}
+                  : question.type === "fill_in_blank"
+                    ? "Nhập từ hoặc cụm từ chính xác vào ô trống (không phân biệt chữ hoa/thường)."
+                    : "Chọn phương án đúng nhất."}
               </p>
-              <fieldset disabled={!!session.feedback} className={"options"}>
-                <legend className={"sr-only"}>{"Các phương án trả lời"}</legend>
-                {displayedOptions.map((v, optionIndex) => {
-                  let q = session.selected.includes(v.id),
-                    fa = answerIds.includes(v.id),
-                    qe = !!session.feedback;
-                  return (
-                    <label
-                      key={v.id}
-                      className={classNames(
-                        "option",
-                        q && !qe && "selected",
-                        qe && fa && "right",
-                        qe && q && !fa && "wrong",
-                      )}
-                    >
-                      <input
-                        type={
-                          question.type === "multiple_choice"
-                            ? "checkbox"
-                            : "radio"
-                        }
-                        name={"answer-" + question.id}
-                        checked={q}
-                        onChange={() => handleSelect(v.id)}
-                        value={v.id}
-                      />
-                      <span className={"option-id"}>
-                        {optionLabel(optionIndex)}
-                      </span>
-                      <span className={"option-text"}>{v.text}</span>
-                      {qe && fa ? (
-                        <CircleCheck
-                          className={"option-icon"}
-                          size={19}
-                          aria-label={"Đáp án đúng"}
+              {question.type === "fill_in_blank" ? (
+                <div className={"fill-answer"}>
+                  <label htmlFor={"fill-" + question.id} className={"sr-only"}>
+                    {"Nhập đáp án vào ô trống"}
+                  </label>
+                  <input
+                    id={"fill-" + question.id}
+                    type={"text"}
+                    className={classNames(
+                      "fill-input",
+                      session.feedback === "correct" && "right",
+                      session.feedback === "wrong" && "wrong",
+                    )}
+                    value={session.selected[0] ?? ""}
+                    onChange={(e) => handleSelect(e.target.value)}
+                    disabled={!!session.feedback}
+                    placeholder={"Nhập đáp án của bạn…"}
+                    autoComplete={"off"}
+                    autoCapitalize={"off"}
+                    spellCheck={false}
+                  />
+                </div>
+              ) : (
+                <fieldset disabled={!!session.feedback} className={"options"}>
+                  <legend className={"sr-only"}>{"Các phương án trả lời"}</legend>
+                  {displayedOptions.map((v, optionIndex) => {
+                    let q = session.selected.includes(v.id),
+                      fa = answerIds.includes(v.id),
+                      qe = !!session.feedback;
+                    return (
+                      <label
+                        key={v.id}
+                        className={classNames(
+                          "option",
+                          q && !qe && "selected",
+                          qe && fa && "right",
+                          qe && q && !fa && "wrong",
+                        )}
+                      >
+                        <input
+                          type={
+                            question.type === "multiple_choice"
+                              ? "checkbox"
+                              : "radio"
+                          }
+                          name={"answer-" + question.id}
+                          checked={q}
+                          onChange={() => handleSelect(v.id)}
+                          value={v.id}
                         />
-                      ) : qe && q ? (
-                        <CircleX
-                          className={"option-icon"}
-                          size={19}
-                          aria-label={"Lựa chọn sai"}
-                        />
-                      ) : null}
-                    </label>
-                  );
-                })}
-              </fieldset>
+                        <span className={"option-id"}>
+                          {optionLabel(optionIndex)}
+                        </span>
+                        <span className={"option-text"}>
+                          {renderFormattedText(v.text)}
+                        </span>
+                        {qe && fa ? (
+                          <CircleCheck
+                            className={"option-icon"}
+                            size={19}
+                            aria-label={"Đáp án đúng"}
+                          />
+                        ) : qe && q ? (
+                          <CircleX
+                            className={"option-icon"}
+                            size={19}
+                            aria-label={"Lựa chọn sai"}
+                          />
+                        ) : null}
+                      </label>
+                    );
+                  })}
+                </fieldset>
+              )}
               {session.feedback && (
                 <section
                   className={classNames(
@@ -499,20 +549,25 @@ function App() {
                   <p className={"correct-answer"}>
                     {"Đáp án đúng: "}
                     <strong>
-                      {displayedOptions
-                        .filter((option) => answerIds.includes(option.id))
-                        .map(
-                          (option) =>
-                            `${optionLabel(displayedOptions.indexOf(option))} — ${option.text}`,
-                        )
-                        .join("; ")}
+                      {question.type === "fill_in_blank"
+                        ? answerIds.join(" / ")
+                        : displayedOptions
+                            .filter((option) => answerIds.includes(option.id))
+                            .map((option, idx, arr) => (
+                              <React.Fragment key={option.id}>
+                                {`${optionLabel(displayedOptions.indexOf(option))} — `}
+                                {renderFormattedText(option.text)}
+                                {idx < arr.length - 1 ? "; " : ""}
+                              </React.Fragment>
+                            ))}
                     </strong>
                   </p>
                   <p>
                     {question.explanation ||
                       "Bộ câu hỏi chưa có giải thích cho câu này. Đối chiếu nội dung đáp án với tài liệu nguồn để hiểu rõ hơn."}
                   </p>
-                  {question.explanation &&
+                  {question.type !== "fill_in_blank" &&
+                    question.explanation &&
                     /\b[A-Z]\b/.test(question.explanation) && (
                       <details className={"source-details"}>
                         <summary>
@@ -596,7 +651,11 @@ function App() {
                     <button
                       className={"btn primary"}
                       type={"submit"}
-                      disabled={!session.selected.length}
+                      disabled={
+                        question.type === "fill_in_blank"
+                          ? !(session.selected[0] || "").trim()
+                          : !session.selected.length
+                      }
                     >
                       {"Kiểm tra đáp án"}
                       <ArrowRight size={17} />
@@ -782,7 +841,7 @@ function App() {
             </pre>
             <p>
               {
-                "single_choice dùng correct_answer là một ID; multiple_choice dùng mảng ID. Mỗi câu có từ hai lựa chọn, không giới hạn số lựa chọn."
+                "single_choice dùng correct_answer là một ID; multiple_choice dùng mảng ID; fill_in_blank không cần options và dùng correct_answer là chuỗi hoặc mảng chuỗi đáp án đúng."
               }
             </p>
           </details>

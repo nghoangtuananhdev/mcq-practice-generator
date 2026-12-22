@@ -60,3 +60,9 @@ Bộ tự xuất hiện trong thư viện mới và được thêm một lần v
 Bộ **Tin học 6 — Ôn tập cuối học kì I** (`tin_hoc_6_on_tap_cuoi_hki`) gồm 40 câu chọn một đáp án và 16 nhận định Đúng/Sai (từ 2 câu Đúng/Sai, mỗi câu 8 ý a–h) chép từ `ON_TAP_CUOI_KI_I_MON_TIN_HOC_6_CO_DAP_AN.pdf`. Đáp án theo bảng đáp án cuối tệp PDF; giữ nguyên chú thích đáp án ngắn ở ý 1c, 1e, 2g; phần tự luận không được nhập.
 
 Bộ tự xuất hiện trong thư viện mới và được thêm một lần vào thư viện đã lưu, giữ nguyên bộ đang mở và tiến độ hiện có.
+
+## Bộ Tiếng Anh 6 ngày 22/12/2026
+
+Bộ **Tiếng Anh 6 — Ôn tập cuối học kì I** (`tieng_anh_6_on_tap_cuoi_hki`) gồm 36 câu chọn một đáp án (Phát âm, Trọng âm, Hoàn thành hội thoại, Biển báo/Thông báo) và 21 câu điền vào chỗ trống (`fill_in_blank`: 12 câu Word Formation và 9 câu Dictionary Entry) từ 6 ảnh đề cương Global Success 6 năm học 2026–2027. Đáp án được kiểm chứng độc lập, bỏ qua dấu khoanh và chữ viết tay trong ảnh; câu 56 chấp nhận cả `visits relatives` và `visit relatives`.
+
+Bộ tự xuất hiện trong thư viện mới và được thêm một lần vào thư viện đã lưu, giữ nguyên bộ đang mở và tiến độ hiện có. Tiến độ của câu `fill_in_blank` dùng cùng khóa `mcq-practice.v1` và phiên bản 1.

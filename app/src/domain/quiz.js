@@ -8,6 +8,28 @@ function shuffle(items, random = Math.random) {
 }
 var correctAnswerIds = (a) =>
   Array.isArray(a.correct_answer) ? a.correct_answer : [a.correct_answer];
+function normalizeFillAnswer(value) {
+  return String(value ?? "")
+    .replace(/[\u2018\u2019]/g, "'")
+    .trim()
+    .replace(/\s+/g, " ")
+    .toLowerCase();
+}
+function isCorrectAnswer(question, selected) {
+  if (question.type === "fill_in_blank") {
+    if (selected.length !== 1 || typeof selected[0] !== "string") return false;
+    let typed = normalizeFillAnswer(selected[0]);
+    return (
+      !!typed &&
+      correctAnswerIds(question).some((ans) => normalizeFillAnswer(ans) === typed)
+    );
+  }
+  let answerIds = correctAnswerIds(question);
+  return (
+    selected.length === answerIds.length &&
+    answerIds.every((u) => selected.includes(u))
+  );
+}
 function normalizeQuiz(input, filename = "Bộ câu hỏi") {
   if (
     !input ||
@@ -29,6 +51,32 @@ function normalizeQuiz(input, filename = "Bộ câu hỏi") {
       let d = String(u.id ?? `q_${f + 1}`).trim();
       (!d || questionIds.has(d)) && o("id trống hoặc bị trùng.");
       questionIds.add(d);
+      if (u.type === "fill_in_blank") {
+        let answers = (
+          Array.isArray(u.correct_answer)
+            ? u.correct_answer
+            : [u.correct_answer]
+        )
+          .filter((c) => typeof c == "string" && c.trim())
+          .map((c) => c.trim());
+        !answers.length &&
+          o("fill_in_blank cần ít nhất một đáp án chuỗi không rỗng.");
+        return {
+          ...u,
+          id: d,
+          question: u.question,
+          type: "fill_in_blank",
+          options: [],
+          correct_answer: answers.length === 1 ? answers[0] : answers,
+          explanation: typeof u.explanation == "string" ? u.explanation : null,
+          points:
+            typeof u.points == "number" &&
+            Number.isFinite(u.points) &&
+            u.points >= 0
+              ? u.points
+              : 1,
+        };
+      }
       let r = Array.isArray(u.options)
         ? u.options
         : u.options && typeof u.options == "object"
@@ -119,24 +167,32 @@ function createSession(quiz) {
   );
 }
 function selectAnswer(session, question, optionId) {
-  return session.feedback
-    ? session
-    : {
-        ...session,
-        selected:
-          question.type === "multiple_choice"
-            ? session.selected.includes(optionId)
-              ? session.selected.filter((l) => l !== optionId)
-              : [...session.selected, optionId]
-            : [optionId],
-      };
+  if (session.feedback) return session;
+  if (question.type === "fill_in_blank") {
+    let text = String(optionId ?? "");
+    return {
+      ...session,
+      selected: text.length ? [text] : [],
+    };
+  }
+  return {
+    ...session,
+    selected:
+      question.type === "multiple_choice"
+        ? session.selected.includes(optionId)
+          ? session.selected.filter((l) => l !== optionId)
+          : [...session.selected, optionId]
+        : [optionId],
+  };
 }
 function checkAnswer(session, question) {
   if (session.feedback || !session.selected.length) return session;
-  let answerIds = correctAnswerIds(question),
-    isCorrect =
-      session.selected.length === answerIds.length &&
-      answerIds.every((u) => session.selected.includes(u));
+  if (
+    question.type === "fill_in_blank" &&
+    !normalizeFillAnswer(session.selected[0])
+  )
+    return session;
+  let isCorrect = isCorrectAnswer(question, session.selected);
   return {
     ...session,
     feedback: isCorrect ? "correct" : "wrong",
@@ -203,6 +259,23 @@ function isValidSession(session, quiz) {
     return (
       !session.retry.length && !session.selected.length && !session.feedback
     );
+  if (question.type === "fill_in_blank") {
+    if (
+      session.selected.length > 1 ||
+      session.selected.some((f) => typeof f !== "string")
+    )
+      return false;
+    if (session.feedback) {
+      let ok = isCorrectAnswer(question, session.selected);
+      if (
+        !session.selected.length ||
+        !normalizeFillAnswer(session.selected[0]) ||
+        (session.feedback === "correct") !== ok
+      )
+        return false;
+    }
+    return true;
+  }
   if (
     new Set(session.selected).size !== session.selected.length ||
     session.selected.some((f) => !question.options.some((o) => o.id === f)) ||
@@ -210,10 +283,7 @@ function isValidSession(session, quiz) {
   )
     return false;
   if (session.feedback) {
-    let f = correctAnswerIds(question),
-      o =
-        session.selected.length === f.length &&
-        f.every((d) => session.selected.includes(d));
+    let o = isCorrectAnswer(question, session.selected);
     if (!session.selected.length || (session.feedback === "correct") !== o)
       return false;
   }
@@ -245,7 +315,7 @@ export function withOptionOrder(session, quiz, random = Math.random) {
   const question = quiz.questions.find(
     (question) => question.id === session.queue[0],
   );
-  if (!question) return session;
+  if (!question || question.type === "fill_in_blank") return session;
   const ids = question.options.map((option) => option.id);
   const order = session.optionOrder;
   if (
@@ -268,7 +338,8 @@ export function withOptionOrder(session, quiz, random = Math.random) {
   };
 }
 export function getDisplayedOptions(session, question) {
-  if (!question) return [];
+  if (!question || question.type === "fill_in_blank" || !session.optionOrder?.ids)
+    return [];
   const options = new Map(
     question.options.map((option) => [option.id, option]),
   );

@@ -1,0 +1,703 @@
+{
+  "schema_version": 1,
+  "quiz_id": "tieng_anh_6_on_tap_cuoi_hki",
+  "title": "Tiếng Anh 6 — Ôn tập cuối học kì I",
+  "metadata": {
+    "subject": "Tiếng Anh 6 (Global Success 6)",
+    "term": "Cuối học kì I",
+    "school_year": "2026-2027",
+    "source": "Hướng dẫn ôn tập cuối học kỳ I - Năm học 2026-2027, Môn: Tiếng Anh 6 - Global Success 6 (6 trang ảnh ngày 22/12/2026)",
+    "answer_verification": "Đáp án được xác định độc lập, khách quan theo chuẩn ngữ âm, trọng âm, từ vựng và ngữ pháp Tiếng Anh 6 (Global Success), không dựa vào dấu khoanh hay chữ viết tay trong ảnh đề cương.",
+    "question_breakdown": {
+      "total": 57,
+      "single_choice": 36,
+      "fill_in_blank": 21
+    }
+  },
+  "questions": [
+    {
+      "id": "ta6_q01",
+      "question": "Phần I — Phát âm (Câu 1): Choose the word with the different pronunciation of the underlined part.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "lamp<u>s</u>" },
+        { "id": "B", "text": "window<u>s</u>" },
+        { "id": "C", "text": "desk<u>s</u>" },
+        { "id": "D", "text": "book<u>s</u>" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Đuôi -s trong 'windows' (/ˈwɪndəʊz/) phát âm là /z/ vì đứng sau nguyên âm hữu thanh. Trong 'lamps', 'desks', 'books', đuôi -s đứng sau phụ âm vô thanh (/p/, /k/) nên phát âm là /s/.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q02",
+      "question": "Phần I — Phát âm (Câu 2): Choose the word with the different pronunciation of the underlined part.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "want<u>s</u>" },
+        { "id": "B", "text": "room<u>s</u>" },
+        { "id": "C", "text": "sofa<u>s</u>" },
+        { "id": "D", "text": "cupboard<u>s</u>" }
+      ],
+      "correct_answer": "A",
+      "explanation": "Đuôi -s trong 'wants' (/wɒnts/) phát âm là /s/ vì đứng sau âm vô thanh /t/. Trong 'rooms', 'sofas', 'cupboards', đuôi -s đứng sau âm hữu thanh nên phát âm là /z/.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q03",
+      "question": "Phần I — Phát âm (Câu 3): Choose the word with the different pronunciation of the underlined part.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "map<u>s</u>" },
+        { "id": "B", "text": "cat<u>s</u>" },
+        { "id": "C", "text": "pen<u>s</u>" },
+        { "id": "D", "text": "student<u>s</u>" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Đuôi -s trong 'pens' (/penz/) phát âm là /z/ vì đứng sau phụ âm hữu thanh /n/. Trong 'maps', 'cats', 'students', đuôi -s đứng sau âm vô thanh (/p/, /t/) nên phát âm là /s/.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q04",
+      "question": "Phần I — Phát âm (Câu 4): Choose the word with the different pronunciation of the underlined part.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "c<u>i</u>nema" },
+        { "id": "B", "text": "k<u>i</u>tchen" },
+        { "id": "C", "text": "pol<u>i</u>ce" },
+        { "id": "D", "text": "p<u>i</u>cture" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Chữ 'i' trong 'police' (/pəˈliːs/) phát âm là /iː/. Trong 'cinema' (/ˈsɪnəmə/), 'kitchen' (/ˈkɪtʃɪn/), 'picture' (/ˈpɪktʃər/), chữ 'i' phát âm là /ɪ/.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q05",
+      "question": "Phần I — Phát âm (Câu 5): Choose the word with the different pronunciation of the underlined part.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "s<u>u</u>bject" },
+        { "id": "B", "text": "l<u>u</u>nch" },
+        { "id": "C", "text": "s<u>u</u>n" },
+        { "id": "D", "text": "m<u>u</u>sic" }
+      ],
+      "correct_answer": "D",
+      "explanation": "Chữ 'u' trong 'music' (/ˈmjuːzɪk/) phát âm là /juː/. Trong 'subject', 'lunch', 'sun', chữ 'u' phát âm là /ʌ/.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q06",
+      "question": "Phần I — Phát âm (Câu 6): Choose the word with the different pronunciation of the underlined part.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "<u>t</u>emple" },
+        { "id": "B", "text": "na<u>t</u>ure" },
+        { "id": "C", "text": "<u>t</u>able" },
+        { "id": "D", "text": "<u>t</u>own" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Chữ 't' trong 'nature' (/ˈneɪtʃər/) phát âm là /tʃ/. Trong 'temple', 'table', 'town', chữ 't' phát âm là /t/.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q07",
+      "question": "Phần II — Trọng âm (Câu 7): Choose the word with a different stress pattern.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "subject" },
+        { "id": "B", "text": "kitchen" },
+        { "id": "C", "text": "hotel" },
+        { "id": "D", "text": "mountain" }
+      ],
+      "correct_answer": "C",
+      "explanation": "'hotel' (/həʊˈtel/) nhấn âm tiết thứ 2. 'subject' (/ˈsʌbdʒekt/), 'kitchen' (/ˈkɪtʃɪn/), 'mountain' (/ˈmaʊntən/) nhấn âm tiết thứ 1.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q08",
+      "question": "Phần II — Trọng âm (Câu 8): Choose the word with a different stress pattern.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "prepare" },
+        { "id": "B", "text": "cuisine" },
+        { "id": "C", "text": "dislike" },
+        { "id": "D", "text": "wardrobe" }
+      ],
+      "correct_answer": "D",
+      "explanation": "'wardrobe' (/ˈwɔːdrəʊb/) nhấn âm tiết thứ 1. 'prepare' (/prɪˈpeər/), 'cuisine' (/kwɪˈziːn/), 'dislike' (/dɪsˈlaɪk/) nhấn âm tiết thứ 2.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q09",
+      "question": "Phần II — Trọng âm (Câu 9): Choose the word with a different stress pattern.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "garden" },
+        { "id": "B", "text": "decide" },
+        { "id": "C", "text": "river" },
+        { "id": "D", "text": "friendly" }
+      ],
+      "correct_answer": "B",
+      "explanation": "'decide' (/dɪˈsaɪd/) nhấn âm tiết thứ 2. 'garden' (/ˈɡɑːdən/), 'river' (/ˈrɪvər/), 'friendly' (/ˈfrendli/) nhấn âm tiết thứ 1.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q10",
+      "question": "Phần II — Trọng âm (Câu 10): Choose the word with a different stress pattern.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "apartment" },
+        { "id": "B", "text": "beautiful" },
+        { "id": "C", "text": "calendar" },
+        { "id": "D", "text": "cinema" }
+      ],
+      "correct_answer": "A",
+      "explanation": "'apartment' (/əˈpɑːtmənt/) nhấn âm tiết thứ 2. 'beautiful' (/ˈbjuːtɪfəl/), 'calendar' (/ˈkæləndər/), 'cinema' (/ˈsɪnəmə/) nhấn âm tiết thứ 1.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q11",
+      "question": "Phần II — Trọng âm (Câu 11): Choose the word with a different stress pattern.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "important" },
+        { "id": "B", "text": "attractive" },
+        { "id": "C", "text": "confident" },
+        { "id": "D", "text": "equipment" }
+      ],
+      "correct_answer": "C",
+      "explanation": "'confident' (/ˈkɒnfɪdənt/) nhấn âm tiết thứ 1. 'important' (/ɪmˈpɔːtənt/), 'attractive' (/əˈtræktɪv/), 'equipment' (/ɪˈkwɪpmənt/) nhấn âm tiết thứ 2.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q12",
+      "question": "Phần II — Trọng âm (Câu 12): Choose the word with a different stress pattern.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "celebrate" },
+        { "id": "B", "text": "fantastic" },
+        { "id": "C", "text": "creative" },
+        { "id": "D", "text": "remember" }
+      ],
+      "correct_answer": "A",
+      "explanation": "'celebrate' (/ˈselɪbreɪt/) nhấn âm tiết thứ 1. 'fantastic' (/fænˈtæstɪk/), 'creative' (/kriˈeɪtɪv/), 'remember' (/rɪˈmembər/) nhấn âm tiết thứ 2.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q13",
+      "question": "Phần III — Trắc nghiệm (Câu 13):\nAnna: Our train to Nha Trang City leaves in twenty minutes. Where should we go now?\nTom: Let's go straight to the _____ so we don't miss it.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "bus station" },
+        { "id": "B", "text": "car park" },
+        { "id": "C", "text": "railway station" },
+        { "id": "D", "text": "bus stop" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Để đi tàu hỏa (train), cần đến ga tàu hỏa — 'railway station'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q14",
+      "question": "Phần III — Trắc nghiệm (Câu 14):\nMike: What should we bring to find directions in the forest without using our phones?\nEmily: A _____ will help us find north.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "compass" },
+        { "id": "B", "text": "camera" },
+        { "id": "C", "text": "torch" },
+        { "id": "D", "text": "map" }
+      ],
+      "correct_answer": "A",
+      "explanation": "La bàn ('compass') là dụng cụ xác định hướng bắc ('find north').",
+      "points": 1
+    },
+    {
+      "id": "ta6_q15",
+      "question": "Phần III — Trắc nghiệm (Câu 15):\nLucy: Where do you keep your school uniforms and jackets?\nJack: I hang them in the _____ next to my bed.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "cupboard" },
+        { "id": "B", "text": "bookcase" },
+        { "id": "C", "text": "chest of drawers" },
+        { "id": "D", "text": "wardrobe" }
+      ],
+      "correct_answer": "D",
+      "explanation": "Treo đồng phục và áo khoác ('hang them') dùng tủ quần áo — 'wardrobe'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q16",
+      "question": "Phần III — Trắc nghiệm (Câu 16):\nBen: Can two bicycles travel side by side on this street?\nEmma: No. The street is too _____, even when there is no traffic.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "wide" },
+        { "id": "B", "text": "narrow" },
+        { "id": "C", "text": "crowded" },
+        { "id": "D", "text": "noisy" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Hai xe đạp không thể đi song song dù không có xe cộ vì con đường quá hẹp — 'narrow'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q17",
+      "question": "Phần III — Trắc nghiệm (Câu 17):\nSophie: Can we go hiking all day without bringing drinking water?\nDaniel: Of course not! Water is _____ for a long hike.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "exciting" },
+        { "id": "B", "text": "essential" },
+        { "id": "C", "text": "convenient" },
+        { "id": "D", "text": "interesting" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Nước uống là thứ thiết yếu cho chuyến đi bộ đường dài — 'essential'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q18",
+      "question": "Phần III — Trắc nghiệm (Câu 18):\nNoah: Who is going to _____ our school's sports day this year?\nMia: Ms Hoa will arrange the teams and plan all the games.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "attend" },
+        { "id": "B", "text": "join" },
+        { "id": "C", "text": "organise" },
+        { "id": "D", "text": "watch" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cô Hoa sẽ sắp xếp đội và lên kế hoạch các trò chơi, tức là tổ chức ngày hội thể thao — 'organise'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q19",
+      "question": "Phần III — Trắc nghiệm (Câu 19):\nOlivia: Should I turn left at the next crossing to reach the museum?\nLeo: No, just go _____ until you see it on your right.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "straight" },
+        { "id": "B", "text": "back" },
+        { "id": "C", "text": "left" },
+        { "id": "D", "text": "right" }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cụm từ chỉ đường 'go straight' nghĩa là đi thẳng.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q20",
+      "question": "Phần III — Trắc nghiệm (Câu 20):\nHenry: Look! All that water is falling from the high rocks into the lake!\nLily: What a beautiful _____! Let's take a photo.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "valley" },
+        { "id": "B", "text": "river" },
+        { "id": "C", "text": "island" },
+        { "id": "D", "text": "waterfall" }
+      ],
+      "correct_answer": "D",
+      "explanation": "Nước đổ từ vách đá cao xuống hồ tạo thành thác nước — 'waterfall'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q21",
+      "question": "Phần III — Trắc nghiệm (Câu 21):\nElla: We've cleaned our house for Tet. What should we do next?\nLucas: Let's _____ it with peach flowers and colourful pictures.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "celebrate" },
+        { "id": "B", "text": "prepare" },
+        { "id": "C", "text": "decorate" },
+        { "id": "D", "text": "visit" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Cấu trúc 'decorate something with something': trang trí nhà bằng hoa đào và tranh nhiều màu sắc.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q22",
+      "question": "Phần III — Trắc nghiệm (Câu 22):\nGrace: Why do your parents like living in this neighbourhood?\nOscar: It's very _____. Our school, the market and the park are all nearby.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "peaceful" },
+        { "id": "B", "text": "convenient" },
+        { "id": "C", "text": "crowded" },
+        { "id": "D", "text": "modern" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Trường học, chợ và công viên đều ở gần nên khu phố rất thuận tiện — 'convenient'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q23",
+      "question": "Phần III — Trắc nghiệm (Câu 23):\nRyan: Are we returning home tonight after our camping trip?\nChloe: No, we're staying _____ and coming back tomorrow morning.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "overnight" },
+        { "id": "B", "text": "immediately" },
+        { "id": "C", "text": "regularly" },
+        { "id": "D", "text": "briefly" }
+      ],
+      "correct_answer": "A",
+      "explanation": "Không về tối nay mà sáng mai mới về tức là ở lại qua đêm — 'stay overnight'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q24",
+      "question": "Phần III — Trắc nghiệm (Câu 24):\nRuby: What does your grandmother put in those red envelopes for the children at Tet?\nEthan: She puts _____ in them and wishes us good luck.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "postcards" },
+        { "id": "B", "text": "photographs" },
+        { "id": "C", "text": "invitations" },
+        { "id": "D", "text": "lucky money" }
+      ],
+      "correct_answer": "D",
+      "explanation": "Trong phong bao lì xì đỏ ngày Tết có tiền mừng tuổi — 'lucky money'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q25",
+      "question": "Phần III — Trắc nghiệm (Câu 25):\nHannah: The bakery is on the other side of this busy road.\nMason: Let's _____ the road at the zebra crossing.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "follow" },
+        { "id": "B", "text": "cross" },
+        { "id": "C", "text": "reach" },
+        { "id": "D", "text": "pass" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Cụm từ 'cross the road' nghĩa là băng qua đường.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q26",
+      "question": "Phần III — Trắc nghiệm (Câu 26):\nAlice: How was your boat trip through the dark cave?\nJames: It was really _____! My heart was beating fast, but I enjoyed every minute.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "peaceful" },
+        { "id": "B", "text": "comfortable" },
+        { "id": "C", "text": "thrilling" },
+        { "id": "D", "text": "boring" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Tim đập nhanh nhưng thích từng phút giây mô tả cảm giác hồi hộp, ly kỳ — 'thrilling'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q27",
+      "question": "Phần III — Trắc nghiệm (Câu 27):\nLily: Why does your brother always ask so many questions about animals and nature?\nOliver: He's very _____ and loves learning new things.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "reliable" },
+        { "id": "B", "text": "generous" },
+        { "id": "C", "text": "shy" },
+        { "id": "D", "text": "curious" }
+      ],
+      "correct_answer": "D",
+      "explanation": "Luôn hỏi nhiều câu hỏi và thích học điều mới là tính cách tò mò, ham học hỏi — 'curious'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q28",
+      "question": "Phần III — Trắc nghiệm (Câu 28):\nNathan: Do your grandparents _____ Tet with the whole family?\nEmily: Yes. All our relatives come home for the holiday.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "celebrate" },
+        { "id": "B", "text": "decorate" },
+        { "id": "C", "text": "prepare" },
+        { "id": "D", "text": "visit" }
+      ],
+      "correct_answer": "A",
+      "explanation": "Cụm từ 'celebrate Tet' nghĩa là ăn Tết / đón Tết.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q29",
+      "question": "Phần III — Trắc nghiệm (Câu 29):\nSophia: What did you think of the old village?\nDaniel: It was _____ beautiful! I didn't expect such amazing scenery.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "sometimes" },
+        { "id": "B", "text": "nearly" },
+        { "id": "C", "text": "incredibly" },
+        { "id": "D", "text": "carefully" }
+      ],
+      "correct_answer": "C",
+      "explanation": "Trạng từ nhấn mạnh mức độ trước tính từ 'beautiful': 'incredibly beautiful' (đẹp đến khó tin).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q30",
+      "question": "Phần III — Trắc nghiệm (Câu 30):\nJack: Why are we taking ropes and helmets with us?\nEmma: We need them to _____ the steep rock face safely.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "explore" },
+        { "id": "B", "text": "climb" },
+        { "id": "C", "text": "visit" },
+        { "id": "D", "text": "cross" }
+      ],
+      "correct_answer": "B",
+      "explanation": "Mang dây thừng và mũ bảo hộ để leo vách đá dựng đứng an toàn — 'climb'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q31",
+      "question": "Phần IV — Biển báo / Thông báo (Câu 31): What does the sign say?",
+      "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 150'%3E%3Crect width='220' height='150' fill='%23ffffff'/%3E%3Cline x1='35' y1='132' x2='185' y2='132' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='110' cy='74' r='54' fill='none' stroke='%23222' stroke-width='10'/%3E%3Ccircle cx='120' cy='46' r='7' fill='%23222'/%3E%3Cpath d='M114 56h12c4 0 7 3 7 8v20h-5v32h-7V88h-3v28h-7V72l-13 5-3-6 19-15z' fill='%23222'/%3E%3Crect x='84' y='82' width='6' height='6' transform='rotate(18 87 85)' fill='%23222'/%3E%3Crect x='93' y='92' width='5' height='5' transform='rotate(-22 95 94)' fill='%23222'/%3E%3Crect x='82' y='101' width='7' height='6' transform='rotate(10 85 104)' fill='%23222'/%3E%3Crect x='93' y='108' width='6' height='5' fill='%23222'/%3E%3Cline x1='72' y1='36' x2='148' y2='112' stroke='%23222' stroke-width='10'/%3E%3C/svg%3E",
+      "image_alt": "Biển báo vòng tròn có gạch chéo đè lên hình người đang thả rác xuống mặt đất",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "You have to put all rubbish in the river." },
+        { "id": "B", "text": "You must keep your bags with you." },
+        { "id": "C", "text": "You must not throw rubbish on the ground." },
+        { "id": "D", "text": "You have to bring food into this area." }
+      ],
+      "correct_answer": "C",
+      "explanation": "Biển báo cấm xả rác bừa bãi: 'You must not throw rubbish on the ground.' (Bạn không được vứt rác xuống đất).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q32",
+      "question": "Phần IV — Biển báo / Thông báo (Câu 32): What does the sign say?",
+      "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 150'%3E%3Crect width='220' height='150' fill='%23ffffff'/%3E%3Ccircle cx='110' cy='75' r='54' fill='none' stroke='%23222' stroke-width='10'/%3E%3Ccircle cx='84' cy='90' r='16' fill='none' stroke='%23222' stroke-width='5'/%3E%3Ccircle cx='136' cy='90' r='16' fill='none' stroke='%23222' stroke-width='5'/%3E%3Cpath d='M84 90l18-24h20l14 24M102 66l10 24h24M98 58h12M120 56h12l-4 10' fill='none' stroke='%23222' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='72' y1='37' x2='148' y2='113' stroke='%23222' stroke-width='10'/%3E%3C/svg%3E",
+      "image_alt": "Biển báo vòng tròn có gạch chéo đè lên hình chiếc xe đạp",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "You must ride your bike slowly here." },
+        { "id": "B", "text": "You must park your bike in this area." },
+        { "id": "C", "text": "You must wear a helmet when cycling." },
+        { "id": "D", "text": "You must not ride a bicycle in this area." }
+      ],
+      "correct_answer": "D",
+      "explanation": "Biển báo cấm xe đạp: 'You must not ride a bicycle in this area.' (Bạn không được đi xe đạp ở khu vực này).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q33",
+      "question": "Phần IV — Biển báo / Thông báo (Câu 33): What does the sign say?",
+      "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 130'%3E%3Crect width='320' height='130' fill='%23ffffff'/%3E%3Crect x='14' y='12' width='292' height='106' rx='14' fill='%231f2328'/%3E%3Crect x='22' y='20' width='276' height='90' rx='10' fill='none' stroke='%23ffffff' stroke-width='2.5'/%3E%3Ccircle cx='78' cy='65' r='31' fill='%23ffffff'/%3E%3Cpath d='M75 41c-10 0-17 8-17 18 0 6 2 11 5 15v13h22V74l4-5-3-4 2-4c0-11-5-20-13-20z' fill='%231f2328'/%3E%3Crect x='88' y='58' width='6' height='26' rx='3' fill='%231f2328'/%3E%3Ctext x='204' y='59' text-anchor='middle' font-family='sans-serif' font-size='30' font-weight='800' fill='%23ffffff'%3EKEEP%3C/text%3E%3Ctext x='204' y='92' text-anchor='middle' font-family='sans-serif' font-size='30' font-weight='800' fill='%23ffffff'%3EQUIET%3C/text%3E%3C/svg%3E",
+      "image_alt": "Biển báo KEEP QUIET kèm biểu tượng giữ yên lặng",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "You must speak quietly in this area." },
+        { "id": "B", "text": "You must stop talking to your friends." },
+        { "id": "C", "text": "You must turn off all the lights here." },
+        { "id": "D", "text": "You must leave this place immediately." }
+      ],
+      "correct_answer": "A",
+      "explanation": "Biển báo 'KEEP QUIET' yêu cầu giữ yên lặng / nói khẽ trong khu vực này — 'You must speak quietly in this area.'",
+      "points": 1
+    },
+    {
+      "id": "ta6_q34",
+      "question": "Phần IV — Biển báo / Thông báo (Câu 34): What does the sign say?",
+      "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 135'%3E%3Crect width='340' height='135' fill='%23ffffff'/%3E%3Crect x='14' y='10' width='312' height='115' rx='10' fill='%23ffffff' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M14 20a10 10 0 0 1 10-10h292a10 10 0 0 1 10 10v30H14z' fill='%23222'/%3E%3Ctext x='170' y='37' text-anchor='middle' font-family='sans-serif' font-size='20' font-weight='700' fill='%23ffffff'%3ESCHOOL LIBRARY%3C/text%3E%3Ctext x='170' y='80' text-anchor='middle' font-family='sans-serif' font-size='20' font-weight='700' fill='%23222'%3EOPEN: MON%E2%80%93FRI%3C/text%3E%3Ctext x='170' y='108' text-anchor='middle' font-family='sans-serif' font-size='19' font-weight='700' fill='%23222'%3E8:00 a.m. %E2%80%93 4:00 p.m.%3C/text%3E%3C/svg%3E",
+      "image_alt": "Thông báo SCHOOL LIBRARY — OPEN: MON–FRI, 8:00 a.m. – 4:00 p.m.",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Students can use the library at weekends." },
+        { "id": "B", "text": "Students can use the library on weekdays." },
+        { "id": "C", "text": "Students can use the library after 4 p.m." },
+        { "id": "D", "text": "Students can use the library before 8 a.m." }
+      ],
+      "correct_answer": "B",
+      "explanation": "Thư viện mở cửa từ thứ Hai đến thứ Sáu (MON–FRI = weekdays), từ 8 giờ sáng đến 4 giờ chiều, nên học sinh có thể dùng thư viện vào các ngày trong tuần.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q35",
+      "question": "Phần IV — Biển báo / Thông báo (Câu 35): What does the sign say?",
+      "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 150'%3E%3Crect width='360' height='150' fill='%23ffffff'/%3E%3Crect x='12' y='10' width='336' height='130' rx='10' fill='%23f4f6f4' stroke='%23222' stroke-width='2.5'/%3E%3Crect x='82' y='20' width='196' height='32' rx='6' fill='%232f3a34'/%3E%3Ctext x='180' y='42' text-anchor='middle' font-family='sans-serif' font-size='19' font-weight='800' fill='%23ffffff'%3ECAMPING TRIP%3C/text%3E%3Cpolygon points='180,58 148,86 212,86' fill='%236c7a72'/%3E%3Cpolygon points='180,68 171,86 189,86' fill='%23ffffff'/%3E%3Crect x='30' y='92' width='300' height='40' rx='6' fill='%23ffffff' stroke='%23222' stroke-width='1.5'/%3E%3Ctext x='180' y='109' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='%23222'%3EMEET AT SCHOOL: 7:00 a.m.%3C/text%3E%3Ctext x='180' y='125' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='%23222'%3EBRING WATER AND WALKING BOOTS%3C/text%3E%3C/svg%3E",
+      "image_alt": "Thông báo CAMPING TRIP — MEET AT SCHOOL: 7:00 a.m., BRING WATER AND WALKING BOOTS",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "Students must bring a tent and some food." },
+        { "id": "B", "text": "Students must arrive at school at 8 a.m." },
+        { "id": "C", "text": "Students must bring water and walking boots." },
+        { "id": "D", "text": "Students must meet at the campsite at 7 a.m." }
+      ],
+      "correct_answer": "C",
+      "explanation": "Thông báo ghi rõ 'MEET AT SCHOOL: 7:00 a.m.' và 'BRING WATER AND WALKING BOOTS', nên học sinh phải mang theo nước và giày đi bộ đường dài.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q36",
+      "question": "Phần IV — Biển báo / Thông báo (Câu 36): What does the sign say?",
+      "image": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 150'%3E%3Crect width='360' height='150' fill='%23ffffff'/%3E%3Crect x='12' y='10' width='336' height='130' rx='10' fill='%23faf5f0' stroke='%23222' stroke-width='2.5'/%3E%3Crect x='66' y='22' width='228' height='34' rx='6' fill='%23333'/%3E%3Ctext x='180' y='45' text-anchor='middle' font-family='sans-serif' font-size='19' font-weight='800' fill='%23ffffff'%3ETET FLOWER FAIR%3C/text%3E%3Crect x='46' y='72' width='268' height='54' rx='8' fill='%23ffffff' stroke='%23222' stroke-width='1.5'/%3E%3Ctext x='180' y='95' text-anchor='middle' font-family='sans-serif' font-size='16' font-weight='800' fill='%23222'%3ESATURDAY, 9:00 a.m.%3C/text%3E%3Ctext x='180' y='117' text-anchor='middle' font-family='sans-serif' font-size='16' font-weight='800' fill='%23222'%3ESCHOOL PLAYGROUND%3C/text%3E%3C/svg%3E",
+      "image_alt": "Thông báo TET FLOWER FAIR — SATURDAY, 9:00 a.m., SCHOOL PLAYGROUND",
+      "type": "single_choice",
+      "options": [
+        { "id": "A", "text": "The flower fair starts at 9 a.m. on Saturday." },
+        { "id": "B", "text": "The flower fair opens at 7 a.m. on Saturday." },
+        { "id": "C", "text": "The flower fair takes place near the market." },
+        { "id": "D", "text": "The flower fair begins at school on Sunday." }
+      ],
+      "correct_answer": "A",
+      "explanation": "Thông báo ghi 'SATURDAY, 9:00 a.m. — SCHOOL PLAYGROUND', nên hội chợ hoa bắt đầu lúc 9 giờ sáng thứ Bảy.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q37",
+      "question": "Phần V — Word Formation (Câu 37):\nGive the correct form of the word in brackets.\n\nAnna shows great _____ when helping her younger sister. (patient)",
+      "type": "fill_in_blank",
+      "correct_answer": "patience",
+      "explanation": "Sau tính từ 'great' cần danh từ làm tân ngữ cho 'shows': patience (sự kiên nhẫn).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q38",
+      "question": "Phần V — Word Formation (Câu 38):\nGive the correct form of the word in brackets.\n\nMy parents _____ our living room with flowers every spring. (decoration)",
+      "type": "fill_in_blank",
+      "correct_answer": "decorate",
+      "explanation": "Chủ ngữ số nhiều 'My parents' ở thì hiện tại đơn ('every spring') cần động từ nguyên thể: decorate (trang trí).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q39",
+      "question": "Phần V — Word Formation (Câu 39):\nGive the correct form of the word in brackets.\n\nThe children walk _____ because the baby is sleeping. (quiet)",
+      "type": "fill_in_blank",
+      "correct_answer": "quietly",
+      "explanation": "Bổ nghĩa cho động từ thường 'walk' cần trạng từ: quietly (một cách yên lặng / nhẹ nhàng).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q40",
+      "question": "Phần V — Word Formation (Câu 40):\nGive the correct form of the word in brackets.\n\nWe enjoyed walking along the _____ beach in Da Nang. (sand)",
+      "type": "fill_in_blank",
+      "correct_answer": "sandy",
+      "explanation": "Trước danh từ 'beach' cần tính từ bổ nghĩa: sandy (có cát / đầy cát).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q41",
+      "question": "Phần V — Word Formation (Câu 41):\nGive the correct form of the word in brackets.\n\nMy sister _____ her bedroom every Sunday morning. (tidiness)",
+      "type": "fill_in_blank",
+      "correct_answer": "tidies",
+      "explanation": "Cần động từ 'tidy' (dọn dẹp) chia ở hiện tại đơn với chủ ngữ ngôi thứ ba số ít 'My sister' ('every Sunday morning') → tidies.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q42",
+      "question": "Phần V — Word Formation (Câu 42):\nGive the correct form of the word in brackets.\n\nThe _____ of living near school saves us time. (convenient)",
+      "type": "fill_in_blank",
+      "correct_answer": "convenience",
+      "explanation": "Cấu trúc 'The + danh từ + of...' làm chủ ngữ: convenience (sự thuận tiện).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q43",
+      "question": "Phần V — Word Formation (Câu 43):\nGive the correct form of the word in brackets.\n\nJack speaks _____ when he introduces his best friend. (confident)",
+      "type": "fill_in_blank",
+      "correct_answer": "confidently",
+      "explanation": "Bổ nghĩa cho động từ thường 'speaks' cần trạng từ: confidently (một cách tự tin).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q44",
+      "question": "Phần V — Word Formation (Câu 44):\nGive the correct form of the word in brackets.\n\nMy uncle _____ to different places every summer. (traveler)",
+      "type": "fill_in_blank",
+      "correct_answer": "travels",
+      "explanation": "Cần động từ 'travel' chia ở hiện tại đơn với chủ ngữ ngôi thứ ba số ít 'My uncle' ('every summer') → travels.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q45",
+      "question": "Phần V — Word Formation (Câu 45):\nGive the correct form of the word in brackets.\n\nOur family loves visiting _____ wonders in Viet Nam. (nature)",
+      "type": "fill_in_blank",
+      "correct_answer": "natural",
+      "explanation": "Trước danh từ 'wonders' cần tính từ: natural wonders (kỳ quan thiên nhiên).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q46",
+      "question": "Phần V — Word Formation (Câu 46):\nGive the correct form of the word in brackets.\n\nWe need _____ from the hot sun when hiking. (protect)",
+      "type": "fill_in_blank",
+      "correct_answer": "protection",
+      "explanation": "Sau động từ 'need' cần danh từ làm tân ngữ: protection (sự bảo vệ).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q47",
+      "question": "Phần V — Word Formation (Câu 47):\nGive the correct form of the word in brackets.\n\nTom's bedroom is very _____; his clothes are everywhere. (tidy)",
+      "type": "fill_in_blank",
+      "correct_answer": "untidy",
+      "explanation": "Ngữ cảnh 'quần áo vứt khắp nơi' cho thấy phòng rất bừa bộn → tính từ trái nghĩa: untidy.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q48",
+      "question": "Phần V — Word Formation (Câu 48):\nGive the correct form of the word in brackets.\n\nLiving far from school is _____ for young students. (convenient)",
+      "type": "fill_in_blank",
+      "correct_answer": "inconvenient",
+      "explanation": "Sống xa trường thì bất tiện cho học sinh nhỏ tuổi → tính từ trái nghĩa: inconvenient.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q49",
+      "question": "Phần VI — Dictionary Entry (Câu 49):\nUse the dictionary entry to complete the sentence.\n\ncelebrate /ˈselɪbreɪt/ — verb [intransitive, transitive] — to show that a day or an event is important by doing something special on it\n• celebrate a birthday: do something special for someone's birthday.\n• celebrate a victory: do something special after winning.\n• celebrate with friends: enjoy a special occasion together with friends.\n\nEvery year, we _____ with a cake and candles.",
+      "type": "fill_in_blank",
+      "correct_answer": "celebrate a birthday",
+      "explanation": "Có bánh kem và nến ('with a cake and candles') phù hợp với cụm 'celebrate a birthday' (tổ chức sinh nhật).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q50",
+      "question": "Phần VI — Dictionary Entry (Câu 50):\nUse the dictionary entry to complete the sentence.\n\ncelebrate /ˈselɪbreɪt/ — verb [intransitive, transitive] — to show that a day or an event is important by doing something special on it\n• celebrate a birthday: do something special for someone's birthday.\n• celebrate a victory: do something special after winning.\n• celebrate with friends: enjoy a special occasion together with friends.\n\nAfter winning the football match, the team wants to _____.",
+      "type": "fill_in_blank",
+      "correct_answer": "celebrate a victory",
+      "explanation": "Sau khi thắng trận bóng đá ('After winning the football match'), đội bóng muốn ăn mừng chiến thắng — 'celebrate a victory'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q51",
+      "question": "Phần VI — Dictionary Entry (Câu 51):\nUse the dictionary entry to complete the sentence.\n\ncelebrate /ˈselɪbreɪt/ — verb [intransitive, transitive] — to show that a day or an event is important by doing something special on it\n• celebrate a birthday: do something special for someone's birthday.\n• celebrate a victory: do something special after winning.\n• celebrate with friends: enjoy a special occasion together with friends.\n\nOn New Year's Eve, we often _____ at a small party.",
+      "type": "fill_in_blank",
+      "correct_answer": "celebrate with friends",
+      "explanation": "Vào đêm giao thừa, chúng tôi thường ăn mừng cùng bạn bè tại một bữa tiệc nhỏ — 'celebrate with friends'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q52",
+      "question": "Phần VI — Dictionary Entry (Câu 52):\nUse the dictionary entry to complete the sentence.\n\nfamous /ˈfeɪməs/ — adjective — known about by many people\n• famous for something: well-known because of something.\n• famous as something: well-known in a particular role.\n• rich and famous: people who are wealthy and widely known.\n\nHa Long Bay is _____ its beautiful islands and caves.",
+      "type": "fill_in_blank",
+      "correct_answer": "famous for",
+      "explanation": "Nổi tiếng nhờ điều gì đó ('its beautiful islands and caves') dùng cấu trúc 'famous for'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q53",
+      "question": "Phần VI — Dictionary Entry (Câu 53):\nUse the dictionary entry to complete the sentence.\n\nfamous /ˈfeɪməs/ — adjective — known about by many people\n• famous for something: well-known because of something.\n• famous as something: well-known in a particular role.\n• rich and famous: people who are wealthy and widely known.\n\nMy aunt is _____ a singer in our town.",
+      "type": "fill_in_blank",
+      "correct_answer": "famous as",
+      "explanation": "Nổi tiếng với vai trò/nghề nghiệp gì ('a singer') dùng cấu trúc 'famous as'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q54",
+      "question": "Phần VI — Dictionary Entry (Câu 54):\nUse the dictionary entry to complete the sentence.\n\nfamous /ˈfeɪməs/ — adjective — known about by many people\n• famous for something: well-known because of something.\n• famous as something: well-known in a particular role.\n• rich and famous: people who are wealthy and widely known.\n\nThe magazine tells stories about the _____.",
+      "type": "fill_in_blank",
+      "correct_answer": "rich and famous",
+      "explanation": "'the rich and famous' chỉ những người giàu có và nổi tiếng.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q55",
+      "question": "Phần VI — Dictionary Entry (Câu 55):\nUse the dictionary entry to complete the sentence.\n\nvisit /ˈvɪzɪt/ — verb [transitive] — to go to see a person or a place for a period of time\n• visit a museum: go to a museum to see or learn about things there.\n• visit relatives: go to see family members.\n• visit your dentist: go to see your dentist, for example for a check-up.\n\nWe want to _____ to see old paintings and learn about history.",
+      "type": "fill_in_blank",
+      "correct_answer": "visit a museum",
+      "explanation": "Xem tranh cổ và tìm hiểu lịch sử ('see old paintings and learn about history') phù hợp với 'visit a museum'.",
+      "points": 1
+    },
+    {
+      "id": "ta6_q56",
+      "question": "Phần VI — Dictionary Entry (Câu 56):\nUse the dictionary entry to complete the sentence.\n\nvisit /ˈvɪzɪt/ — verb [transitive] — to go to see a person or a place for a period of time\n• visit a museum: go to a museum to see or learn about things there.\n• visit relatives: go to see family members.\n• visit your dentist: go to see your dentist, for example for a check-up.\n\nDuring Tet, my family often _____ who live in another town.",
+      "type": "fill_in_blank",
+      "correct_answer": ["visits relatives", "visit relatives"],
+      "explanation": "Đi thăm họ hàng ở thị trấn khác dùng 'visit relatives'. Chấp nhận cả 'visits relatives' (coi 'my family' là danh từ số ít) và 'visit relatives' (tiếng Anh-Anh coi 'family' là tập hợp số nhiều / giữ nguyên cụm từ điển).",
+      "points": 1
+    },
+    {
+      "id": "ta6_q57",
+      "question": "Phần VI — Dictionary Entry (Câu 57):\nUse the dictionary entry to complete the sentence.\n\nvisit /ˈvɪzɪt/ — verb [transitive] — to go to see a person or a place for a period of time\n• visit a museum: go to a museum to see or learn about things there.\n• visit relatives: go to see family members.\n• visit your dentist: go to see your dentist, for example for a check-up.\n\nIf you have a toothache, you should _____.",
+      "type": "fill_in_blank",
+      "correct_answer": "visit your dentist",
+      "explanation": "Bị đau răng ('toothache') thì nên đi khám nha sĩ — 'visit your dentist'.",
+      "points": 1
+    }
+  ]
+}
